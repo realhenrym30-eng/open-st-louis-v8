@@ -1,0 +1,169 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 6696578,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  0
+ ],
+ "shift_quality": {
+  "contrast_before_m": 5.23,
+  "contrast_after_m": 5.45
+ },
+ "counts": {
+  "absent": 14,
+  "surface": 19,
+  "levels": 66
+ },
+ "cells": [
+  "7719_-14093",
+  "7720_-14093",
+  "7721_-14093",
+  "7722_-14093"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w511791767",
+   "name": "Tri-Rinse",
+   "result": "levels",
+   "lidar_m": 21.2,
+   "osm_m": null,
+   "area_m2": 19224
+  },
+  {
+   "key": "w1360457744",
+   "name": "Redbird Carriers",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 1215
+  },
+  {
+   "key": "w1011859396",
+   "name": "1400 South Third",
+   "result": "levels",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 2792
+  },
+  {
+   "key": "w1554336629",
+   "name": "Lesperance Pumping Station",
+   "result": "levels",
+   "lidar_m": 6.5,
+   "osm_m": null,
+   "area_m2": 95
+  },
+  {
+   "key": "r19802646.2",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 6.5,
+   "osm_m": null,
+   "area_m2": 715
+  },
+  {
+   "key": "w1552585346",
+   "name": "Miller Pumping Station",
+   "result": "levels",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 94
+  },
+  {
+   "key": "r19802646.8",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 3343
+  },
+  {
+   "key": "w1554336638",
+   "name": "Trudeau Pumping Station",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 89
+  },
+  {
+   "key": "w1448227189",
+   "name": "Gain Clean Fuel",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 212
+  },
+  {
+   "key": "r19802646.5",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 3.4,
+   "osm_m": null,
+   "area_m2": 1607
+  },
+  {
+   "key": "r19802646.7",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 3.4,
+   "osm_m": null,
+   "area_m2": 713
+  },
+  {
+   "key": "r19802646.1",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": null,
+   "area_m2": 137
+  },
+  {
+   "key": "r19802646.3",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": null,
+   "area_m2": 1518
+  },
+  {
+   "key": "r19802646.4",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": null,
+   "area_m2": 1544
+  },
+  {
+   "key": "r19802646.6",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": null,
+   "area_m2": 844
+  },
+  {
+   "key": "r19802646.0",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 3.2,
+   "osm_m": null,
+   "area_m2": 165
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 12529872,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.47,
+  "contrast_after_m": 4.77
+ },
+ "counts": {
+  "surface": 525,
+  "levels": 447,
+  "absent": 19
+ },
+ "cells": [
+  "7721_-14102",
+  "7721_-14103",
+  "7721_-14104",
+  "7722_-14102",
+  "7722_-14103",
+  "7722_-14104",
+  "7723_-14102",
+  "7723_-14103",
+  "7723_-14104"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w769740376",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 21.7,
+   "osm_m": 4.0,
+   "area_m2": 138
+  },
+  {
+   "key": "w429328356",
+   "name": "Turkish Pavilion",
+   "result": "surface",
+   "lidar_m": 18.6,
+   "osm_m": 4.0,
+   "area_m2": 236
+  },
+  {
+   "key": "w428982581",
+   "name": "Magnolia House",
+   "result": "surface",
+   "lidar_m": 10.8,
+   "osm_m": 4.0,
+   "area_m2": 211
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "w312991418",
+   "name": "Monsanto Center",
+   "result": "surface",
+   "lidar_m": 22.7,
+   "osm_m": null,
+   "area_m2": 1854
+  },
+  {
+   "key": "w769905063",
+   "name": "Sachs Museum",
+   "result": "surface",
+   "lidar_m": 21.0,
+   "osm_m": null,
+   "area_m2": 233
+  },
+  {
+   "key": "w149736799",
+   "name": "Tower Grove House",
+   "result": "surface",
+   "lidar_m": 20.1,
+   "osm_m": null,
+   "area_m2": 293
+  },
+  {
+   "key": "w149736800",
+   "name": "Climatron",
+   "result": "surface",
+   "lidar_m": 19.8,
+   "osm_m": null,
+   "area_m2": 2602
+  },
+  {
+   "key": "w312992012",
+   "name": "Mullanphy-Botanical Garden Investigative Learning Center",
+   "result": "surface",
+   "lidar_m": 19.4,
+   "osm_m": null,
+   "area_m2": 4464
+  },
+  {
+   "key": "w618376531",
+   "name": "Sherman Lofts",
+   "result": "levels",
+   "lidar_m": 18.8,
+   "osm_m": null,
+   "area_m2": 1708
+  },
+  {
+   "key": "w429328356",
+   "name": "Turkish Pavilion",
+   "result": "surface",
+   "lidar_m": 18.6,
+   "osm_m": 4.0,
+   "area_m2": 236
+  },
+  {
+   "key": "w1361558169",
+   "name": "Meda P Washington School",
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 1599
+  },
+  {
+   "key": "w195936169",
+   "name": "Shoenberg Administration Building",
+   "result": "surface",
+   "lidar_m": 17.2,
+   "osm_m": null,
+   "area_m2": 665
+  },
+  {
+   "key": "w769905055",
+   "name": "Director's Residence",
+   "result": "surface",
+   "lidar_m": 15.4,
+   "osm_m": null,
+   "area_m2": 280
+  },
+  {
+   "key": "w149736779",
+   "name": "Jack C. Taylor Visitor Center",
+   "result": "surface",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 5332
+  },
+  {
+   "key": "w1499352330",
+   "name": "Mt Olive Apartments",
+   "result": "surface",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 638
+  },
+  {
+   "key": "w620719592",
+   "name": "Saint Margaret of Scotland School",
+   "result": "surface",
+   "lidar_m": 14.7,
+   "osm_m": null,
+   "area_m2": 757
+  },
+  {
+   "key": "w428982321",
+   "name": "Tower Grove Park Director's Residence",
+   "result": "surface",
+   "lidar_m": 14.2,
+   "osm_m": null,
+   "area_m2": 265
+  },
+  {
+   "key": "w618376555",
+   "name": "Tower Grove Baptist Church",
+   "result": "levels",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 3327
+  },
+  {
+   "key": "w1560047058",
+   "name": "Bertha Pfautch Annex",
+   "result": "surface",
+   "lidar_m": 13.7,
+   "osm_m": null,
+   "area_m2": 519
+  },
+  {
+   "key": "w149736805",
+   "name": "Shoenberg Temperate House",
+   "result": "surface",
+   "lidar_m": 12.3,
+   "osm_m": null,
+   "area_m2": 1741
+  },
+  {
+   "key": "w1486711651",
+   "name": "Teahouse",
+   "result": "surface",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 33
+  },
+  {
+   "key": "w428982581",
+   "name": "Magnolia House",
+   "result": "surface",
+   "lidar_m": 10.8,
+   "osm_m": 4.0,
+   "area_m2": 211
+  },
+  {
+   "key": "r20750370.0",
+   "name": "Greenhouse Complex",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 5472
+  },
+  {
+   "key": "w618377817",
+   "name": "Magnolia Place Condominiums",
+   "result": "levels",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 767
+  },
+  {
+   "key": "w627518513",
+   "name": "One Family Church",
+   "result": "levels",
+   "lidar_m": 10.2,
+   "osm_m": null,
+   "area_m2": 1015
+  },
+  {
+   "key": "w631386469",
+   "name": "Southwest Church of the Nazarene",
+   "result": "surface",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 898
+  },
+  {
+   "key": "w195936170",
+   "name": "Lehmann Building",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 2913
+  },
+  {
+   "key": "w429333724",
+   "name": "Music Stand",
+   "result": "surface",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 90
+  },
+  {
+   "key": "w1478689794",
+   "name": "Herring House",
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 152
+  },
+  {
+   "key": "w428983128",
+   "name": "Stables Residence",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": 4.0,
+   "area_m2": 111
+  },
+  {
+   "key": "w428982121",
+   "name": "Piper Plant House",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 351
+  },
+  {
+   "key": "r10669402.0",
+   "name": "National Garden Clubs Headquarters",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 1062
+  },
+  {
+   "key": "w429328454",
+   "name": "Roman Pavilion",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": 9.0,
+   "area_m2": 412
+  },
+  {
+   "key": "w428982122",
+   "name": "Piper Palm House",
+   "result": "surface",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 445
+  },
+  {
+   "key": "w770079310",
+   "name": "Spink Pavilion",
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 411
+  },
+  {
+   "key": "w769915067",
+   "name": "Victory Mausoleum",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 25
+  },
+  {
+   "key": "w126752356",
+   "name": "Linnean House",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 508
+  },
+  {
+   "key": "w195936171",
+   "name": "Kemper Center for Home Gardening",
+   "result": "surface",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 770
+  },
+  {
+   "key": "w429333783",
+   "name": "Humboldt South Pavilion",
+   "result": "surface",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 98
+  },
+  {
+   "key": "w431713807",
+   "name": "Tower Grove Greenhouse",
+   "result": "surface",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 407
+  },
+  {
+   "key": "w769572331",
+   "name": "Humboldt North Pavilion",
+   "result": "surface",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 98
+  },
+  {
+   "key": "w428982549",
+   "name": "Old Carriage Shelter",
+   "result": "surface",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 135
+  },
+  {
+   "key": "w429329610",
+   "name": "Stone Shelter",
+   "result": "surface",
+   "lidar_m": 5.0,
+   "osm_m": 3.0,
+   "area_m2": 129
+  },
+  {
+   "key": "w769915062",
+   "name": "Lehmann Gazebo",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 86
+  },
+  {
+   "key": "w429328231",
+   "name": "Chinese Pavilion",
+   "result": "surface",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 35
+  },
+  {
+   "key": "w769937466",
+   "name": "Piper Observatory",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 81
+  },
+  {
+   "key": "w1171029394",
+   "name": "Saint Margaret of Scotland Catholic School",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 808
+  },
+  {
+   "key": "w429329611",
+   "name": "New Comfort Station",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": 3.0,
+   "area_m2": 163
+  },
+  {
+   "key": "w429329613",
+   "name": "Lily Pond Shelter",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 67
+  },
+  {
+   "key": "w429333921",
+   "name": "Tower Grove Park Stables",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": 4.0,
+   "area_m2": 204
+  },
+  {
+   "key": "w770036576",
+   "name": "Plant House",
+   "result": "surface",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 45
+  },
+  {
+   "key": "w429329612",
+   "name": "Tennis Center Comfort Station",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": 5.0,
+   "area_m2": 207
+  },
+  {
+   "key": "w1408652596",
+   "name": "Well House",
+   "result": "surface",
+   "lidar_m": 3.2,
+   "osm_m": null,
+   "area_m2": 16
+  },
+  {
+   "key": "w770067401",
+   "name": "Cedar Pergola",
+   "result": "levels",
+   "lidar_m": 3.2,
+   "osm_m": null,
+   "area_m2": 312
+  },
+  {
+   "key": "w1486711646",
+   "name": "Arbor of the Plum Wind",
+   "result": "surface",
+   "lidar_m": 3.2,
+   "osm_m": null,
+   "area_m2": 22
+  },
+  {
+   "key": "w770078732",
+   "name": "Japanese Garden Maintenance Shed",
+   "result": "levels",
+   "lidar_m": 3.1,
+   "osm_m": null,
+   "area_m2": 81
+  },
+  {
+   "key": "w770078733",
+   "name": "Restrooms",
+   "result": "levels",
+   "lidar_m": 3.0,
+   "osm_m": null,
+   "area_m2": 62
+  },
+  {
+   "key": "w195936174",
+   "name": "Experimental Greenhouse",
+   "result": "levels",
+   "lidar_m": 2.9,
+   "osm_m": null,
+   "area_m2": 105
+  },
+  {
+   "key": "w1393657204",
+   "name": "Fiddlehead Fern Cafe",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 197
+  },
+  {
+   "key": "w1592925421",
+   "name": "Green House Venture Education Center",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 433
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 6642570,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 5.1,
+  "contrast_after_m": 5.57
+ },
+ "counts": {
+  "surface": 391,
+  "levels": 113,
+  "absent": 1
+ },
+ "cells": [
+  "7731_-14107",
+  "7731_-14108",
+  "7731_-14109"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w1295820449",
+   "name": "Everly On The Loop",
+   "result": "levels",
+   "lidar_m": 63.2,
+   "osm_m": null,
+   "area_m2": 3384
+  },
+  {
+   "key": "w312743938",
+   "name": "Albert Hall Apartments",
+   "result": "levels",
+   "lidar_m": 12.6,
+   "osm_m": null,
+   "area_m2": 276
+  },
+  {
+   "key": "r11559011.0",
+   "name": "KIPP Victory Academy",
+   "result": "levels",
+   "lidar_m": 11.4,
+   "osm_m": null,
+   "area_m2": 2789
+  },
+  {
+   "key": "r20673110.0",
+   "name": "Washington University Family Learning Center by Bright Horizons",
+   "result": "levels",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 1526
+  },
+  {
+   "key": "w255612326",
+   "name": "Delmar Station",
+   "result": "surface",
+   "lidar_m": 9.1,
+   "osm_m": null,
+   "area_m2": 385
+  },
+  {
+   "key": "w449447369",
+   "name": "Delmar Hall",
+   "result": "levels",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 969
+  },
+  {
+   "key": "w1501128511",
+   "name": "Saddler Residential Care",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 460
+  },
+  {
+   "key": "w644132583",
+   "name": "Christ Deliverance Ministry",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 409
+  },
+  {
+   "key": "w620513685",
+   "name": "Family Dollar",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 790
+  },
+  {
+   "key": "w1497477716",
+   "name": "Dr. Byron K. Keith, DDS",
+   "result": "levels",
+   "lidar_m": 3.4,
+   "osm_m": null,
+   "area_m2": 134
+  }
+ ]
+}

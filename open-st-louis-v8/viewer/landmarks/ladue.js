@@ -1,0 +1,38 @@
+// Ladue Horton Watkins High School. Plan traced from the June 2022 aerial; heights of the older parts from the
+// February 2017 lidar. The classroom wing opened in 2018, after the flight, so its height is judged from its
+// shadow. Wall materials, windows and signs are guesses: no photos were available.
+import { Kit, P } from './kit.js';
+
+const m = ([x, y]) => [(x - 495) * .4, (375 - y) * .4];       // traced in 0.4 m picture squares
+export function ladueHigh() {
+  const k = new Kit(), B = 'redbrick', R = 'roofing', G = 'darkglass', A = 'aluminium', W = 'white', base = -2;
+  const block = (px, h, mat = B, o = {}) => { const p = px.map(m); k.prism(mat, p, base, h, { cap: R }); const c = p.reduce((s, q, i) => { const r = p[(i + 1) % p.length]; return s + q[0] * r[1] - r[0] * q[1]; }, 0) < 0 ? [...p].reverse() : p;
+    c.forEach((a, i) => { const b = c[(i + 1) % c.length], L = Math.hypot(b[0] - a[0], b[1] - a[1]); if (L < 1) return; const nx = (b[1] - a[1]) / L, ny = -(b[0] - a[0]) / L, mid = [(a[0] + b[0]) / 2 + nx * .12, (a[1] + b[1]) / 2 + ny * .12], deg = Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI; k.box(o.trim || A, ...mid, h - .5, h + .55, L + .3, .4, { deg });
+      if (o.floors && L > 5) k.along(...a, ...b, Math.max(1, Math.round(L / (o.bay || 4.2))), (u, v, d) => { for (let f = 0; f < o.floors; f++) k.window(u, v, (o.sill ?? 1) + f * (o.fh || 4), o.ww || 3, o.wh || 2.1, d, { mull: o.mull || 3, bars: 2, frame: A, t: .1 }); });
+      if (o.band && L > 5) for (const y of o.band) k.box('limestone', ...mid, y, y + .35, L, .3, { deg }); }); };
+  const units = (list, h) => { for (const [x, y, a, b, t] of list) k.box('concrete', ...m([x, y]), h, h + t, a * .4, b * .4); };
+  // Gyms on the west side
+  block([[254, 180], [337, 180], [337, 268], [254, 268]], 10.6, B, { band: [6.4] }); block([[250, 268], [337, 268], [337, 342], [250, 342]], 12.8, B, { band: [6.4, 10] });
+  k.gable(R, B, ...((a, b) => [a[0], b[0], b[1], a[1]])(m([256, 182]), m([335, 266])), 10.8, 12, 'v', 0);
+  // Main gym with its lower ring
+  block([[358, 146], [520, 146], [520, 158], [535, 158], [535, 296], [410, 296], [400, 262], [358, 262]], 7.4, B, { floors: 1, sill: 3.4, bay: 5 }); block([[385, 158], [520, 158], [520, 262], [385, 262]], 12.2, B, { band: [9] }); units([[372, 165, 12, 20, 2.4], [372, 195, 12, 26, 2], [372, 232, 12, 20, 2.4], [430, 280, 18, 14, 2.2], [470, 280, 16, 16, 2], [505, 282, 14, 14, 2.2], [410, 150, 30, 8, 1.6], [470, 150, 30, 8, 1.6]], 7.4);
+  block([[535, 192], [615, 192], [615, 240], [535, 240]], 10.8, B, { band: [6] }); block([[535, 240], [552, 240], [552, 345], [510, 345], [510, 300], [535, 300]], 8.2, B); block([[552, 262], [615, 262], [615, 338], [552, 338]], 10.2, B, { floors: 1, sill: 5 }); for (let i = 0; i < 5; i++) k.box('clearglass', ...m([584, 272 + i * 14]), 10.2, 11, 20, 2.6); block([[552, 240], [688, 240], [688, 262], [552, 262]], 5.6, B, { floors: 1, sill: .9 }); block([[615, 262], [688, 262], [688, 338], [615, 338]], 5.8, B, { floors: 1, sill: .9 }); units([[640, 285, 14, 10, 1.6], [662, 315, 12, 12, 1.4]], 5.8);
+  // The 1950s front: brown shingle roofs facing Warson Road
+  const pitch = (x0, y0, x1, y1, e, r, ax) => { const [a, b] = [m([x0, y1]), m([x1, y0])]; k.prism(B, [[a[0], a[1]], [b[0], a[1]], [b[0], b[1]], [a[0], b[1]]], base, e, { cap: null }); k.gable('slate', B, a[0], b[0], a[1], b[1], e, r, ax, .7); k.box(W, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2, e - .35, e, b[0] - a[0] + .6, b[1] - a[1] + .6); return [a, b]; };
+  const rows = (a, b, n, side, fl = 2) => k.along(...a, ...b, n, (u, v, d) => { for (let f = 0; f < fl; f++) k.window(u, v, 1 + f * 3.7, 2.2, 1.9, d, { mull: 2, bars: 3, frame: W, t: .16 }); }, side);
+  pitch(614, 338, 690, 361, 8, 12, 'u'); pitch(638, 361, 668, 489, 8, 12, 'v'); pitch(612, 488, 690, 513, 8, 12, 'u'); rows(m([668, 489]), m([668, 361]), 13, 1); rows(m([690, 361]), m([690, 338]), 2, 1); rows(m([690, 513]), m([690, 488]), 2, 1); block([[614, 361], [638, 361], [638, 489], [614, 489]], 9, B, { floors: 2, fh: 3.7 });
+  { const [x, y] = m([668, 425]); k.box(W, x + 2.4, y, 7.2, 8, 5.4, 9); for (const s of [-3.6, -1.2, 1.2, 3.6]) k.column(W, x + 4.4, y + s, 0, 7.2, .32); k.gable('slate', W, x - 1, x + 5.2, y - 4.6, y + 4.6, 8, 10.6, 'u', .3); k.window(x + .02, y, .2, 3.4, 3.2, 0, { mull: 4, frame: W, t: .3 }); k.box('blue', x + 5.35, y, 7.35, 7.85, .1, 7.6); }
+  // Corridor spine and link, with glass on the courtyard
+  block([[525, 345], [552, 345], [552, 513], [525, 513]], 10.6, B, { floors: 2, bay: 5, fh: 4.4 }); block([[552, 360], [614, 360], [614, 378], [552, 378]], 7.4, G, { trim: A }); block([[552, 440], [614, 440], [614, 456], [552, 456]], 7.4, G, { trim: A }); units([[537, 372, 12, 16, 2], [537, 420, 12, 20, 2.2], [537, 470, 12, 16, 2]], 10.6);
+  // 2018 classroom wing: three storeys, stepped and slightly fanned
+  const wing = { floors: 3, fh: 4.1, sill: .9, bay: 5.4, ww: 4.2, wh: 2.4, mull: 4, band: [4.4, 8.5] }; block([[356, 366], [372, 356], [462, 356], [525, 362], [525, 500], [505, 506], [470, 530], [344, 494], [340, 480], [308, 470], [313, 382], [356, 382]], 12.6, B, wing); block([[400, 418], [510, 425], [505, 500], [400, 470]], 14.6, A); { const a = m([470, 530]), b = m([344, 494]); k.along(...b, ...a, 14, (u, v, d) => k.window(u, v, .3, 2.2, 11.4, d, { mull: 2, bars: 6, frame: A, t: .08, glass: 'glass' })); const c = [(a[0] + b[0]) / 2 - .6, (a[1] + b[1]) / 2 - 1.6]; k.box(W, ...c, 12.4, 13, 52, 3.6, { deg: Math.atan2(a[1] - b[1], a[0] - b[0]) * 57.296 }); }
+  units([[330, 420, 10, 10, 2], [330, 445, 12, 16, 2.2], [420, 385, 30, 14, 1.8], [470, 390, 24, 12, 1.6], [360, 478, 34, 10, 1.4]], 12.6); units([[440, 445, 20, 12, 1.6], [485, 460, 12, 18, 1.8]], 14.6);
+  // Performing arts end
+  block([[545, 513], [612, 513], [670, 513], [676, 560], [672, 600], [650, 606], [636, 606], [560, 606], [508, 608], [510, 530]], 9.6, B, { band: [5] }); block([[582, 515], [640, 515], [640, 570], [582, 570]], 13.4, B, { band: [10.5] }); { const arc = Array.from({ length: 9 }, (_, i) => m([670 + 9 * Math.sin(i / 8 * Math.PI), 515 + i * 11])); arc.slice(1).forEach((b, i) => { const a = arc[i]; k.quad(G, P(...b, 0), P(...a, 0), P(...a, 8.4), P(...b, 8.4)); k.quad(G, P(...a, 0), P(...b, 0), P(...b, 8.4), P(...a, 8.4)); k.bar(A, [...a, 0], [...a, 8.4], .12, 4); }); }
+  block([[508, 608], [636, 606], [636, 660], [578, 658]], 8.4, B, { floors: 1, sill: 2.6 }); pitch(598, 606, 652, 680, 7, 10.4, 'v'); units([[560, 545, 14, 18, 2.2], [530, 570, 12, 16, 2], [600, 590, 20, 8, 1.4]], 9.6);
+  // Stadium: field, track lines, goal posts, home stand and lights
+  { const c = m([125, 20]), t = 8.5, q = t * Math.PI / 180, F = (u, v) => [c[0] + u * Math.cos(q) - v * Math.sin(q), c[1] + u * Math.sin(q) + v * Math.cos(q)]; for (const s of [-1, 1]) { const o = F(0, s * 54.9); k.bar('yellow', [...o, 0], [...o, 3], .09, 6); for (const e of [-1, 1]) { const g = F(e * 3.55, s * 54.9); k.bar('yellow', [...g, 3], [...g, 9.1], .06, 5); k.bar('yellow', [...o, 3], [...g, 3], .07, 5); } }
+    for (let r = 0; r < 12; r++) { const a = m([238 + r * 3.2, 20]); k.box('blue', ...a, base, .8 + r * .42, 1.28, 62, { deg: 8.5 }); k.box('aluminium', ...a, .8 + r * .42, .95 + r * .42, .5, 62, { deg: 8.5 }); } const pb = m([284, 14]); k.box(W, ...pb, 6, 9.6, 3.6, 22, { deg: 8.5 }); k.box(G, pb[0] - 1.9, pb[1], 7, 8.8, .1, 20, { deg: 8.5 });
+    for (const [u, v] of [[-42, 34], [-42, -30], [50, 34], [50, -34]]) { const a = F(u, v); k.cyl('steel', ...a, 0, 24, .28, .16, 8); k.box('steel', ...a, 22, 25, .4, 4.4, { deg: 8.5 }); for (let i = 0; i < 6; i++) k.box(W, a[0] - Math.sign(u) * .3, a[1] + (i % 3 - 1) * 1.4, i < 3 ? 22.3 : 23.8, i < 3 ? 23.3 : 24.8, .3, .9, { deg: 8.5 }); } }
+  return k;
+}

@@ -1,0 +1,2370 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 54036679,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.15,
+  "contrast_after_m": 4.49
+ },
+ "counts": {
+  "surface": 5333,
+  "levels": 950,
+  "absent": 38
+ },
+ "cells": [
+  "7728_-14110",
+  "7728_-14111",
+  "7728_-14112",
+  "7728_-14113",
+  "7728_-14114",
+  "7728_-14115",
+  "7728_-14116",
+  "7728_-14117",
+  "7728_-14118",
+  "7729_-14110",
+  "7729_-14111",
+  "7729_-14112",
+  "7729_-14113",
+  "7729_-14114",
+  "7729_-14115",
+  "7729_-14116",
+  "7729_-14117",
+  "7729_-14118",
+  "7730_-14110",
+  "7730_-14111",
+  "7730_-14112",
+  "7730_-14113",
+  "7730_-14114",
+  "7730_-14115",
+  "7730_-14116",
+  "7730_-14117",
+  "7730_-14118",
+  "7731_-14110",
+  "7731_-14111",
+  "7731_-14112",
+  "7731_-14113",
+  "7731_-14114",
+  "7731_-14115",
+  "7731_-14116",
+  "7731_-14117",
+  "7731_-14118"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w999299303",
+   "name": null,
+   "result": "levels",
+   "lidar_m": 8.5,
+   "osm_m": 20.0,
+   "area_m2": 403
+  },
+  {
+   "key": "w1447254888",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 16.3,
+   "osm_m": 6.0,
+   "area_m2": 141
+  },
+  {
+   "key": "w999299304",
+   "name": null,
+   "result": "levels",
+   "lidar_m": 10.0,
+   "osm_m": 20.0,
+   "area_m2": 220
+  },
+  {
+   "key": "w1225518052",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 19.3,
+   "osm_m": 12.0,
+   "area_m2": 142
+  },
+  {
+   "key": "w1225503521",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 18.3,
+   "osm_m": 12.0,
+   "area_m2": 129
+  },
+  {
+   "key": "w1225518057",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": 12.0,
+   "area_m2": 76
+  },
+  {
+   "key": "w1225518067",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": 12.0,
+   "area_m2": 113
+  },
+  {
+   "key": "w1225503533",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": 12.0,
+   "area_m2": 110
+  },
+  {
+   "key": "w1225518059",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": 12.0,
+   "area_m2": 110
+  },
+  {
+   "key": "w1225518055",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 7.9,
+   "osm_m": 12.0,
+   "area_m2": 157
+  },
+  {
+   "key": "w1225518076",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 7.9,
+   "osm_m": 12.0,
+   "area_m2": 177
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "w700899466",
+   "name": "The Plaza in Clayton Residences",
+   "result": "surface",
+   "lidar_m": 118.1,
+   "osm_m": null,
+   "area_m2": 1299
+  },
+  {
+   "key": "w244043172",
+   "name": "The Sevens Building",
+   "result": "surface",
+   "lidar_m": 95.9,
+   "osm_m": null,
+   "area_m2": 1086
+  },
+  {
+   "key": "w587766024",
+   "name": "Pierre Laclede Center Tower 2",
+   "result": "levels",
+   "lidar_m": 93.4,
+   "osm_m": null,
+   "area_m2": 1458
+  },
+  {
+   "key": "w605711817",
+   "name": "Hanley Corporate Tower",
+   "result": "levels",
+   "lidar_m": 83.3,
+   "osm_m": 84.0,
+   "area_m2": 2048
+  },
+  {
+   "key": "w620753152",
+   "name": "Centene Corporation",
+   "result": "levels",
+   "lidar_m": 78.2,
+   "osm_m": 79.0,
+   "area_m2": 2613
+  },
+  {
+   "key": "w664032035",
+   "name": "PNC Center",
+   "result": "levels",
+   "lidar_m": 73.6,
+   "osm_m": null,
+   "area_m2": 4246
+  },
+  {
+   "key": "r18534740.0",
+   "name": "Park Tower Condominium",
+   "result": "surface",
+   "lidar_m": 73.6,
+   "osm_m": null,
+   "area_m2": 831
+  },
+  {
+   "key": "w587766025",
+   "name": "Pierre Laclede Center Tower 1",
+   "result": "surface",
+   "lidar_m": 68.1,
+   "osm_m": 61.0,
+   "area_m2": 1526
+  },
+  {
+   "key": "w620750712",
+   "name": "Energizer Center",
+   "result": "surface",
+   "lidar_m": 66.0,
+   "osm_m": null,
+   "area_m2": 1730
+  },
+  {
+   "key": "w620750714",
+   "name": "Shaw Park Plaza",
+   "result": "levels",
+   "lidar_m": 65.5,
+   "osm_m": null,
+   "area_m2": 2593
+  },
+  {
+   "key": "w620750711",
+   "name": "Caleres Center",
+   "result": "levels",
+   "lidar_m": 62.0,
+   "osm_m": 57.0,
+   "area_m2": 2435
+  },
+  {
+   "key": "w703230927",
+   "name": "Whitehall Condominiums",
+   "result": "levels",
+   "lidar_m": 60.0,
+   "osm_m": null,
+   "area_m2": 1097
+  },
+  {
+   "key": "w247339224",
+   "name": "Saint Louis County Jail",
+   "result": "surface",
+   "lidar_m": 59.9,
+   "osm_m": null,
+   "area_m2": 4737
+  },
+  {
+   "key": "w247338655",
+   "name": "Ritz-Carlton Hotel St. Louis",
+   "result": "levels",
+   "lidar_m": 58.3,
+   "osm_m": null,
+   "area_m2": 6954
+  },
+  {
+   "key": "w312982571",
+   "name": "Lawrence K. Roos County Administration Building",
+   "result": "levels",
+   "lidar_m": 53.0,
+   "osm_m": null,
+   "area_m2": 1425
+  },
+  {
+   "key": "w778242501",
+   "name": "Le Meridien St. Louis Clayton",
+   "result": "levels",
+   "lidar_m": 47.6,
+   "osm_m": null,
+   "area_m2": 2561
+  },
+  {
+   "key": "w655093480",
+   "name": "7711 Carondelet",
+   "result": "surface",
+   "lidar_m": 39.2,
+   "osm_m": null,
+   "area_m2": 1162
+  },
+  {
+   "key": "w312745035",
+   "name": "University City City Hall",
+   "result": "surface",
+   "lidar_m": 39.0,
+   "osm_m": null,
+   "area_m2": 590
+  },
+  {
+   "key": "w380267094",
+   "name": "Bank of America",
+   "result": "surface",
+   "lidar_m": 38.9,
+   "osm_m": null,
+   "area_m2": 1181
+  },
+  {
+   "key": "w120127038",
+   "name": "Saint Louis County Court House",
+   "result": "levels",
+   "lidar_m": 37.8,
+   "osm_m": null,
+   "area_m2": 11035
+  },
+  {
+   "key": "w247338117",
+   "name": "Crescent Condominiums",
+   "result": "levels",
+   "lidar_m": 37.3,
+   "osm_m": null,
+   "area_m2": 4196
+  },
+  {
+   "key": "w664032036",
+   "name": "County Credit Union",
+   "result": "surface",
+   "lidar_m": 36.5,
+   "osm_m": null,
+   "area_m2": 1185
+  },
+  {
+   "key": "w699860864",
+   "name": "Clayton Plaza Hotel",
+   "result": "surface",
+   "lidar_m": 32.6,
+   "osm_m": null,
+   "area_m2": 2398
+  },
+  {
+   "key": "w132457468",
+   "name": "Clayton Metrolink Parking Garage",
+   "result": "surface",
+   "lidar_m": 30.9,
+   "osm_m": null,
+   "area_m2": 4965
+  },
+  {
+   "key": "w112889068",
+   "name": "Charles F. Knight Center",
+   "result": "surface",
+   "lidar_m": 30.4,
+   "osm_m": null,
+   "area_m2": 2599
+  },
+  {
+   "key": "w312982572",
+   "name": "Saint Louis County Police Department",
+   "result": "surface",
+   "lidar_m": 30.3,
+   "osm_m": null,
+   "area_m2": 2144
+  },
+  {
+   "key": "w238681429",
+   "name": "Moonrise Hotel",
+   "result": "surface",
+   "lidar_m": 29.6,
+   "osm_m": null,
+   "area_m2": 1430
+  },
+  {
+   "key": "w111861292",
+   "name": "Somers Family Hall",
+   "result": "surface",
+   "lidar_m": 29.5,
+   "osm_m": null,
+   "area_m2": 2286
+  },
+  {
+   "key": "w620750717",
+   "name": "Maryland Plaza",
+   "result": "surface",
+   "lidar_m": 29.3,
+   "osm_m": null,
+   "area_m2": 1657
+  },
+  {
+   "key": "w619919737",
+   "name": "Memorial Presbyterian Church",
+   "result": "surface",
+   "lidar_m": 29.1,
+   "osm_m": null,
+   "area_m2": 2246
+  },
+  {
+   "key": "w899660192",
+   "name": "Knight Hall",
+   "result": "surface",
+   "lidar_m": 28.9,
+   "osm_m": null,
+   "area_m2": 1736
+  },
+  {
+   "key": "w381084638",
+   "name": "Grace Methodist Episcopal Church",
+   "result": "surface",
+   "lidar_m": 28.8,
+   "osm_m": null,
+   "area_m2": 1450
+  },
+  {
+   "key": "w272609354",
+   "name": "500 Corporate Park",
+   "result": "surface",
+   "lidar_m": 28.3,
+   "osm_m": null,
+   "area_m2": 3857
+  },
+  {
+   "key": "w272610253",
+   "name": "600 Corporate Park",
+   "result": "surface",
+   "lidar_m": 27.3,
+   "osm_m": null,
+   "area_m2": 4109
+  },
+  {
+   "key": "w44076778",
+   "name": "Brookings Hall",
+   "result": "surface",
+   "lidar_m": 27.2,
+   "osm_m": null,
+   "area_m2": 1999
+  },
+  {
+   "key": "r1159116.0",
+   "name": "Anheuser-Busch Hall",
+   "result": "levels",
+   "lidar_m": 26.6,
+   "osm_m": null,
+   "area_m2": 3198
+  },
+  {
+   "key": "w120125030",
+   "name": "Seigle Hall",
+   "result": "surface",
+   "lidar_m": 25.6,
+   "osm_m": null,
+   "area_m2": 3102
+  },
+  {
+   "key": "w312981761",
+   "name": "Scientology St. Louis",
+   "result": "surface",
+   "lidar_m": 25.5,
+   "osm_m": null,
+   "area_m2": 532
+  },
+  {
+   "key": "w664546504",
+   "name": "Wydown United Church",
+   "result": "surface",
+   "lidar_m": 25.1,
+   "osm_m": null,
+   "area_m2": 1038
+  },
+  {
+   "key": "w635211151",
+   "name": "All Saints Catholic Church",
+   "result": "surface",
+   "lidar_m": 25.0,
+   "osm_m": null,
+   "area_m2": 766
+  },
+  {
+   "key": "w272611904",
+   "name": "700 Corporate Park",
+   "result": "levels",
+   "lidar_m": 24.7,
+   "osm_m": null,
+   "area_m2": 2569
+  },
+  {
+   "key": "w44076320",
+   "name": "Whitaker Hall",
+   "result": "surface",
+   "lidar_m": 23.7,
+   "osm_m": null,
+   "area_m2": 2502
+  },
+  {
+   "key": "w312982938",
+   "name": "University United Methodist Church",
+   "result": "surface",
+   "lidar_m": 23.6,
+   "osm_m": null,
+   "area_m2": 1492
+  },
+  {
+   "key": "w633120959",
+   "name": "McCarthy House",
+   "result": "surface",
+   "lidar_m": 23.2,
+   "osm_m": null,
+   "area_m2": 405
+  },
+  {
+   "key": "w312992099",
+   "name": "560 Music Center",
+   "result": "surface",
+   "lidar_m": 22.8,
+   "osm_m": null,
+   "area_m2": 3193
+  },
+  {
+   "key": "w543845047",
+   "name": "Eliot B House",
+   "result": "surface",
+   "lidar_m": 22.7,
+   "osm_m": null,
+   "area_m2": 1353
+  },
+  {
+   "key": "w312983596",
+   "name": "Private Home Care",
+   "result": "surface",
+   "lidar_m": 22.7,
+   "osm_m": null,
+   "area_m2": 643
+  },
+  {
+   "key": "w255612744",
+   "name": "AT&T",
+   "result": "surface",
+   "lidar_m": 22.7,
+   "osm_m": null,
+   "area_m2": 2061
+  },
+  {
+   "key": "w185357800",
+   "name": "Umrath House",
+   "result": "surface",
+   "lidar_m": 22.6,
+   "osm_m": null,
+   "area_m2": 2319
+  },
+  {
+   "key": "w911296886",
+   "name": "Bauer Hall",
+   "result": "surface",
+   "lidar_m": 22.5,
+   "osm_m": null,
+   "area_m2": 973
+  },
+  {
+   "key": "w136596327",
+   "name": "Liggett House",
+   "result": "surface",
+   "lidar_m": 22.2,
+   "osm_m": null,
+   "area_m2": 847
+  },
+  {
+   "key": "w120125041",
+   "name": "Jolley Hall",
+   "result": "surface",
+   "lidar_m": 22.0,
+   "osm_m": null,
+   "area_m2": 984
+  },
+  {
+   "key": "w697501450",
+   "name": "The Barton",
+   "result": "surface",
+   "lidar_m": 21.9,
+   "osm_m": null,
+   "area_m2": 5763
+  },
+  {
+   "key": "w44077043",
+   "name": "Wrighton Hall",
+   "result": "surface",
+   "lidar_m": 21.6,
+   "osm_m": null,
+   "area_m2": 2847
+  },
+  {
+   "key": "w461391323",
+   "name": "Hillman Hall",
+   "result": "levels",
+   "lidar_m": 21.6,
+   "osm_m": null,
+   "area_m2": 2212
+  },
+  {
+   "key": "w635124760",
+   "name": "Trinity Presbyterian Church",
+   "result": "surface",
+   "lidar_m": 21.6,
+   "osm_m": null,
+   "area_m2": 1309
+  },
+  {
+   "key": "w111861297",
+   "name": "McDonnell Hall",
+   "result": "surface",
+   "lidar_m": 21.5,
+   "osm_m": null,
+   "area_m2": 1915
+  },
+  {
+   "key": "w697027368",
+   "name": "Brauer Hall",
+   "result": "surface",
+   "lidar_m": 21.5,
+   "osm_m": null,
+   "area_m2": 3243
+  },
+  {
+   "key": "w912968538",
+   "name": "Washington University West Campus",
+   "result": "levels",
+   "lidar_m": 21.1,
+   "osm_m": null,
+   "area_m2": 5286
+  },
+  {
+   "key": "w620135606",
+   "name": "The Church of St. Michael and St. George",
+   "result": "surface",
+   "lidar_m": 20.8,
+   "osm_m": null,
+   "area_m2": 908
+  },
+  {
+   "key": "w112889064",
+   "name": "Bayer Laboratory",
+   "result": "levels",
+   "lidar_m": 20.3,
+   "osm_m": null,
+   "area_m2": 633
+  },
+  {
+   "key": "w136596334",
+   "name": "Lien House",
+   "result": "surface",
+   "lidar_m": 20.2,
+   "osm_m": null,
+   "area_m2": 1621
+  },
+  {
+   "key": "w111861290",
+   "name": "Bryan Hall",
+   "result": "surface",
+   "lidar_m": 20.0,
+   "osm_m": null,
+   "area_m2": 1193
+  },
+  {
+   "key": "w664037353",
+   "name": "Saint Joseph Catholic Church",
+   "result": "surface",
+   "lidar_m": 19.9,
+   "osm_m": null,
+   "area_m2": 777
+  },
+  {
+   "key": "w136596326",
+   "name": "Dardick House",
+   "result": "surface",
+   "lidar_m": 19.8,
+   "osm_m": null,
+   "area_m2": 1273
+  },
+  {
+   "key": "w197251653",
+   "name": "Ryan Hall",
+   "result": "surface",
+   "lidar_m": 19.7,
+   "osm_m": null,
+   "area_m2": 1627
+  },
+  {
+   "key": "w917590741",
+   "name": "Blewett Hall",
+   "result": "surface",
+   "lidar_m": 19.7,
+   "osm_m": null,
+   "area_m2": 312
+  },
+  {
+   "key": "w899660194",
+   "name": "McMillen Laboratory",
+   "result": "surface",
+   "lidar_m": 19.7,
+   "osm_m": null,
+   "area_m2": 1181
+  },
+  {
+   "key": "w505587642",
+   "name": "Gerdine House",
+   "result": "surface",
+   "lidar_m": 19.5,
+   "osm_m": null,
+   "area_m2": 294
+  },
+  {
+   "key": "w912968537",
+   "name": "West Campus Garage",
+   "result": "surface",
+   "lidar_m": 19.4,
+   "osm_m": null,
+   "area_m2": 5870
+  },
+  {
+   "key": "w136596325",
+   "name": "Nemerov House",
+   "result": "surface",
+   "lidar_m": 19.3,
+   "osm_m": null,
+   "area_m2": 1206
+  },
+  {
+   "key": "w111861293",
+   "name": "Mallinckrodt Student Center",
+   "result": "surface",
+   "lidar_m": 19.2,
+   "osm_m": null,
+   "area_m2": 4270
+  },
+  {
+   "key": "w185357805",
+   "name": "Green Hall",
+   "result": "surface",
+   "lidar_m": 19.1,
+   "osm_m": null,
+   "area_m2": 1713
+  },
+  {
+   "key": "w1226013972",
+   "name": "Elsah",
+   "result": "surface",
+   "lidar_m": 18.7,
+   "osm_m": null,
+   "area_m2": 274
+  },
+  {
+   "key": "w543845059",
+   "name": "Koenig House",
+   "result": "surface",
+   "lidar_m": 18.6,
+   "osm_m": null,
+   "area_m2": 1418
+  },
+  {
+   "key": "w543845052",
+   "name": "Zetcher House",
+   "result": "surface",
+   "lidar_m": 18.5,
+   "osm_m": null,
+   "area_m2": 2525
+  },
+  {
+   "key": "w111861298",
+   "name": "Crow Hall",
+   "result": "surface",
+   "lidar_m": 18.5,
+   "osm_m": null,
+   "area_m2": 1275
+  },
+  {
+   "key": "w505573514",
+   "name": "New House",
+   "result": "surface",
+   "lidar_m": 18.3,
+   "osm_m": null,
+   "area_m2": 541
+  },
+  {
+   "key": "w617281833",
+   "name": "Missouri Historical Society Library and Research Center",
+   "result": "levels",
+   "lidar_m": 18.0,
+   "osm_m": null,
+   "area_m2": 3393
+  },
+  {
+   "key": "w703993657",
+   "name": "Whittemore House",
+   "result": "surface",
+   "lidar_m": 17.8,
+   "osm_m": null,
+   "area_m2": 981
+  },
+  {
+   "key": "w120127036",
+   "name": "Clayton High School",
+   "result": "surface",
+   "lidar_m": 17.8,
+   "osm_m": null,
+   "area_m2": 9674
+  },
+  {
+   "key": "w318948776",
+   "name": "Hampton Inn and Suites Clayton/St Louis-Galleria Area",
+   "result": "surface",
+   "lidar_m": 17.8,
+   "osm_m": null,
+   "area_m2": 1785
+  },
+  {
+   "key": "w303356811",
+   "name": "Village East",
+   "result": "surface",
+   "lidar_m": 17.8,
+   "osm_m": null,
+   "area_m2": 1444
+  },
+  {
+   "key": "w697623190",
+   "name": "Episcopal Church of the Holy Communion",
+   "result": "surface",
+   "lidar_m": 17.7,
+   "osm_m": null,
+   "area_m2": 1060
+  },
+  {
+   "key": "w112889071",
+   "name": "Village House",
+   "result": "surface",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 1982
+  },
+  {
+   "key": "w623233378",
+   "name": "New Cote Brilliante Church of God",
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 1464
+  },
+  {
+   "key": "w44076776",
+   "name": "McMillan Hall",
+   "result": "surface",
+   "lidar_m": 17.4,
+   "osm_m": null,
+   "area_m2": 2140
+  },
+  {
+   "key": "w185357793",
+   "name": "Mudd House",
+   "result": "surface",
+   "lidar_m": 17.3,
+   "osm_m": null,
+   "area_m2": 1151
+  },
+  {
+   "key": "w120125029",
+   "name": "Urbauer Hall",
+   "result": "surface",
+   "lidar_m": 17.3,
+   "osm_m": null,
+   "area_m2": 1523
+  },
+  {
+   "key": "w185357795",
+   "name": "Olin Library",
+   "result": "levels",
+   "lidar_m": 17.3,
+   "osm_m": null,
+   "area_m2": 4936
+  },
+  {
+   "key": "w111861294",
+   "name": "Compton Laboratory",
+   "result": "levels",
+   "lidar_m": 17.2,
+   "osm_m": null,
+   "area_m2": 1490
+  },
+  {
+   "key": "w112889074",
+   "name": "Rebstock Hall",
+   "result": "surface",
+   "lidar_m": 17.1,
+   "osm_m": null,
+   "area_m2": 1245
+  },
+  {
+   "key": "w44076461",
+   "name": "Scott Rudolph Hall",
+   "result": "surface",
+   "lidar_m": 17.1,
+   "osm_m": null,
+   "area_m2": 2940
+  },
+  {
+   "key": "w136596328",
+   "name": "Gregg House",
+   "result": "surface",
+   "lidar_m": 17.0,
+   "osm_m": null,
+   "area_m2": 1676
+  },
+  {
+   "key": "r12372248.0",
+   "name": "Simon Hall",
+   "result": "surface",
+   "lidar_m": 16.9,
+   "osm_m": null,
+   "area_m2": 4345
+  },
+  {
+   "key": "w335079154",
+   "name": "Our Lady of Lourdes Parish",
+   "result": "surface",
+   "lidar_m": 16.8,
+   "osm_m": null,
+   "area_m2": 933
+  },
+  {
+   "key": "w136596333",
+   "name": "Thomas H. Eliot House",
+   "result": "surface",
+   "lidar_m": 16.6,
+   "osm_m": null,
+   "area_m2": 1382
+  },
+  {
+   "key": "w44078280",
+   "name": "Umrath Hall",
+   "result": "surface",
+   "lidar_m": 16.5,
+   "osm_m": null,
+   "area_m2": 1355
+  },
+  {
+   "key": "w1497376116",
+   "name": "LOCAL on Delmar",
+   "result": "surface",
+   "lidar_m": 16.5,
+   "osm_m": null,
+   "area_m2": 7880
+  },
+  {
+   "key": "w254429918",
+   "name": "The Pageant",
+   "result": "levels",
+   "lidar_m": 16.5,
+   "osm_m": null,
+   "area_m2": 2217
+  },
+  {
+   "key": "w185357811",
+   "name": "Graham Chapel",
+   "result": "surface",
+   "lidar_m": 16.4,
+   "osm_m": null,
+   "area_m2": 724
+  },
+  {
+   "key": "r8941465.0",
+   "name": "COCA",
+   "result": "surface",
+   "lidar_m": 16.4,
+   "osm_m": null,
+   "area_m2": 2926
+  },
+  {
+   "key": "w461391336",
+   "name": "Busch Hall",
+   "result": "surface",
+   "lidar_m": 16.3,
+   "osm_m": null,
+   "area_m2": 1431
+  },
+  {
+   "key": "w185357796",
+   "name": "Park House",
+   "result": "levels",
+   "lidar_m": 16.2,
+   "osm_m": null,
+   "area_m2": 1190
+  },
+  {
+   "key": "w620750718",
+   "name": "Maryland Park West",
+   "result": "levels",
+   "lidar_m": 16.2,
+   "osm_m": null,
+   "area_m2": 2249
+  },
+  {
+   "key": "w136596335",
+   "name": "Danforth House",
+   "result": "surface",
+   "lidar_m": 16.1,
+   "osm_m": null,
+   "area_m2": 1618
+  },
+  {
+   "key": "w335079314",
+   "name": "Rockwell House",
+   "result": "surface",
+   "lidar_m": 16.0,
+   "osm_m": null,
+   "area_m2": 118
+  },
+  {
+   "key": "w112889065",
+   "name": "Sumers Recreation Center",
+   "result": "surface",
+   "lidar_m": 16.0,
+   "osm_m": null,
+   "area_m2": 12832
+  },
+  {
+   "key": "w136596330",
+   "name": "Wheeler House",
+   "result": "surface",
+   "lidar_m": 15.9,
+   "osm_m": null,
+   "area_m2": 1216
+  },
+  {
+   "key": "w1592925422",
+   "name": "Niel S. Hirsch Center",
+   "result": "levels",
+   "lidar_m": 15.9,
+   "osm_m": null,
+   "area_m2": 972
+  },
+  {
+   "key": "w136596331",
+   "name": "Shepley House",
+   "result": "surface",
+   "lidar_m": 15.8,
+   "osm_m": null,
+   "area_m2": 1079
+  },
+  {
+   "key": "w635845798",
+   "name": "First Presbyterian Church of Saint Louis",
+   "result": "surface",
+   "lidar_m": 15.7,
+   "osm_m": null,
+   "area_m2": 1252
+  },
+  {
+   "key": "w422698562",
+   "name": "Wydown Middle School",
+   "result": "surface",
+   "lidar_m": 15.6,
+   "osm_m": null,
+   "area_m2": 6657
+  },
+  {
+   "key": "w120125037",
+   "name": "Lopata Hall",
+   "result": "levels",
+   "lidar_m": 15.6,
+   "osm_m": null,
+   "area_m2": 947
+  },
+  {
+   "key": "w1225268653",
+   "name": "Flynn Park Elementary School",
+   "result": "surface",
+   "lidar_m": 15.6,
+   "osm_m": null,
+   "area_m2": 3068
+  },
+  {
+   "key": "w120125032",
+   "name": "Mildred Lane Kemper Art Museum",
+   "result": "surface",
+   "lidar_m": 15.5,
+   "osm_m": null,
+   "area_m2": 2802
+  },
+  {
+   "key": "r8941464.0",
+   "name": "Lewis Center",
+   "result": "surface",
+   "lidar_m": 15.5,
+   "osm_m": null,
+   "area_m2": 3692
+  },
+  {
+   "key": "w272590873",
+   "name": "Barnes-Jewish Hospital Extended Care",
+   "result": "surface",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 2554
+  },
+  {
+   "key": "w197251657",
+   "name": "Anheuser-Busch Hall",
+   "result": "surface",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 1367
+  },
+  {
+   "key": "w120125028",
+   "name": "Goldfarb Hall",
+   "result": "levels",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 1149
+  },
+  {
+   "key": "w120125039",
+   "name": "Brown Hall",
+   "result": "surface",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 1237
+  },
+  {
+   "key": "r9226839.0",
+   "name": "Shaw Park Place Condominiums",
+   "result": "surface",
+   "lidar_m": 15.1,
+   "osm_m": null,
+   "area_m2": 1885
+  },
+  {
+   "key": "w136596323",
+   "name": "Danforth University Center",
+   "result": "surface",
+   "lidar_m": 15.1,
+   "osm_m": null,
+   "area_m2": 3968
+  },
+  {
+   "key": "w120125031",
+   "name": "Givens Hall",
+   "result": "surface",
+   "lidar_m": 15.1,
+   "osm_m": null,
+   "area_m2": 1205
+  },
+  {
+   "key": "w312982715",
+   "name": "Bais Abraham",
+   "result": "surface",
+   "lidar_m": 15.1,
+   "osm_m": null,
+   "area_m2": 542
+  },
+  {
+   "key": "w619919752",
+   "name": "Eighth Church of Christ, Scientist",
+   "result": "surface",
+   "lidar_m": 15.0,
+   "osm_m": null,
+   "area_m2": 1403
+  },
+  {
+   "key": "w44077048",
+   "name": "Cupples I Hall",
+   "result": "surface",
+   "lidar_m": 14.7,
+   "osm_m": null,
+   "area_m2": 1421
+  },
+  {
+   "key": "w620135607",
+   "name": "The St. Michael School of Clayton",
+   "result": "surface",
+   "lidar_m": 14.6,
+   "osm_m": null,
+   "area_m2": 1045
+  },
+  {
+   "key": "w700923535",
+   "name": "Life Sciences Building",
+   "result": "surface",
+   "lidar_m": 14.6,
+   "osm_m": null,
+   "area_m2": 872
+  },
+  {
+   "key": "w77848867",
+   "name": "Lucy and Stanley Lopata House",
+   "result": "surface",
+   "lidar_m": 14.6,
+   "osm_m": null,
+   "area_m2": 2027
+  },
+  {
+   "key": "w185357798",
+   "name": "Rutledge House",
+   "result": "levels",
+   "lidar_m": 14.1,
+   "osm_m": null,
+   "area_m2": 511
+  },
+  {
+   "key": "w111861296",
+   "name": "Cupples II Hall",
+   "result": "surface",
+   "lidar_m": 14.1,
+   "osm_m": null,
+   "area_m2": 1278
+  },
+  {
+   "key": "w112889069",
+   "name": "Busch Laboratory",
+   "result": "levels",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 382
+  },
+  {
+   "key": "w197251652",
+   "name": "Medaille Hall",
+   "result": "levels",
+   "lidar_m": 13.9,
+   "osm_m": null,
+   "area_m2": 1075
+  },
+  {
+   "key": "w911296894",
+   "name": "Snow Way Parking Garage",
+   "result": "levels",
+   "lidar_m": 13.9,
+   "osm_m": null,
+   "area_m2": 4255
+  },
+  {
+   "key": "w111861291",
+   "name": "Wilson Hall",
+   "result": "surface",
+   "lidar_m": 13.9,
+   "osm_m": null,
+   "area_m2": 989
+  },
+  {
+   "key": "w620750719",
+   "name": "Maryland Park East",
+   "result": "surface",
+   "lidar_m": 13.8,
+   "osm_m": null,
+   "area_m2": 1675
+  },
+  {
+   "key": "w197251651",
+   "name": "Dunham Student Activity Center",
+   "result": "surface",
+   "lidar_m": 13.7,
+   "osm_m": null,
+   "area_m2": 2142
+  },
+  {
+   "key": "w112889073",
+   "name": "Ann W. Olin Women's Building",
+   "result": "surface",
+   "lidar_m": 13.7,
+   "osm_m": null,
+   "area_m2": 1307
+  },
+  {
+   "key": "w697249227",
+   "name": "Ridgley Hall",
+   "result": "surface",
+   "lidar_m": 13.7,
+   "osm_m": null,
+   "area_m2": 927
+  },
+  {
+   "key": "w899660193",
+   "name": "Louderman Hall",
+   "result": "surface",
+   "lidar_m": 13.7,
+   "osm_m": null,
+   "area_m2": 1305
+  },
+  {
+   "key": "w120125033",
+   "name": "Bixby Hall",
+   "result": "surface",
+   "lidar_m": 13.7,
+   "osm_m": null,
+   "area_m2": 1158
+  },
+  {
+   "key": "w197251666",
+   "name": "East Building",
+   "result": "levels",
+   "lidar_m": 13.6,
+   "osm_m": null,
+   "area_m2": 1703
+  },
+  {
+   "key": "w245729305",
+   "name": "Duncker Hall",
+   "result": "surface",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 635
+  },
+  {
+   "key": "w1059730333",
+   "name": "Clayton Fire Department",
+   "result": "surface",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 762
+  },
+  {
+   "key": "w644601625",
+   "name": "University City Police Department",
+   "result": "surface",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 1359
+  },
+  {
+   "key": "w916169745",
+   "name": "Kappa Sigma",
+   "result": "surface",
+   "lidar_m": 13.4,
+   "osm_m": null,
+   "area_m2": 242
+  },
+  {
+   "key": "w185357814",
+   "name": "Sever Hall",
+   "result": "levels",
+   "lidar_m": 13.4,
+   "osm_m": null,
+   "area_m2": 582
+  },
+  {
+   "key": "w120127044",
+   "name": "Center of Clayton",
+   "result": "surface",
+   "lidar_m": 13.4,
+   "osm_m": null,
+   "area_m2": 9395
+  },
+  {
+   "key": "w381112558",
+   "name": "January Hall",
+   "result": "surface",
+   "lidar_m": 13.3,
+   "osm_m": null,
+   "area_m2": 720
+  },
+  {
+   "key": "w697249228",
+   "name": "Eads Hall",
+   "result": "surface",
+   "lidar_m": 13.2,
+   "osm_m": null,
+   "area_m2": 980
+  },
+  {
+   "key": "w380267095",
+   "name": "PNC Bank",
+   "result": "levels",
+   "lidar_m": 13.2,
+   "osm_m": null,
+   "area_m2": 545
+  },
+  {
+   "key": "w622164547",
+   "name": "Meramec Elementary School",
+   "result": "surface",
+   "lidar_m": 13.1,
+   "osm_m": null,
+   "area_m2": 2651
+  },
+  {
+   "key": "w255614245",
+   "name": "Delmar Gardens Apartments",
+   "result": "levels",
+   "lidar_m": 13.1,
+   "osm_m": null,
+   "area_m2": 862
+  },
+  {
+   "key": "r19472155.0",
+   "name": "Bemiston Place Apartments",
+   "result": "surface",
+   "lidar_m": 12.9,
+   "osm_m": null,
+   "area_m2": 4584
+  },
+  {
+   "key": "w621802244",
+   "name": "Wydown Forest Court Condominium",
+   "result": "surface",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 908
+  },
+  {
+   "key": "w639201681",
+   "name": "All Saints School",
+   "result": "surface",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 514
+  },
+  {
+   "key": "w617529192",
+   "name": "Enterprise Holdings Pavilion",
+   "result": "surface",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 287
+  },
+  {
+   "key": "r2649219.0",
+   "name": "Southwest Hall",
+   "result": "surface",
+   "lidar_m": 12.6,
+   "osm_m": null,
+   "area_m2": 1761
+  },
+  {
+   "key": "w916169744",
+   "name": "Sigma Alpha Epsilon",
+   "result": "surface",
+   "lidar_m": 12.6,
+   "osm_m": null,
+   "area_m2": 227
+  },
+  {
+   "key": "w620135602",
+   "name": "Central Seventh Day Adventist",
+   "result": "surface",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 956
+  },
+  {
+   "key": "w185357789",
+   "name": "Dauten House",
+   "result": "levels",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 512
+  },
+  {
+   "key": "w185357799",
+   "name": "Shanedling House",
+   "result": "levels",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 522
+  },
+  {
+   "key": "w912970928",
+   "name": "Seven Gables Inn Tribute Portfolio",
+   "result": "surface",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 779
+  },
+  {
+   "key": "w543845050",
+   "name": "Risa Commons",
+   "result": "surface",
+   "lidar_m": 12.3,
+   "osm_m": null,
+   "area_m2": 602
+  },
+  {
+   "key": "w335078122",
+   "name": "Bethel Lutheran Church",
+   "result": "surface",
+   "lidar_m": 12.3,
+   "osm_m": null,
+   "area_m2": 1118
+  },
+  {
+   "key": "w197251660",
+   "name": "Jack C. Taylor Library",
+   "result": "levels",
+   "lidar_m": 12.1,
+   "osm_m": null,
+   "area_m2": 1236
+  },
+  {
+   "key": "w185357807",
+   "name": "Hitzeman House",
+   "result": "surface",
+   "lidar_m": 12.1,
+   "osm_m": null,
+   "area_m2": 230
+  },
+  {
+   "key": "w185357810",
+   "name": "Hamsini House",
+   "result": "surface",
+   "lidar_m": 12.1,
+   "osm_m": null,
+   "area_m2": 197
+  },
+  {
+   "key": "w120125035",
+   "name": "Steinberg Hall",
+   "result": "levels",
+   "lidar_m": 12.1,
+   "osm_m": null,
+   "area_m2": 1252
+  },
+  {
+   "key": "w185357815",
+   "name": "Alpha Delta Phi",
+   "result": "surface",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 307
+  },
+  {
+   "key": "w617727879",
+   "name": "School District of Clayton maintenance facility",
+   "result": "surface",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 592
+  },
+  {
+   "key": "w185357809",
+   "name": "Hamsini House",
+   "result": "surface",
+   "lidar_m": 11.7,
+   "osm_m": null,
+   "area_m2": 255
+  },
+  {
+   "key": "w639831637",
+   "name": "Stix International House",
+   "result": "surface",
+   "lidar_m": 11.7,
+   "osm_m": null,
+   "area_m2": 404
+  },
+  {
+   "key": "w197251654",
+   "name": "Saint Josephs Hall",
+   "result": "levels",
+   "lidar_m": 11.6,
+   "osm_m": null,
+   "area_m2": 673
+  },
+  {
+   "key": "w185357792",
+   "name": "Lee House",
+   "result": "levels",
+   "lidar_m": 11.6,
+   "osm_m": null,
+   "area_m2": 726
+  },
+  {
+   "key": "w1354922821",
+   "name": "Emerson Electric",
+   "result": "surface",
+   "lidar_m": 11.6,
+   "osm_m": null,
+   "area_m2": 8365
+  },
+  {
+   "key": "w185357790",
+   "name": "Hitzeman House",
+   "result": "levels",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 500
+  },
+  {
+   "key": "w185357794",
+   "name": "Myers House",
+   "result": "levels",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 501
+  },
+  {
+   "key": "w664032024",
+   "name": "Sterling bank",
+   "result": "levels",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 633
+  },
+  {
+   "key": "w505571723",
+   "name": "Dunbar House",
+   "result": "surface",
+   "lidar_m": 11.4,
+   "osm_m": null,
+   "area_m2": 267
+  },
+  {
+   "key": "w272614191",
+   "name": "The Cavalier ",
+   "result": "levels",
+   "lidar_m": 11.3,
+   "osm_m": null,
+   "area_m2": 811
+  },
+  {
+   "key": "w120125036",
+   "name": "Earl E. and Myrtle E. Walker Hall",
+   "result": "levels",
+   "lidar_m": 11.3,
+   "osm_m": null,
+   "area_m2": 1333
+  },
+  {
+   "key": "w185357787",
+   "name": "Beaumont House",
+   "result": "levels",
+   "lidar_m": 11.2,
+   "osm_m": null,
+   "area_m2": 712
+  },
+  {
+   "key": "w185357808",
+   "name": "Theta Xi",
+   "result": "surface",
+   "lidar_m": 11.1,
+   "osm_m": null,
+   "area_m2": 183
+  },
+  {
+   "key": "w966663774",
+   "name": "Harbison House",
+   "result": "surface",
+   "lidar_m": 11.1,
+   "osm_m": null,
+   "area_m2": 477
+  },
+  {
+   "key": "w1336923267",
+   "name": "Holmes Lounge",
+   "result": "surface",
+   "lidar_m": 11.1,
+   "osm_m": null,
+   "area_m2": 433
+  },
+  {
+   "key": "w185357791",
+   "name": "Hurd House",
+   "result": "levels",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 502
+  },
+  {
+   "key": "w238681562",
+   "name": "University City Building",
+   "result": "levels",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 597
+  },
+  {
+   "key": "w1227012234",
+   "name": "Camden",
+   "result": "levels",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 288
+  },
+  {
+   "key": "w312987160",
+   "name": "Clayton Post Office",
+   "result": "levels",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 1927
+  },
+  {
+   "key": "w1226013973",
+   "name": "Samoth",
+   "result": "levels",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 279
+  },
+  {
+   "key": "w703230914",
+   "name": "Central Christian School",
+   "result": "surface",
+   "lidar_m": 10.7,
+   "osm_m": null,
+   "area_m2": 1306
+  },
+  {
+   "key": "w77848868",
+   "name": "Millbrook Apartment 4",
+   "result": "levels",
+   "lidar_m": 10.7,
+   "osm_m": null,
+   "area_m2": 759
+  },
+  {
+   "key": "w149426658",
+   "name": "Schnucks",
+   "result": "surface",
+   "lidar_m": 10.7,
+   "osm_m": null,
+   "area_m2": 5816
+  },
+  {
+   "key": "w505571725",
+   "name": "Next House",
+   "result": "surface",
+   "lidar_m": 10.6,
+   "osm_m": null,
+   "area_m2": 375
+  },
+  {
+   "key": "w1427370413",
+   "name": "Forsythia on the Park",
+   "result": "surface",
+   "lidar_m": 10.6,
+   "osm_m": null,
+   "area_m2": 3396
+  },
+  {
+   "key": "w354191883",
+   "name": "Central Bank",
+   "result": "levels",
+   "lidar_m": 10.6,
+   "osm_m": null,
+   "area_m2": 1156
+  },
+  {
+   "key": "w312745038",
+   "name": "University City Public Library",
+   "result": "levels",
+   "lidar_m": 10.6,
+   "osm_m": null,
+   "area_m2": 1799
+  },
+  {
+   "key": "w505573515",
+   "name": "Filmore House",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 464
+  },
+  {
+   "key": "w44077047",
+   "name": "Millbrook Apartment 1",
+   "result": "levels",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 1126
+  },
+  {
+   "key": "w272613468",
+   "name": "The Imperial ",
+   "result": "levels",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 673
+  },
+  {
+   "key": "w664546509",
+   "name": "The Wilson School",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 1695
+  },
+  {
+   "key": "w505143103",
+   "name": "Rand Center",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 693
+  },
+  {
+   "key": "w272699609",
+   "name": "Forsyth Plaza",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 1410
+  },
+  {
+   "key": "w112889060",
+   "name": "Millbrook Apartment 2",
+   "result": "levels",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 683
+  },
+  {
+   "key": "w912968525",
+   "name": "AC Hotel",
+   "result": "surface",
+   "lidar_m": 10.2,
+   "osm_m": null,
+   "area_m2": 1131
+  },
+  {
+   "key": "w1344831389",
+   "name": "Hillel at Washington University in St. Louis",
+   "result": "surface",
+   "lidar_m": 10.2,
+   "osm_m": null,
+   "area_m2": 265
+  },
+  {
+   "key": "w1346061841",
+   "name": "Tech Den",
+   "result": "surface",
+   "lidar_m": 10.2,
+   "osm_m": null,
+   "area_m2": 257
+  },
+  {
+   "key": "w619919744",
+   "name": "Vedanta Society of St. Louis",
+   "result": "surface",
+   "lidar_m": 10.1,
+   "osm_m": null,
+   "area_m2": 327
+  },
+  {
+   "key": "w77848866",
+   "name": "Millbrook Apartment 3",
+   "result": "levels",
+   "lidar_m": 10.1,
+   "osm_m": null,
+   "area_m2": 697
+  },
+  {
+   "key": "w617529196",
+   "name": "School District of Clayton Headquarters",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 800
+  },
+  {
+   "key": "w354191884",
+   "name": "Clayton City Hall",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 864
+  },
+  {
+   "key": "w619919746",
+   "name": "Vedanta Society Annex",
+   "result": "surface",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 206
+  },
+  {
+   "key": "w917590739",
+   "name": "Music Classroom Building",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 392
+  },
+  {
+   "key": "w505571724",
+   "name": "Last House",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 281
+  },
+  {
+   "key": "w1360926463",
+   "name": "Washington University Catholic Student Center",
+   "result": "surface",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 1160
+  },
+  {
+   "key": "w75609430",
+   "name": "Throop Parking Facility",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 8531
+  },
+  {
+   "key": "w917590740",
+   "name": "Tietjens Hall",
+   "result": "levels",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 279
+  },
+  {
+   "key": "w587908779",
+   "name": "Hanley House",
+   "result": "surface",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 216
+  },
+  {
+   "key": "w633120950",
+   "name": "Wydown House",
+   "result": "surface",
+   "lidar_m": 9.2,
+   "osm_m": null,
+   "area_m2": 322
+  },
+  {
+   "key": "w335078594",
+   "name": "Campus Lutheran Ministry",
+   "result": "surface",
+   "lidar_m": 9.2,
+   "osm_m": null,
+   "area_m2": 106
+  },
+  {
+   "key": "w254429920",
+   "name": "Straub's Market",
+   "result": "surface",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 1254
+  },
+  {
+   "key": "w622161509",
+   "name": "Our Lady of Lourdes School",
+   "result": "levels",
+   "lidar_m": 8.9,
+   "osm_m": null,
+   "area_m2": 2390
+  },
+  {
+   "key": "w254429919",
+   "name": "Washington University North Campus",
+   "result": "surface",
+   "lidar_m": 8.6,
+   "osm_m": null,
+   "area_m2": 18965
+  },
+  {
+   "key": "w1190490802",
+   "name": "Taco Buddha",
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": 10.0,
+   "area_m2": 687
+  },
+  {
+   "key": "w664037360",
+   "name": "Clayton United Methodist Church",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 561
+  },
+  {
+   "key": "w622539956",
+   "name": "Showers/Lockers;Meeting Rooms",
+   "result": "surface",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 594
+  },
+  {
+   "key": "w185357806",
+   "name": "Wallace Drive Garage",
+   "result": "levels",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 3086
+  },
+  {
+   "key": "w335078765",
+   "name": "Chabad at Washington University in St. Louis",
+   "result": "levels",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 209
+  },
+  {
+   "key": "w312743923",
+   "name": "Blueberry Hill",
+   "result": "levels",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 1214
+  },
+  {
+   "key": "w1224654251",
+   "name": "Academy Building",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 692
+  },
+  {
+   "key": "w312743922",
+   "name": "Fitz's",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 355
+  },
+  {
+   "key": "w587766046",
+   "name": "Bar Napoli",
+   "result": "levels",
+   "lidar_m": 7.3,
+   "osm_m": null,
+   "area_m2": 232
+  },
+  {
+   "key": "w1270416978",
+   "name": "Royal Banks of Missouri",
+   "result": "surface",
+   "lidar_m": 7.3,
+   "osm_m": null,
+   "area_m2": 300
+  },
+  {
+   "key": "w917590742",
+   "name": "Gaylord Music Library",
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 462
+  },
+  {
+   "key": "w1190490807",
+   "name": "St. Louis County Library Mid-County Branch",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 1742
+  },
+  {
+   "key": "w312745037",
+   "name": "United States Post Office",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 966
+  },
+  {
+   "key": "w587766031",
+   "name": "The Wine Merchant",
+   "result": "levels",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 323
+  },
+  {
+   "key": "w697501451",
+   "name": "Bank of America",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 460
+  },
+  {
+   "key": "w649381854",
+   "name": "Cibo Italia",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 261
+  },
+  {
+   "key": "w1110422882",
+   "name": "The Link in the Loop",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 2696
+  },
+  {
+   "key": "w381112555",
+   "name": "Beaumont Pavillion",
+   "result": "levels",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 356
+  },
+  {
+   "key": "w966641069",
+   "name": "Radiochemistry Building",
+   "result": "levels",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 307
+  },
+  {
+   "key": "w120125038",
+   "name": "Goldfarb Plant Growth Facility",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 538
+  },
+  {
+   "key": "w617727876",
+   "name": "Gay Field concession stand and rest rooms",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 182
+  },
+  {
+   "key": "w664037358",
+   "name": "Crushed Red",
+   "result": "levels",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 307
+  },
+  {
+   "key": "w312743915",
+   "name": "Regions Bank",
+   "result": "levels",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 350
+  },
+  {
+   "key": "w272591263",
+   "name": "City of Clayton Municipal Garage",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 2208
+  },
+  {
+   "key": "w548231314",
+   "name": "Shanley Building",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 260
+  },
+  {
+   "key": "w617727870",
+   "name": "Clayton Family Center",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 1321
+  },
+  {
+   "key": "w272690942",
+   "name": "South Shelter",
+   "result": "surface",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 180
+  },
+  {
+   "key": "w617529191",
+   "name": "North Shelter",
+   "result": "surface",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 168
+  },
+  {
+   "key": "w185357802",
+   "name": "Millbrook Building",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 2728
+  },
+  {
+   "key": "w185357813",
+   "name": "Environmental Health and  Safety Facility",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 543
+  },
+  {
+   "key": "w505571726",
+   "name": "Science Building",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 100
+  },
+  {
+   "key": "w617727877",
+   "name": "School District of Clayton maintenance depot",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 855
+  },
+  {
+   "key": "w853609234",
+   "name": "Half & Half",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 227
+  },
+  {
+   "key": "w335078320",
+   "name": "Hi/Tec Copy Center",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 401
+  },
+  {
+   "key": "w1185339491",
+   "name": "Starbucks",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 144
+  },
+  {
+   "key": "w197251665",
+   "name": "Physical Plant",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 508
+  },
+  {
+   "key": "w1268686790",
+   "name": "Dewey's Pizza",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 363
+  },
+  {
+   "key": "w1201163219",
+   "name": "Lee's Famous Recipe Chicken",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 262
+  },
+  {
+   "key": "w1201163220",
+   "name": "Taco Bell",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 223
+  },
+  {
+   "key": "w649381853",
+   "name": "Jiffy Lube",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 144
+  },
+  {
+   "key": "w547773348",
+   "name": "Cafe Napoli",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 573
+  },
+  {
+   "key": "w617727878",
+   "name": "Gay Field press box",
+   "result": "surface",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 16
+  },
+  {
+   "key": "w505587641",
+   "name": "Tool Shed",
+   "result": "surface",
+   "lidar_m": 2.7,
+   "osm_m": null,
+   "area_m2": 22
+  },
+  {
+   "key": "w1592925424",
+   "name": "Williams Family Innovation Hub",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 110
+  },
+  {
+   "key": "w623180591",
+   "name": "Amphitheater",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1283
+  },
+  {
+   "key": "w75503648",
+   "name": "Shepley Drive Garage",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 4246
+  },
+  {
+   "key": "w846607745",
+   "name": "Sumers Welcome Center",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 625
+  },
+  {
+   "key": "w846607740",
+   "name": "Weil Hall",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1978
+  },
+  {
+   "key": "w846607742",
+   "name": "Jubel Hall",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1976
+  },
+  {
+   "key": "w846607752",
+   "name": "Schnuck Pavilion",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 570
+  },
+  {
+   "key": "w917590653",
+   "name": "McKelvey Hall",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1747
+  }
+ ]
+}

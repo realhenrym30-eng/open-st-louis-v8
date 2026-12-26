@@ -1,0 +1,62 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 2273802,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.71,
+  "contrast_after_m": 5.02
+ },
+ "counts": {
+  "surface": 107,
+  "levels": 101,
+  "absent": 4
+ },
+ "cells": [
+  "7720_-14100"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w149732059",
+   "name": "Roosevelt High School",
+   "result": "surface",
+   "lidar_m": 27.5,
+   "osm_m": null,
+   "area_m2": 8904
+  },
+  {
+   "key": "w617901717",
+   "name": "International Institute of Saint Louis",
+   "result": "surface",
+   "lidar_m": 16.9,
+   "osm_m": null,
+   "area_m2": 4818
+  },
+  {
+   "key": "w617901716",
+   "name": "Body of Christ Temple",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 576
+  }
+ ]
+}

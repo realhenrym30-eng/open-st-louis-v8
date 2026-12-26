@@ -1,0 +1,65 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 11049434,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  0
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.72,
+  "contrast_after_m": 5.19
+ },
+ "counts": {
+  "surface": 71,
+  "levels": 10,
+  "absent": 14
+ },
+ "cells": [
+  "7750_-14089",
+  "7750_-14090",
+  "7750_-14091",
+  "7750_-14092",
+  "7751_-14089",
+  "7751_-14090",
+  "7751_-14091",
+  "7751_-14092",
+  "7752_-14089",
+  "7752_-14090",
+  "7752_-14091",
+  "7752_-14092"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w551176149",
+   "name": "Chain of Rocks Water Intake Tower 1",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 67
+  },
+  {
+   "key": "w551176150",
+   "name": "Intake Water Tower #2",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 116
+  }
+ ]
+}

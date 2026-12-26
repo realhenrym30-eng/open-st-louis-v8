@@ -1,0 +1,10 @@
+{
+  "claim": "Three steel arches spanning 502, 520 and 502 ft on stone piers; road above, rail below.",
+  "url": "https://www.aisc.org/globalassets/modern-steel/archives/2011/03/2011v03_eads_bridge.pdf",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "aisc.org",
+  "drawn_by_hand": "Deck height, arch rise, bracing and lamps. The approach is steeper than the real one because this model has flat ground.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

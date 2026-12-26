@@ -1,0 +1,10 @@
+{
+  "claim": "1928, at Grand and Gravois. Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar.",
+  "url": "https://en.wikipedia.org/wiki/South_Side_National_Bank",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Tower height above the lidar's base reading, and windows.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/list-city.js",
+  "status": "needs checking"
+}

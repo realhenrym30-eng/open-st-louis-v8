@@ -1,0 +1,10 @@
+{
+  "claim": "Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar. Curve and stepped bays follow the lidar.",
+  "url": "https://en.wikipedia.org/wiki/St._Louis_Union_Station",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Trusses, glazing pattern and side walls.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

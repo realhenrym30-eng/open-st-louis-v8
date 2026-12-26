@@ -1,0 +1,849 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 52943515,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.13,
+  "contrast_after_m": 4.42
+ },
+ "counts": {
+  "absent": 7,
+  "surface": 4481,
+  "levels": 772
+ },
+ "cells": [
+  "7715_-14107",
+  "7715_-14108",
+  "7715_-14109",
+  "7715_-14110",
+  "7715_-14111",
+  "7715_-14112",
+  "7716_-14107",
+  "7716_-14108",
+  "7716_-14109",
+  "7716_-14110",
+  "7716_-14111",
+  "7716_-14112",
+  "7717_-14107",
+  "7717_-14108",
+  "7717_-14109",
+  "7717_-14110",
+  "7717_-14111",
+  "7717_-14112",
+  "7718_-14107",
+  "7718_-14108",
+  "7718_-14109",
+  "7718_-14110",
+  "7718_-14111",
+  "7718_-14112",
+  "7719_-14107",
+  "7719_-14108",
+  "7719_-14109",
+  "7719_-14110",
+  "7719_-14111",
+  "7719_-14112",
+  "7720_-14107",
+  "7720_-14108",
+  "7720_-14109",
+  "7720_-14110",
+  "7720_-14111",
+  "7720_-14112"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "r20212010.0",
+   "name": "Historic Mental Hospital",
+   "result": "surface",
+   "lidar_m": 48.6,
+   "osm_m": null,
+   "area_m2": 6609
+  },
+  {
+   "key": "w378249802",
+   "name": "Our Lady of Sorrows Catholic Church",
+   "result": "surface",
+   "lidar_m": 36.8,
+   "osm_m": null,
+   "area_m2": 1372
+  },
+  {
+   "key": "w620687560",
+   "name": "Saint Gabriel the Archangel Catholic Church",
+   "result": "surface",
+   "lidar_m": 33.6,
+   "osm_m": null,
+   "area_m2": 1291
+  },
+  {
+   "key": "w620687625",
+   "name": "Hope United Church of Christ",
+   "result": "surface",
+   "lidar_m": 22.2,
+   "osm_m": null,
+   "area_m2": 968
+  },
+  {
+   "key": "w620687586",
+   "name": "Gabriel House",
+   "result": "surface",
+   "lidar_m": 20.5,
+   "osm_m": null,
+   "area_m2": 389
+  },
+  {
+   "key": "w627504230",
+   "name": "Timothy Evangelical Lutheran Church",
+   "result": "surface",
+   "lidar_m": 20.2,
+   "osm_m": null,
+   "area_m2": 399
+  },
+  {
+   "key": "w620687634",
+   "name": "Saint Raphael the Archangel Catholic Church",
+   "result": "surface",
+   "lidar_m": 19.6,
+   "osm_m": null,
+   "area_m2": 1425
+  },
+  {
+   "key": "w630520712",
+   "name": "Buder Elementary School",
+   "result": "surface",
+   "lidar_m": 19.3,
+   "osm_m": null,
+   "area_m2": 2587
+  },
+  {
+   "key": "w624361000",
+   "name": "Fifth Spiritualist Church",
+   "result": "surface",
+   "lidar_m": 18.9,
+   "osm_m": null,
+   "area_m2": 176
+  },
+  {
+   "key": "w1361739651",
+   "name": "Lindenwood School Condominiums",
+   "result": "surface",
+   "lidar_m": 17.8,
+   "osm_m": null,
+   "area_m2": 1067
+  },
+  {
+   "key": "w998089782",
+   "name": "Hughes Funeral Alternatives at Hillcrest Abbey",
+   "result": "surface",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 1166
+  },
+  {
+   "key": "w998266389",
+   "name": "Hope Lutheran Church",
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 692
+  },
+  {
+   "key": "w998089781",
+   "name": "Columbarium",
+   "result": "surface",
+   "lidar_m": 16.4,
+   "osm_m": null,
+   "area_m2": 244
+  },
+  {
+   "key": "w620687562",
+   "name": "Saint Gabriel the Archangel School",
+   "result": "surface",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 2171
+  },
+  {
+   "key": "w254431340",
+   "name": "Schnucks",
+   "result": "surface",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 6295
+  },
+  {
+   "key": "w378249803",
+   "name": "Our Lady of Sorrows Catholic School",
+   "result": "surface",
+   "lidar_m": 15.1,
+   "osm_m": null,
+   "area_m2": 2866
+  },
+  {
+   "key": "w616728846",
+   "name": "Bishop Dubourg High School",
+   "result": "levels",
+   "lidar_m": 14.9,
+   "osm_m": null,
+   "area_m2": 8246
+  },
+  {
+   "key": "w623203481",
+   "name": "Saint Joan of Arc School",
+   "result": "surface",
+   "lidar_m": 14.7,
+   "osm_m": null,
+   "area_m2": 2212
+  },
+  {
+   "key": "w624361047",
+   "name": "Kingshighway Baptist Church",
+   "result": "surface",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 1037
+  },
+  {
+   "key": "w620687644",
+   "name": "Rectory",
+   "result": "surface",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 420
+  },
+  {
+   "key": "w620687556",
+   "name": "Saint Mark's Episcopal Church",
+   "result": "levels",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 304
+  },
+  {
+   "key": "w623203513",
+   "name": "Gethsemane Lutheran Church",
+   "result": "surface",
+   "lidar_m": 12.6,
+   "osm_m": null,
+   "area_m2": 843
+  },
+  {
+   "key": "w620687637",
+   "name": "Saint Raphael the Archangel School",
+   "result": "surface",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 1952
+  },
+  {
+   "key": "w623203482",
+   "name": "Saint Joan of Arc Church",
+   "result": "levels",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 1224
+  },
+  {
+   "key": "w998267801",
+   "name": "Macklind School House",
+   "result": "surface",
+   "lidar_m": 12.3,
+   "osm_m": null,
+   "area_m2": 1132
+  },
+  {
+   "key": "w469784315",
+   "name": "Saint Louis Public Library - Buder Branch",
+   "result": "levels",
+   "lidar_m": 12.3,
+   "osm_m": null,
+   "area_m2": 1047
+  },
+  {
+   "key": "w624499790",
+   "name": "PNC Bank",
+   "result": "levels",
+   "lidar_m": 11.1,
+   "osm_m": null,
+   "area_m2": 640
+  },
+  {
+   "key": "w998089780",
+   "name": "Missouri Crematory",
+   "result": "levels",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 266
+  },
+  {
+   "key": "w904472686",
+   "name": "The Mack Lofts",
+   "result": "levels",
+   "lidar_m": 10.5,
+   "osm_m": null,
+   "area_m2": 503
+  },
+  {
+   "key": "w620687610",
+   "name": "Ascension Evangelical Lutheran Church",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 406
+  },
+  {
+   "key": "r8609089.0",
+   "name": "Busch Middle School of Character",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 4522
+  },
+  {
+   "key": "w627504231",
+   "name": "Word Of Life Lutheran School",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 1344
+  },
+  {
+   "key": "w624499715",
+   "name": "Lindenwood Baptist Church",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 1004
+  },
+  {
+   "key": "w1272066994",
+   "name": "Carrollton Bank",
+   "result": "levels",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 586
+  },
+  {
+   "key": "w1093698511",
+   "name": "Bank of America",
+   "result": "surface",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 2144
+  },
+  {
+   "key": "w620711709",
+   "name": "St. Louis Fire Department Engine House No. 31",
+   "result": "levels",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 291
+  },
+  {
+   "key": "w1590497945",
+   "name": "The Church of Jesus Christ of Latter-day Saints",
+   "result": "surface",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 1541
+  },
+  {
+   "key": "w254431342",
+   "name": "Target",
+   "result": "levels",
+   "lidar_m": 8.6,
+   "osm_m": null,
+   "area_m2": 13105
+  },
+  {
+   "key": "w1493978198",
+   "name": "Circle K",
+   "result": "levels",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 507
+  },
+  {
+   "key": "w620687606",
+   "name": "Nottingham Community Access and Job Training High School",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 3565
+  },
+  {
+   "key": "w374781237",
+   "name": "Picadilly Restaurant",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 141
+  },
+  {
+   "key": "w627504283",
+   "name": "Crossfit South City",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 465
+  },
+  {
+   "key": "w1289747218",
+   "name": "Soha Lofts Apartments",
+   "result": "levels",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 700
+  },
+  {
+   "key": "w620687607",
+   "name": "Trinity Christian Center Assembly of God Church",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 762
+  },
+  {
+   "key": "w1089751708",
+   "name": "Catholic Supply of St. Louis Inc",
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 1533
+  },
+  {
+   "key": "w254432245",
+   "name": "Walgreens",
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 1687
+  },
+  {
+   "key": "w620687611",
+   "name": "Word of Life Lutheran School",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 2125
+  },
+  {
+   "key": "w627504304",
+   "name": "Bubba's Deli",
+   "result": "levels",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 108
+  },
+  {
+   "key": "w623203516",
+   "name": "Chipotle",
+   "result": "surface",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 229
+  },
+  {
+   "key": "w1121556899",
+   "name": "Noodles & Company",
+   "result": "surface",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 257
+  },
+  {
+   "key": "w620711659",
+   "name": "Salt + Smoke",
+   "result": "levels",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 254
+  },
+  {
+   "key": "w628492093",
+   "name": "Metropolitan Police Department Second District",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 1533
+  },
+  {
+   "key": "w620711667",
+   "name": "DQ Grill & Chill",
+   "result": "surface",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 153
+  },
+  {
+   "key": "w627473813",
+   "name": "South City Computer Repair",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 90
+  },
+  {
+   "key": "w693778464",
+   "name": "Southwest St. Louis Post Office",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 4668
+  },
+  {
+   "key": "w250194174",
+   "name": "Ted Drewes Frozen Custard",
+   "result": "surface",
+   "lidar_m": 6.5,
+   "osm_m": null,
+   "area_m2": 375
+  },
+  {
+   "key": "w1040977158",
+   "name": "Bellacino\u2019s Pizza & Grinders",
+   "result": "surface",
+   "lidar_m": 6.5,
+   "osm_m": null,
+   "area_m2": 270
+  },
+  {
+   "key": "w624499788",
+   "name": "Lindell Bank",
+   "result": "levels",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 576
+  },
+  {
+   "key": "w1093698515",
+   "name": "Raising Cane's",
+   "result": "surface",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 267
+  },
+  {
+   "key": "w627504258",
+   "name": "Magnatone",
+   "result": "levels",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 221
+  },
+  {
+   "key": "w623203517",
+   "name": "Peoples National Bank",
+   "result": "surface",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 360
+  },
+  {
+   "key": "w696569442",
+   "name": "Bayer's Garden Shop",
+   "result": "surface",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 222
+  },
+  {
+   "key": "w620711725",
+   "name": "IHOP",
+   "result": "surface",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 370
+  },
+  {
+   "key": "w854401963",
+   "name": "Tire Choice",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 427
+  },
+  {
+   "key": "w1202861197",
+   "name": "South City Family YMCA",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 3618
+  },
+  {
+   "key": "w1549148621",
+   "name": "The Filling Station",
+   "result": "surface",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 118
+  },
+  {
+   "key": "w538053222",
+   "name": "Rockwell Beer Garden",
+   "result": "surface",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 126
+  },
+  {
+   "key": "w374828086",
+   "name": "Schaefer Auto Care",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 217
+  },
+  {
+   "key": "w854401846",
+   "name": "On the Run",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 573
+  },
+  {
+   "key": "w854399586",
+   "name": "El Indio Mexican Restaurant",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 332
+  },
+  {
+   "key": "w1427784888",
+   "name": "Waterway Fuels",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 127
+  },
+  {
+   "key": "w998267812",
+   "name": "Stan's Bar",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 219
+  },
+  {
+   "key": "w374828085",
+   "name": "LeGrande's Deli",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 435
+  },
+  {
+   "key": "w696569441",
+   "name": "Jet's Pizza",
+   "result": "surface",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 270
+  },
+  {
+   "key": "w620711671",
+   "name": "U.S. Bank",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 587
+  },
+  {
+   "key": "w696569443",
+   "name": "The Garden shop",
+   "result": "surface",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 173
+  },
+  {
+   "key": "w374828083",
+   "name": "Starbucks",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 233
+  },
+  {
+   "key": "w374828082",
+   "name": "Saint Louis Bread Co.",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 464
+  },
+  {
+   "key": "w1171761623",
+   "name": "Circle K",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 301
+  },
+  {
+   "key": "w1104805650",
+   "name": "Dunham Sales & Service Lawn Mower Repair",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 259
+  },
+  {
+   "key": "w627504298",
+   "name": "Farm Haus",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 171
+  },
+  {
+   "key": "w696569448",
+   "name": "Burger King",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 404
+  },
+  {
+   "key": "w628492075",
+   "name": "Premier Charter School",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 4079
+  },
+  {
+   "key": "w374828087",
+   "name": "McDonald's",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 577
+  },
+  {
+   "key": "w696569447",
+   "name": "Long John Silver's",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 182
+  },
+  {
+   "key": "r3408660.0",
+   "name": "Penn Station",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 222
+  },
+  {
+   "key": "w1268837415",
+   "name": "Miami Grill",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 218
+  },
+  {
+   "key": "w1083638531",
+   "name": "El Paisano Meican Restaurant",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 419
+  },
+  {
+   "key": "w1565059609",
+   "name": "Cafe Nova",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 223
+  },
+  {
+   "key": "w1217243514",
+   "name": "Huck's Food & Fuel",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 490
+  },
+  {
+   "key": "w620711696",
+   "name": "Arby's",
+   "result": "levels",
+   "lidar_m": 3.6,
+   "osm_m": null,
+   "area_m2": 272
+  },
+  {
+   "key": "w374828084",
+   "name": "Donut Drive-In",
+   "result": "levels",
+   "lidar_m": 3.6,
+   "osm_m": null,
+   "area_m2": 86
+  },
+  {
+   "key": "w696569416",
+   "name": "Saint Louis Police Officers Association",
+   "result": "levels",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 602
+  },
+  {
+   "key": "w627473815",
+   "name": "V.L.'s Urban Farm",
+   "result": "levels",
+   "lidar_m": 3.4,
+   "osm_m": null,
+   "area_m2": 534
+  },
+  {
+   "key": "w1485520474",
+   "name": "Creative Art Services",
+   "result": "levels",
+   "lidar_m": 2.9,
+   "osm_m": null,
+   "area_m2": 232
+  },
+  {
+   "key": "w1093698513",
+   "name": "Panda Express",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 233
+  },
+  {
+   "key": "w855222040",
+   "name": "St. Louis Public Library - Machacek Library",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 741
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim": "Plan traced from the June 2022 aerial; older parts have 2017 lidar heights. The 280,000 sq ft addition and renovation finished in 2018, after the lidar flight.",
+  "url": "https://schooldesigns.com/Projects/ladue-horton-watkins-high-school-addition-and-renovation",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "schooldesigns.com",
+  "drawn_by_hand": "Height of the 2018 wing (judged from its shadow), and all wall materials, windows, columns and colours. These need photos.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

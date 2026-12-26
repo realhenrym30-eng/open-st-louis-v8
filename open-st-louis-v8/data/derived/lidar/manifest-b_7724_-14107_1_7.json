@@ -1,0 +1,213 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 13689052,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.82,
+  "contrast_after_m": 5.11
+ },
+ "counts": {
+  "levels": 299,
+  "surface": 179,
+  "absent": 13
+ },
+ "cells": [
+  "7724_-14101",
+  "7724_-14102",
+  "7724_-14103",
+  "7724_-14104",
+  "7724_-14105",
+  "7724_-14106",
+  "7724_-14107"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w238792274",
+   "name": null,
+   "result": "levels",
+   "lidar_m": 11.1,
+   "osm_m": 2.13,
+   "area_m2": 3850
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "w623282065",
+   "name": "Woodward Lofts",
+   "result": "surface",
+   "lidar_m": 18.2,
+   "osm_m": null,
+   "area_m2": 10231
+  },
+  {
+   "key": "w151154320",
+   "name": "Adams Elementary School",
+   "result": "levels",
+   "lidar_m": 16.4,
+   "osm_m": null,
+   "area_m2": 4109
+  },
+  {
+   "key": "w238772047",
+   "name": "SLUCare Doctors Office Building",
+   "result": "levels",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 1427
+  },
+  {
+   "key": "w238793477",
+   "name": "Pediatric Research Institute",
+   "result": "surface",
+   "lidar_m": 10.1,
+   "osm_m": null,
+   "area_m2": 1998
+  },
+  {
+   "key": "w1443293487",
+   "name": "Triton Group",
+   "result": "levels",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 4735
+  },
+  {
+   "key": "w633139586",
+   "name": "Lamb's Bride Church",
+   "result": "surface",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 442
+  },
+  {
+   "key": "w627603949",
+   "name": "St. Louis Fire Department Engine House No. 6",
+   "result": "levels",
+   "lidar_m": 8.9,
+   "osm_m": null,
+   "area_m2": 227
+  },
+  {
+   "key": "w727150267",
+   "name": "The Get Down",
+   "result": "levels",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 243
+  },
+  {
+   "key": "w238784063",
+   "name": "Drummond Hall",
+   "result": "levels",
+   "lidar_m": 8.5,
+   "osm_m": null,
+   "area_m2": 2153
+  },
+  {
+   "key": "w1443293483",
+   "name": "KASCO",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 3839
+  },
+  {
+   "key": "w1470104029",
+   "name": "Missouri Foundation for Health",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 2783
+  },
+  {
+   "key": "w633139614",
+   "name": "The Improv Shop Annex",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 214
+  },
+  {
+   "key": "w1560047066",
+   "name": "MaTovu",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 273
+  },
+  {
+   "key": "w1443293480",
+   "name": "GadellNet Consulting Services",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 944
+  },
+  {
+   "key": "w1443305570",
+   "name": "Lawson Brothers Floor Company",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 676
+  },
+  {
+   "key": "w623282070",
+   "name": "1234 Kingshighway",
+   "result": "levels",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 6064
+  },
+  {
+   "key": "w1443293526",
+   "name": "Elementary and Adolescent Education Center",
+   "result": "levels",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 2594
+  },
+  {
+   "key": "w759755318",
+   "name": "QuikTrip",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 537
+  },
+  {
+   "key": "w1413503946",
+   "name": "Radiation Oncology",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 998
+  },
+  {
+   "key": "w1442187149",
+   "name": "Mid-West Industrial Chemical Company",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 1902
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "claim": "One Cardinal Way is 334 ft (102 m) tall with 29 floors, completed in 2020.",
+  "url": "https://en.wikipedia.org/wiki/One_Cardinal_Way",
+  "locator": "Infobox: roof height and floor count. The base height and tower position in data/overrides.json are estimates from the 2022 NAIP aerial, not from this source.",
+  "credit": "Wikipedia contributors",
+  "date_checked": "2026-12-25",
+  "used_in": "data/overrides.json",
+  "status": "checked"
+}

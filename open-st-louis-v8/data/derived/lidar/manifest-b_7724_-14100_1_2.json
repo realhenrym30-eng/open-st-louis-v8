@@ -1,0 +1,231 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 4477611,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.33,
+  "contrast_after_m": 4.51
+ },
+ "counts": {
+  "surface": 97,
+  "levels": 87,
+  "absent": 26
+ },
+ "cells": [
+  "7724_-14099",
+  "7724_-14100"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w1146130685",
+   "name": "Edward A. Doisy Research Center",
+   "result": "surface",
+   "lidar_m": 65.1,
+   "osm_m": null,
+   "area_m2": 2976
+  },
+  {
+   "key": "w238775679",
+   "name": "Firmin Desloge Tower",
+   "result": "surface",
+   "lidar_m": 62.2,
+   "osm_m": null,
+   "area_m2": 8712
+  },
+  {
+   "key": "w151147582",
+   "name": "Cardinal Glennon Children's Hospital",
+   "result": "surface",
+   "lidar_m": 29.3,
+   "osm_m": null,
+   "area_m2": 13985
+  },
+  {
+   "key": "w238811664",
+   "name": "The Nicholas Apartments",
+   "result": "levels",
+   "lidar_m": 19.9,
+   "osm_m": null,
+   "area_m2": 491
+  },
+  {
+   "key": "w1413503943",
+   "name": "West Pavillion",
+   "result": "levels",
+   "lidar_m": 19.8,
+   "osm_m": null,
+   "area_m2": 4271
+  },
+  {
+   "key": "w238760195",
+   "name": "Hickory West Garage",
+   "result": "surface",
+   "lidar_m": 17.9,
+   "osm_m": null,
+   "area_m2": 7302
+  },
+  {
+   "key": "w905233929",
+   "name": "SSMHealth",
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 11185
+  },
+  {
+   "key": "w583395538",
+   "name": "Reliant Church",
+   "result": "surface",
+   "lidar_m": 15.8,
+   "osm_m": null,
+   "area_m2": 629
+  },
+  {
+   "key": "w258456643",
+   "name": "Theresa School Lofts",
+   "result": "levels",
+   "lidar_m": 14.8,
+   "osm_m": null,
+   "area_m2": 1499
+  },
+  {
+   "key": "w238757630",
+   "name": "Allied Health Building",
+   "result": "levels",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 3050
+  },
+  {
+   "key": "w619013309",
+   "name": "L'Ouverture Middle School",
+   "result": "levels",
+   "lidar_m": 13.4,
+   "osm_m": null,
+   "area_m2": 3548
+  },
+  {
+   "key": "w238757908",
+   "name": "Center for Advanced Dental Education",
+   "result": "levels",
+   "lidar_m": 12.9,
+   "osm_m": null,
+   "area_m2": 2551
+  },
+  {
+   "key": "w238760253",
+   "name": "Hickory West Garage",
+   "result": "surface",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 7251
+  },
+  {
+   "key": "w619013273",
+   "name": "Mount Zion Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 1749
+  },
+  {
+   "key": "w1146130686",
+   "name": "O'Donnell Hall",
+   "result": "levels",
+   "lidar_m": 10.2,
+   "osm_m": null,
+   "area_m2": 626
+  },
+  {
+   "key": "w583395554",
+   "name": "Rising Star Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 8.6,
+   "osm_m": null,
+   "area_m2": 727
+  },
+  {
+   "key": "w1361053363",
+   "name": "American Plating Co.",
+   "result": "levels",
+   "lidar_m": 8.0,
+   "osm_m": null,
+   "area_m2": 409
+  },
+  {
+   "key": "w619135179",
+   "name": "Compton Hill Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 8.0,
+   "osm_m": null,
+   "area_m2": 757
+  },
+  {
+   "key": "w619013298",
+   "name": "Rock Chapel African Methodist Episcopal Church",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 549
+  },
+  {
+   "key": "w511792063",
+   "name": "NAPA Auto Parts",
+   "result": "levels",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 1035
+  },
+  {
+   "key": "w619013307",
+   "name": "Oak Grove Baptist Church",
+   "result": "surface",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 498
+  },
+  {
+   "key": "w905233928",
+   "name": "SLUCare Center for Specialized Medicine",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 3158
+  },
+  {
+   "key": "w905233930",
+   "name": "LaSalle Parking Garage",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 5665
+  },
+  {
+   "key": "w1413503937",
+   "name": "Commons",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2596
+  }
+ ]
+}

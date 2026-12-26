@@ -1,0 +1,259 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 9346893,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.34,
+  "contrast_after_m": 4.6
+ },
+ "counts": {
+  "surface": 608,
+  "levels": 325,
+  "absent": 2
+ },
+ "cells": [
+  "7718_-14104",
+  "7718_-14105",
+  "7718_-14106",
+  "7719_-14104",
+  "7719_-14105",
+  "7719_-14106"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w696525725",
+   "name": "Saint John Lutheran Church",
+   "result": "surface",
+   "lidar_m": 17.3,
+   "osm_m": null,
+   "area_m2": 600
+  },
+  {
+   "key": "w776733962",
+   "name": "Greater True Vine Miracle Temple Of Jesus Christ Inc.",
+   "result": "surface",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 746
+  },
+  {
+   "key": "w628168508",
+   "name": "Garcia Properties",
+   "result": "surface",
+   "lidar_m": 10.5,
+   "osm_m": null,
+   "area_m2": 813
+  },
+  {
+   "key": "w696525778",
+   "name": "New Hope Apostolic Church of God",
+   "result": "surface",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 507
+  },
+  {
+   "key": "w623248825",
+   "name": "Jubilee Church",
+   "result": "surface",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 1566
+  },
+  {
+   "key": "w696525771",
+   "name": "Morganford Apartments",
+   "result": "levels",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 1457
+  },
+  {
+   "key": "w1595410062",
+   "name": "RYZE Studio",
+   "result": "levels",
+   "lidar_m": 7.3,
+   "osm_m": null,
+   "area_m2": 115
+  },
+  {
+   "key": "w1079868194",
+   "name": "The Golden Hoosier",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 182
+  },
+  {
+   "key": "w623248834",
+   "name": "Jack in the Box",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 192
+  },
+  {
+   "key": "w739618975",
+   "name": "Schicker Ford of St. Louis",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 2074
+  },
+  {
+   "key": "w628168520",
+   "name": "Rent One",
+   "result": "surface",
+   "lidar_m": 6.5,
+   "osm_m": null,
+   "area_m2": 1537
+  },
+  {
+   "key": "w628168509",
+   "name": "Midas",
+   "result": "levels",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 757
+  },
+  {
+   "key": "w628168515",
+   "name": "Taco Bell",
+   "result": "surface",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 192
+  },
+  {
+   "key": "w696525780",
+   "name": "Balance Life Ministries",
+   "result": "surface",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 190
+  },
+  {
+   "key": "w280903725",
+   "name": "Walgreens",
+   "result": "levels",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 1419
+  },
+  {
+   "key": "w478001906",
+   "name": "The Original Uncle Bill's Pancake House",
+   "result": "surface",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 349
+  },
+  {
+   "key": "w628168513",
+   "name": "Car-X Tire & Auto",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 407
+  },
+  {
+   "key": "w628168502",
+   "name": "Dollar Tree",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 1052
+  },
+  {
+   "key": "w623248831",
+   "name": "Hook & Reel Cajun Seafood & Bar",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 483
+  },
+  {
+   "key": "w623248809",
+   "name": "Steak 'n Shake",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 438
+  },
+  {
+   "key": "w628168496",
+   "name": "Ackerman Toyota",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 1233
+  },
+  {
+   "key": "w1083628649",
+   "name": "Johnny\u2019s Food Mart",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 236
+  },
+  {
+   "key": "w628168514",
+   "name": "Lee's Famous Recipe Chicken",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 218
+  },
+  {
+   "key": "w1086560792",
+   "name": "Midwest Petroleum",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 162
+  },
+  {
+   "key": "w628168512",
+   "name": "Himalayan Yeti",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 193
+  },
+  {
+   "key": "w696525772",
+   "name": "Chippewa Tire",
+   "result": "levels",
+   "lidar_m": 3.6,
+   "osm_m": null,
+   "area_m2": 303
+  },
+  {
+   "key": "w628168505",
+   "name": "AutoZone",
+   "result": "levels",
+   "lidar_m": 3.4,
+   "osm_m": null,
+   "area_m2": 681
+  }
+ ]
+}

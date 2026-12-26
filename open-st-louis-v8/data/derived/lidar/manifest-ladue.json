@@ -1,0 +1,137 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 23754072,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  0,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 3.57,
+  "contrast_after_m": 3.67
+ },
+ "counts": {
+  "levels": 61,
+  "surface": 633,
+  "absent": 2
+ },
+ "cells": [
+  "7726_-14123",
+  "7726_-14124",
+  "7726_-14125",
+  "7726_-14126",
+  "7727_-14123",
+  "7727_-14124",
+  "7727_-14125",
+  "7727_-14126",
+  "7728_-14123",
+  "7728_-14124",
+  "7728_-14125",
+  "7728_-14126"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "r9051054.0",
+   "name": "Ladue Chapel Presbyterian Church",
+   "result": "surface",
+   "lidar_m": 22.3,
+   "osm_m": null,
+   "area_m2": 3964
+  },
+  {
+   "key": "w465323873",
+   "name": "Saint Louis Bank",
+   "result": "surface",
+   "lidar_m": 14.6,
+   "osm_m": null,
+   "area_m2": 1540
+  },
+  {
+   "key": "w465323877",
+   "name": "Ladue Middle School",
+   "result": "surface",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 10880
+  },
+  {
+   "key": "w465323890",
+   "name": "Bank of America",
+   "result": "surface",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 540
+  },
+  {
+   "key": "w465323874",
+   "name": "Schultz & Myers",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 404
+  },
+  {
+   "key": "w312987482",
+   "name": "St. Louis County Library Headquarters",
+   "result": "levels",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 3861
+  },
+  {
+   "key": "w532482178",
+   "name": "The Shack",
+   "result": "surface",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 651
+  },
+  {
+   "key": "w312987161",
+   "name": "Schnucks",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 3161
+  },
+  {
+   "key": "w1057034777",
+   "name": "BP Shop",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 362
+  },
+  {
+   "key": "w351709600",
+   "name": "Honda of Frontenac",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 1798
+  },
+  {
+   "key": "w465323878",
+   "name": "Ladue Middle School Administration Building",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 513
+  }
+ ]
+}

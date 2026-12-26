@@ -1,0 +1,10 @@
+{
+  "claim": "Geodesic greenhouse 175 ft across with a double aluminium frame. The 70 ft height came from the project owner; lidar shows about 67 ft.",
+  "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/climatron.html",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "pbs.org",
+  "drawn_by_hand": "Panel layout and all planting.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

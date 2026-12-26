@@ -1,0 +1,10 @@
+{
+  "claim": "Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar. Rooftop bus, Ferris wheel and 24 ft mantis on a dome; MonstroCity has two jets, a turret and coil tunnels.",
+  "url": "https://en.wikipedia.com/wiki/City_Museum",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.com",
+  "drawn_by_hand": "Shapes and exact places of the rooftop and MonstroCity pieces, guided by lidar and the aerial.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

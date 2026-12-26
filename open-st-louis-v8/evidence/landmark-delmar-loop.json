@@ -1,0 +1,18 @@
+{
+  "claim": "Building outlines, business names and addresses: OpenStreetMap, 2026. Heights: 2017 USGS lidar. Tivoli, Pageant, Pin-Up Bowl, Subterranean Books block, University City Building, lamps and trolley drawn while looking at openly licensed photos on Wikimedia Commons.",
+  "url": "https://commons.wikimedia.org/wiki/Category:Delmar_Loop",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "commons.wikimedia.org",
+  "drawn_by_hand": "Other storefronts are stand-ins: right place and name, invented lettering, colours and window displays. Parked cars and pavement stars are placed by rule.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/list-city.js",
+  "status": "needs checking",
+  "photos_looked_at": [
+    "Wikimedia Commons: Tivoli_delmar.jpg",
+    "Wikimedia Commons: The_Pageant.jpg",
+    "Wikimedia Commons: Pin-Up Bowl",
+    "Wikimedia Commons: Delmar Blvd west of Limit Ave (2018)",
+    "Wikimedia Commons: Loop Trolley car 001 (2018)"
+  ],
+  "note": "Photos were used only to judge shapes and colours. Business names and positions come from OpenStreetMap; signs are redrawn in plain lettering."
+}

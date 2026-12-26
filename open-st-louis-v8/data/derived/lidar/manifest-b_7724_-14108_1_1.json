@@ -1,0 +1,134 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 2754130,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 3.97,
+  "contrast_after_m": 4.29
+ },
+ "counts": {
+  "levels": 27,
+  "surface": 52,
+  "absent": 2
+ },
+ "cells": [
+  "7724_-14108"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w564436489",
+   "name": "Gratiot School Lofts",
+   "result": "surface",
+   "lidar_m": 15.5,
+   "osm_m": null,
+   "area_m2": 809
+  },
+  {
+   "key": "w564436487",
+   "name": "Southampton Dental LLC",
+   "result": "surface",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 312
+  },
+  {
+   "key": "w855199933",
+   "name": "E&B Granite",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 4394
+  },
+  {
+   "key": "w564435547",
+   "name": "Nick's Pub",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 260
+  },
+  {
+   "key": "w564436488",
+   "name": "Slim Chickens",
+   "result": "surface",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 320
+  },
+  {
+   "key": "w855201499",
+   "name": "Electric Mayhem Tattoo",
+   "result": "surface",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 126
+  },
+  {
+   "key": "w564435528",
+   "name": "McDonald's",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 488
+  },
+  {
+   "key": "w564436485",
+   "name": "DaVita Dialysis",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 510
+  },
+  {
+   "key": "w564436486",
+   "name": "Slay Industries",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 1082
+  },
+  {
+   "key": "w564435530",
+   "name": "Circle K",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 285
+  },
+  {
+   "key": "w1301011192",
+   "name": "Circle K",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 293
+  },
+  {
+   "key": "w564435531",
+   "name": "Circle K",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 122
+  }
+ ]
+}

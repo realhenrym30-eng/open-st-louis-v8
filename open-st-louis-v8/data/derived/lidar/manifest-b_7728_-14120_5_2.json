@@ -1,0 +1,79 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 19865188,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 3.62,
+  "contrast_after_m": 3.72
+ },
+ "counts": {
+  "surface": 858,
+  "levels": 53,
+  "absent": 1
+ },
+ "cells": [
+  "7728_-14119",
+  "7728_-14120",
+  "7729_-14119",
+  "7729_-14120",
+  "7730_-14119",
+  "7730_-14120",
+  "7731_-14119",
+  "7731_-14120",
+  "7732_-14119",
+  "7732_-14120"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w1204170760",
+   "name": "The Gray Liva Abode",
+   "result": "surface",
+   "lidar_m": 16.5,
+   "osm_m": null,
+   "area_m2": 405
+  },
+  {
+   "key": "w1177981611",
+   "name": "Kerry S. Kuehner Fine Arts Building",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 696
+  },
+  {
+   "key": "w465560560",
+   "name": "Palm Health",
+   "result": "surface",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 1441
+  },
+  {
+   "key": "w364588324",
+   "name": "Half Price Books",
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 1878
+  }
+ ]
+}

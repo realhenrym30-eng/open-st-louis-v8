@@ -1,0 +1,1 @@
+{"dataset":"USGS_LPC_MO_StLouis_2017_LAS_2018","made_by":"scripts/lidar.py raised_roads()","roads":[{"id":180069786,"kind":"secondary","bridge":false,"width":11,"tags":{"name":"Adelaide Avenue"},"pts":[[-2511.1,5326.5,0.0,155.45],[-2516.1,5323.1,0.0,155.44],[-2521.2,5319.7,0.0,155.43],[-2526.2,5316.4,0.0,155.42],[-2531.2,5313.0,0.0,155.41]]}]}

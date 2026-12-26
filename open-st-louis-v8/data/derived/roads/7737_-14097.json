@@ -1,0 +1,1 @@
+{"dataset":"USGS_LPC_MO_StLouis_2017_LAS_2018","made_by":"scripts/lidar.py raised_roads()","roads":[{"id":28998355,"kind":"secondary","bridge":false,"width":17.5,"tags":{"name":"Carrie Avenue","lanes":"5"},"pts":[[-2435.6,6450.9,0.0,132.96],[-2438.3,6445.0,0.0,133.13],[-2440.0,6438.6,0.0,133.33],[-2440.4,6432.1,0.0,133.53]]}]}

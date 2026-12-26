@@ -1,0 +1,62 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 3330373,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  0,
+  0
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.81,
+  "contrast_after_m": 4.81
+ },
+ "counts": {
+  "surface": 6,
+  "levels": 14
+ },
+ "cells": [
+  "7746_-14097"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w1471548940",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": 5.0,
+   "area_m2": 7515
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "w569791236",
+   "name": "Riverview Industrial Center",
+   "result": "surface",
+   "lidar_m": 16.6,
+   "osm_m": null,
+   "area_m2": 20205
+  },
+  {
+   "key": "w1341860189",
+   "name": "Mido's Trucking",
+   "result": "surface",
+   "lidar_m": 10.5,
+   "osm_m": null,
+   "area_m2": 1073
+  }
+ ]
+}

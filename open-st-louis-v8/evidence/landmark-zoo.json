@@ -1,0 +1,31 @@
+{
+  "claim": "Every wall, fence, pool, yard, building outline, station, gate and lamp is where OpenStreetMap has it. Building heights: 2017 USGS lidar. Roof colours: USGS aerial. Flight Cage from the 1904 World's Fair, 228 by 84 by 50 ft.",
+  "url": "https://en.wikipedia.org/wiki/Saint_Louis_Zoo",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Wall heights, rock texture and the red of the Red Rocks, windows, signs, the animals and how many there are, visitors, trains, parked cars and exact stall spacing.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/list-city.js",
+  "status": "needs checking",
+  "looked_at": [
+    "Photo of the north entrance supplied by the project owner (Living World: brick, green gables, blue tile, glass pyramid, plaza). No pixels used.",
+    "Wikimedia Commons: 1904 Flight Cage.JPG; Butterfly zoo.JPG; Puerta noreste de St. Louis Zoo - panoramio.jpg; Antelope House, Forest Park (63232).jpg",
+    "https://stlzoo.org/zones/red-rocks (simulated red granite boulders; Big Cat Country)",
+    "https://stlzoo.org/zones/historic-hill (stucco, red tile)",
+    "https://stlzoo.org/zones/historic-hill/primate-house (buff stucco, terra-cotta trim)",
+    "South entrance: photo supplied by the project owner; https://transforms.stlzoo.org/production/site/seo-images/mission-hero.jpg (brick arcade, awnings, signs, flags); https://images.squarespace-cdn.com/content/v1/627167af4ef07a79b3b7565b/c4a8901b-211a-4927-90ea-2e1f419bc934/STLZSE_4b.jpg (footbridge, bell lamps, garden). The bronze animals and letter sculpture are not copied: simple animals of our own stand at the mapped statue places.",
+    "Penguin & Puffin Coast: two photos supplied by the project owner (rock cliff, cave door, pool behind glass). The pool's exact place is not mapped; it is drawn beside the mapped door.",
+    "Lakeside Cafe: photo supplied by the project owner; https://transforms.stlzoo.org/production/site/full-width/LS-Full-Width.jpg (roof, clock tower, deck). Outline and roof plan: OpenStreetMap and NAIP.",
+    "Giraffe yard: photo supplied by the project owner (red rock face, steel gate, gravel and grass). Placed on the Antelope House side of the mapped giraffe yard; exact gate spots are estimated.",
+    "Primate Canopy Trails: two photos and an artist's rendering supplied by the project owner; https://transforms.stlzoo.org/production/site/Visitors.22.4-1.jpg. Trail line and mesh enclosures are mapped; the log tower, pods, heights and climbing branches are placed by eye.",
+    "Polar Bear Point: photo supplied by the project owner and two stlzoo.org photos (dark jointed rock, slabs, sand, pool, glass). Yard outline, pool and glass walls are mapped; each slab is placed by eye.",
+    "The Bear Market: https://transforms.stlzoo.org/production/site/Visitors.22.24-1.jpg. The picture sign is left off.",
+    "Sea lion arena and pool: aerial photo supplied by the project owner; https://transforms.stlzoo.org/production/site/Sea-Lion-Show-arena-3.jpg (seats, stage house, pools, rock slide, white canopy). Pools, canopy, stage house and glass outlines are mapped; furniture and rows are placed by eye.",
+    "Bird House: https://transforms.stlzoo.org/production/site/Bird-house-ROBINWINKELMAN-027.jpg (front). Plan: OpenStreetMap. Roof layout: NAIP aerial. The mosaic over the door is replaced by a plain tile field; side and back walls are stand-ins.",
+    "Big Cat Country: four photos supplied by the project owner; https://transforms.stlzoo.org/production/site/habitat/red-rocks-big-cat-country.jpg. Yards, moat walls and walkway are mapped, walkway height follows measured ground; masts, sails and boulders are placed by eye.",
+    "Jungle of the Apes: photo of the entrance supplied by the project owner; roof fan from the NAIP aerial.",
+    "Insectarium: two photos supplied by the project owner (entrance; dome). Wall colours sampled from the first photo; walls, doors, paths and dome outline are mapped; rocks, planting and boards are placed by eye. The name follows OpenStreetMap (Bayer Insectarium, formerly Monsanto). The giant beetle sculpture is not copied: a stag beetle drawn for this model stands at the mapped spot.",
+    "Asphalt paths: OpenStreetMap surface tags. No Google Street View or Google Maps pictures were used."
+  ],
+  "note": "Photos were used only to judge shapes, materials and colours. The other buildings' walls and windows are still stand-ins."
+}

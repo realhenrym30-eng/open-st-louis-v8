@@ -1,0 +1,10 @@
+{
+  "claim": "Windmill about 60 ft tall, 1917: stone base, stucco tower, wooden deck; original sails 60 ft across and painted orange. Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar.",
+  "url": "https://www.losttables.com/bevo/bevo.htm",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "losttables.com",
+  "drawn_by_hand": "Hall details, which way the sails face, and their speed.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

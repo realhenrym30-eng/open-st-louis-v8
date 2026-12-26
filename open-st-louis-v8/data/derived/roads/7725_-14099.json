@@ -1,0 +1,1 @@
+{"dataset":"USGS_LPC_MO_StLouis_2017_LAS_2018","made_by":"scripts/lidar.py raised_roads()","roads":[{"id":6409689,"kind":"unclassified","bridge":false,"width":7,"tags":{"name":"Spruce Street","lanes":"2","oneway":"no"},"pts":[[-3174.1,332.7,3.3,146.08],[-3168.2,331.5,2.94,146.12],[-3162.3,330.3,2.58,146.21],[-3156.5,329.0,2.22,146.25],[-3150.6,327.8,1.86,146.33]]}]}

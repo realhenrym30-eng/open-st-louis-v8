@@ -1,0 +1,1798 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 42134152,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.42,
+  "contrast_after_m": 4.7
+ },
+ "counts": {
+  "surface": 2517,
+  "levels": 1579,
+  "absent": 45
+ },
+ "cells": [
+  "7720_-14101",
+  "7720_-14102",
+  "7720_-14103",
+  "7720_-14104",
+  "7720_-14105",
+  "7720_-14106",
+  "7720_-14107",
+  "7720_-14108",
+  "7721_-14101",
+  "7721_-14102",
+  "7721_-14103",
+  "7721_-14104",
+  "7721_-14105",
+  "7721_-14106",
+  "7721_-14107",
+  "7721_-14108",
+  "7722_-14101",
+  "7722_-14102",
+  "7722_-14103",
+  "7722_-14104",
+  "7722_-14105",
+  "7722_-14106",
+  "7722_-14107",
+  "7722_-14108",
+  "7723_-14101",
+  "7723_-14102",
+  "7723_-14103",
+  "7723_-14104",
+  "7723_-14105",
+  "7723_-14106",
+  "7723_-14107",
+  "7723_-14108"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w769740376",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 21.7,
+   "osm_m": 4.0,
+   "area_m2": 138
+  },
+  {
+   "key": "w429328356",
+   "name": "Turkish Pavilion",
+   "result": "surface",
+   "lidar_m": 18.6,
+   "osm_m": 4.0,
+   "area_m2": 236
+  },
+  {
+   "key": "w428982581",
+   "name": "Magnolia House",
+   "result": "surface",
+   "lidar_m": 10.8,
+   "osm_m": 4.0,
+   "area_m2": 211
+  },
+  {
+   "key": "w1447254897",
+   "name": null,
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": 11.0,
+   "area_m2": 615
+  },
+  {
+   "key": "w429329615",
+   "name": "South Gate Lodge",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": 5.0,
+   "area_m2": 201
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "r20212010.0",
+   "name": "Historic Mental Hospital",
+   "result": "surface",
+   "lidar_m": 48.6,
+   "osm_m": null,
+   "area_m2": 6609
+  },
+  {
+   "key": "w285707113",
+   "name": "Heritage Arms Apartments",
+   "result": "levels",
+   "lidar_m": 39.0,
+   "osm_m": null,
+   "area_m2": 397
+  },
+  {
+   "key": "w285707114",
+   "name": "The Saum",
+   "result": "surface",
+   "lidar_m": 36.0,
+   "osm_m": null,
+   "area_m2": 1064
+  },
+  {
+   "key": "w583388173",
+   "name": "Saint Louis University Hospital - South Campus",
+   "result": "levels",
+   "lidar_m": 35.1,
+   "osm_m": null,
+   "area_m2": 3558
+  },
+  {
+   "key": "w618371597",
+   "name": "Tower Grove Manor",
+   "result": "levels",
+   "lidar_m": 34.8,
+   "osm_m": null,
+   "area_m2": 824
+  },
+  {
+   "key": "w618376519",
+   "name": "Saint Margaret of Scotland Catholic Church",
+   "result": "surface",
+   "lidar_m": 30.0,
+   "osm_m": null,
+   "area_m2": 996
+  },
+  {
+   "key": "w1183574727",
+   "name": "U-Haul",
+   "result": "levels",
+   "lidar_m": 29.3,
+   "osm_m": null,
+   "area_m2": 749
+  },
+  {
+   "key": "r13381699.0",
+   "name": "Beauvais Manor on the Park",
+   "result": "surface",
+   "lidar_m": 24.0,
+   "osm_m": null,
+   "area_m2": 4069
+  },
+  {
+   "key": "w312991418",
+   "name": "Monsanto Center",
+   "result": "surface",
+   "lidar_m": 22.7,
+   "osm_m": null,
+   "area_m2": 1854
+  },
+  {
+   "key": "w397574152",
+   "name": "Saint Ambrose Catholic Church",
+   "result": "surface",
+   "lidar_m": 22.1,
+   "osm_m": null,
+   "area_m2": 1184
+  },
+  {
+   "key": "w611325138",
+   "name": "Drury Inn",
+   "result": "surface",
+   "lidar_m": 22.0,
+   "osm_m": null,
+   "area_m2": 2175
+  },
+  {
+   "key": "w631452503",
+   "name": "Mason School of Academic & Cultural Literacy Elementary School",
+   "result": "surface",
+   "lidar_m": 21.4,
+   "osm_m": null,
+   "area_m2": 2532
+  },
+  {
+   "key": "w604055537",
+   "name": "New County Poor House/St. Louis Chronic Hospital",
+   "result": "surface",
+   "lidar_m": 21.0,
+   "osm_m": null,
+   "area_m2": 1105
+  },
+  {
+   "key": "w769905063",
+   "name": "Sachs Museum",
+   "result": "surface",
+   "lidar_m": 21.0,
+   "osm_m": null,
+   "area_m2": 233
+  },
+  {
+   "key": "w149736799",
+   "name": "Tower Grove House",
+   "result": "surface",
+   "lidar_m": 20.1,
+   "osm_m": null,
+   "area_m2": 293
+  },
+  {
+   "key": "w696569453",
+   "name": "Holiday Inn",
+   "result": "levels",
+   "lidar_m": 19.9,
+   "osm_m": null,
+   "area_m2": 2179
+  },
+  {
+   "key": "w149736800",
+   "name": "Climatron",
+   "result": "surface",
+   "lidar_m": 19.8,
+   "osm_m": null,
+   "area_m2": 2602
+  },
+  {
+   "key": "w700987002",
+   "name": "AT&T",
+   "result": "surface",
+   "lidar_m": 19.5,
+   "osm_m": null,
+   "area_m2": 1733
+  },
+  {
+   "key": "w312992012",
+   "name": "Mullanphy-Botanical Garden Investigative Learning Center",
+   "result": "surface",
+   "lidar_m": 19.4,
+   "osm_m": null,
+   "area_m2": 4464
+  },
+  {
+   "key": "w620719605",
+   "name": "Wild Carrot",
+   "result": "surface",
+   "lidar_m": 19.2,
+   "osm_m": null,
+   "area_m2": 697
+  },
+  {
+   "key": "w618376531",
+   "name": "Sherman Lofts",
+   "result": "levels",
+   "lidar_m": 18.8,
+   "osm_m": null,
+   "area_m2": 1708
+  },
+  {
+   "key": "w429328356",
+   "name": "Turkish Pavilion",
+   "result": "surface",
+   "lidar_m": 18.6,
+   "osm_m": 4.0,
+   "area_m2": 236
+  },
+  {
+   "key": "w618371640",
+   "name": "Grand Loft Condominiums",
+   "result": "levels",
+   "lidar_m": 18.0,
+   "osm_m": null,
+   "area_m2": 578
+  },
+  {
+   "key": "w998089782",
+   "name": "Hughes Funeral Alternatives at Hillcrest Abbey",
+   "result": "surface",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 1166
+  },
+  {
+   "key": "w628179795",
+   "name": "Shaw Visual and Performing Arts Elementary School",
+   "result": "surface",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 1890
+  },
+  {
+   "key": "w1361558169",
+   "name": "Meda P Washington School",
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 1599
+  },
+  {
+   "key": "w619909175",
+   "name": "Mann Elementary School",
+   "result": "surface",
+   "lidar_m": 17.4,
+   "osm_m": null,
+   "area_m2": 2137
+  },
+  {
+   "key": "w195936169",
+   "name": "Shoenberg Administration Building",
+   "result": "surface",
+   "lidar_m": 17.2,
+   "osm_m": null,
+   "area_m2": 665
+  },
+  {
+   "key": "w618371618",
+   "name": "Messiah Lutheran Church",
+   "result": "surface",
+   "lidar_m": 16.5,
+   "osm_m": null,
+   "area_m2": 1127
+  },
+  {
+   "key": "w998089781",
+   "name": "Columbarium",
+   "result": "surface",
+   "lidar_m": 16.4,
+   "osm_m": null,
+   "area_m2": 244
+  },
+  {
+   "key": "w619909177",
+   "name": "Oak Hill Presbyterian Church",
+   "result": "surface",
+   "lidar_m": 15.6,
+   "osm_m": null,
+   "area_m2": 1246
+  },
+  {
+   "key": "w769905055",
+   "name": "Director's Residence",
+   "result": "surface",
+   "lidar_m": 15.4,
+   "osm_m": null,
+   "area_m2": 280
+  },
+  {
+   "key": "w149736779",
+   "name": "Jack C. Taylor Visitor Center",
+   "result": "surface",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 5332
+  },
+  {
+   "key": "w1499352330",
+   "name": "Mt Olive Apartments",
+   "result": "surface",
+   "lidar_m": 15.2,
+   "osm_m": null,
+   "area_m2": 638
+  },
+  {
+   "key": "w619909182",
+   "name": "Saint John's Episcopal Church",
+   "result": "surface",
+   "lidar_m": 14.9,
+   "osm_m": null,
+   "area_m2": 1028
+  },
+  {
+   "key": "w620719592",
+   "name": "Saint Margaret of Scotland School",
+   "result": "surface",
+   "lidar_m": 14.7,
+   "osm_m": null,
+   "area_m2": 757
+  },
+  {
+   "key": "w397574151",
+   "name": "Saint Ambrose School",
+   "result": "levels",
+   "lidar_m": 14.6,
+   "osm_m": null,
+   "area_m2": 1501
+  },
+  {
+   "key": "w428982321",
+   "name": "Tower Grove Park Director's Residence",
+   "result": "surface",
+   "lidar_m": 14.2,
+   "osm_m": null,
+   "area_m2": 265
+  },
+  {
+   "key": "w1594713223",
+   "name": "Missouri School for the Blind",
+   "result": "surface",
+   "lidar_m": 14.1,
+   "osm_m": null,
+   "area_m2": 7137
+  },
+  {
+   "key": "w618376555",
+   "name": "Tower Grove Baptist Church",
+   "result": "levels",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 3327
+  },
+  {
+   "key": "w1560047058",
+   "name": "Bertha Pfautch Annex",
+   "result": "surface",
+   "lidar_m": 13.7,
+   "osm_m": null,
+   "area_m2": 519
+  },
+  {
+   "key": "w285707115",
+   "name": "Mental Health America of Eastern Missouri",
+   "result": "surface",
+   "lidar_m": 13.4,
+   "osm_m": null,
+   "area_m2": 289
+  },
+  {
+   "key": "w618376537",
+   "name": "South City Church",
+   "result": "surface",
+   "lidar_m": 13.2,
+   "osm_m": null,
+   "area_m2": 940
+  },
+  {
+   "key": "w628219137",
+   "name": "St. Louis Fire Department Engine House No. 35",
+   "result": "surface",
+   "lidar_m": 12.9,
+   "osm_m": null,
+   "area_m2": 464
+  },
+  {
+   "key": "w618376545",
+   "name": "Compton Heights Baptist Church",
+   "result": "surface",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 722
+  },
+  {
+   "key": "w604056839",
+   "name": "Trophy Room",
+   "result": "levels",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 216
+  },
+  {
+   "key": "w149736805",
+   "name": "Shoenberg Temperate House",
+   "result": "surface",
+   "lidar_m": 12.3,
+   "osm_m": null,
+   "area_m2": 1741
+  },
+  {
+   "key": "w290168874",
+   "name": "Red Roof Inn",
+   "result": "surface",
+   "lidar_m": 12.0,
+   "osm_m": null,
+   "area_m2": 1443
+  },
+  {
+   "key": "w1499464244",
+   "name": "City of St. Louis Water Division",
+   "result": "levels",
+   "lidar_m": 11.9,
+   "osm_m": null,
+   "area_m2": 536
+  },
+  {
+   "key": "w620719615",
+   "name": "Water Tower Place Condominium",
+   "result": "levels",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 789
+  },
+  {
+   "key": "r20212139.0",
+   "name": "Moda at The Hill",
+   "result": "surface",
+   "lidar_m": 11.4,
+   "osm_m": null,
+   "area_m2": 7559
+  },
+  {
+   "key": "w628179784",
+   "name": "Fairlane Industries",
+   "result": "surface",
+   "lidar_m": 11.3,
+   "osm_m": null,
+   "area_m2": 7586
+  },
+  {
+   "key": "w604056838",
+   "name": "Sandrina's Kitchen and Cocktails",
+   "result": "levels",
+   "lidar_m": 11.1,
+   "osm_m": null,
+   "area_m2": 296
+  },
+  {
+   "key": "w628179806",
+   "name": "Bansuk Baptist Church",
+   "result": "surface",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 311
+  },
+  {
+   "key": "w1486711651",
+   "name": "Teahouse",
+   "result": "surface",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 33
+  },
+  {
+   "key": "w998089780",
+   "name": "Missouri Crematory",
+   "result": "levels",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 266
+  },
+  {
+   "key": "w428982581",
+   "name": "Magnolia House",
+   "result": "surface",
+   "lidar_m": 10.8,
+   "osm_m": 4.0,
+   "area_m2": 211
+  },
+  {
+   "key": "r20212009.0",
+   "name": "Forensic Treatment Center - South",
+   "result": "surface",
+   "lidar_m": 10.7,
+   "osm_m": null,
+   "area_m2": 12238
+  },
+  {
+   "key": "w997801848",
+   "name": "The Headless Bat",
+   "result": "surface",
+   "lidar_m": 10.5,
+   "osm_m": null,
+   "area_m2": 311
+  },
+  {
+   "key": "r20750370.0",
+   "name": "Greenhouse Complex",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 5472
+  },
+  {
+   "key": "w618377817",
+   "name": "Magnolia Place Condominiums",
+   "result": "levels",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 767
+  },
+  {
+   "key": "w627518513",
+   "name": "One Family Church",
+   "result": "levels",
+   "lidar_m": 10.2,
+   "osm_m": null,
+   "area_m2": 1015
+  },
+  {
+   "key": "w429329615",
+   "name": "South Gate Lodge",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": 5.0,
+   "area_m2": 201
+  },
+  {
+   "key": "w631386469",
+   "name": "Southwest Church of the Nazarene",
+   "result": "surface",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 898
+  },
+  {
+   "key": "w628158967",
+   "name": "Devon Self Storage",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 6207
+  },
+  {
+   "key": "w195936170",
+   "name": "Lehmann Building",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 2913
+  },
+  {
+   "key": "w1428152811",
+   "name": "Gateway Science Academy High",
+   "result": "levels",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 6501
+  },
+  {
+   "key": "w1209850573",
+   "name": "Lorenzo's Trattoria",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 902
+  },
+  {
+   "key": "w700987003",
+   "name": "Leidos",
+   "result": "surface",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 1333
+  },
+  {
+   "key": "w857004239",
+   "name": "Kop-Coat",
+   "result": "levels",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 1474
+  },
+  {
+   "key": "w856997454",
+   "name": "Cunetto House of Pasta",
+   "result": "surface",
+   "lidar_m": 9.2,
+   "osm_m": null,
+   "area_m2": 514
+  },
+  {
+   "key": "w855193730",
+   "name": "S. M. Wilson & Co",
+   "result": "surface",
+   "lidar_m": 9.1,
+   "osm_m": null,
+   "area_m2": 1752
+  },
+  {
+   "key": "w582713102",
+   "name": "The Vine Cafe and Market",
+   "result": "levels",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 246
+  },
+  {
+   "key": "w857003693",
+   "name": "Favazza's on the Hill",
+   "result": "levels",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 943
+  },
+  {
+   "key": "w618371615",
+   "name": "Compton Heights Christian Church",
+   "result": "surface",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 740
+  },
+  {
+   "key": "w429333724",
+   "name": "Music Stand",
+   "result": "surface",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 90
+  },
+  {
+   "key": "w700784481",
+   "name": "St. Louis Fire Department Engine House No. 14",
+   "result": "levels",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 266
+  },
+  {
+   "key": "w280903724",
+   "name": "The Home Depot",
+   "result": "levels",
+   "lidar_m": 8.6,
+   "osm_m": null,
+   "area_m2": 11116
+  },
+  {
+   "key": "w582713103",
+   "name": "Tree House",
+   "result": "levels",
+   "lidar_m": 8.6,
+   "osm_m": null,
+   "area_m2": 403
+  },
+  {
+   "key": "w854404605",
+   "name": "Michel Funeral Home",
+   "result": "surface",
+   "lidar_m": 8.6,
+   "osm_m": null,
+   "area_m2": 542
+  },
+  {
+   "key": "w429328455",
+   "name": "Kingshighway Gatehouse",
+   "result": "surface",
+   "lidar_m": 8.5,
+   "osm_m": null,
+   "area_m2": 128
+  },
+  {
+   "key": "w219842629",
+   "name": "LemonGrass",
+   "result": "levels",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 217
+  },
+  {
+   "key": "w1478689794",
+   "name": "Herring House",
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 152
+  },
+  {
+   "key": "w284919041",
+   "name": "Plaza Cafe and Grill",
+   "result": "levels",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 481
+  },
+  {
+   "key": "w855198462",
+   "name": "Ackerman Toyota",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 2635
+  },
+  {
+   "key": "w429329618",
+   "name": "Stupp Center-Tower Grove Park",
+   "result": "surface",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 494
+  },
+  {
+   "key": "w857003378",
+   "name": "Southwest Market Cuisine",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 319
+  },
+  {
+   "key": "w1209850572",
+   "name": "Volpi Foods",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 1682
+  },
+  {
+   "key": "w856998367",
+   "name": "Lou Boccardi's Resaurant",
+   "result": "levels",
+   "lidar_m": 8.0,
+   "osm_m": null,
+   "area_m2": 430
+  },
+  {
+   "key": "w151635419",
+   "name": "Schnucks",
+   "result": "levels",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 5609
+  },
+  {
+   "key": "w344354881",
+   "name": "Hartford Coffee Company",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 198
+  },
+  {
+   "key": "w428983128",
+   "name": "Stables Residence",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": 4.0,
+   "area_m2": 111
+  },
+  {
+   "key": "w428982121",
+   "name": "Piper Plant House",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 351
+  },
+  {
+   "key": "w924577130",
+   "name": "Vitale's",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 247
+  },
+  {
+   "key": "w857010872",
+   "name": "R & J Supply",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 1014
+  },
+  {
+   "key": "w626767047",
+   "name": "Park Building",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 168
+  },
+  {
+   "key": "r10669402.0",
+   "name": "National Garden Clubs Headquarters",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 1062
+  },
+  {
+   "key": "w312990516",
+   "name": "O'Connell's Pub",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 276
+  },
+  {
+   "key": "w312988686",
+   "name": "A & M Cyclery",
+   "result": "levels",
+   "lidar_m": 7.6,
+   "osm_m": 10.0,
+   "area_m2": 271
+  },
+  {
+   "key": "w429328454",
+   "name": "Roman Pavilion",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": 9.0,
+   "area_m2": 412
+  },
+  {
+   "key": "w628179786",
+   "name": "Presort",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 4342
+  },
+  {
+   "key": "w628168521",
+   "name": "Extra Space Storage",
+   "result": "surface",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 6590
+  },
+  {
+   "key": "w428982122",
+   "name": "Piper Palm House",
+   "result": "surface",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 445
+  },
+  {
+   "key": "w1408443187",
+   "name": "Domino's",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 114
+  },
+  {
+   "key": "w997801855",
+   "name": "Homegrown Hair Company",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 97
+  },
+  {
+   "key": "w856995687",
+   "name": "Jo Fassi Sausage and Sandwich Factory",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 217
+  },
+  {
+   "key": "w857008547",
+   "name": "Auto Buy Credit",
+   "result": "surface",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 448
+  },
+  {
+   "key": "w924577129",
+   "name": "Missouri Baking Company",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 351
+  },
+  {
+   "key": "w488761095",
+   "name": "Sado",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 305
+  },
+  {
+   "key": "w604055530",
+   "name": "Tina\u2019s Nails",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 199
+  },
+  {
+   "key": "w854404333",
+   "name": "Hampton Animal Hospital",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 127
+  },
+  {
+   "key": "w429332962",
+   "name": "Old Playground Pavilion",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 89
+  },
+  {
+   "key": "w856999251",
+   "name": "Cheapy Smokes",
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 271
+  },
+  {
+   "key": "w770079310",
+   "name": "Spink Pavilion",
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 411
+  },
+  {
+   "key": "w978798628",
+   "name": "Crispy Edge",
+   "result": "levels",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 195
+  },
+  {
+   "key": "w856998961",
+   "name": "The Hill Cigar Co",
+   "result": "levels",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 194
+  },
+  {
+   "key": "w769915067",
+   "name": "Victory Mausoleum",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 25
+  },
+  {
+   "key": "w126752356",
+   "name": "Linnean House",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 508
+  },
+  {
+   "key": "w628179787",
+   "name": "Modern Litho St. Louis",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 5259
+  },
+  {
+   "key": "w1209759127",
+   "name": "Daily Disco",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 112
+  },
+  {
+   "key": "w1209759129",
+   "name": "Gelato Di Riso",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 129
+  },
+  {
+   "key": "w628492093",
+   "name": "Metropolitan Police Department Second District",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 1533
+  },
+  {
+   "key": "w618371617",
+   "name": "Jack in the Box",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 295
+  },
+  {
+   "key": "w763254503",
+   "name": "QuikTrip",
+   "result": "surface",
+   "lidar_m": 6.5,
+   "osm_m": null,
+   "area_m2": 565
+  },
+  {
+   "key": "w1594713222",
+   "name": "Missouri School for the Blind",
+   "result": "levels",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 247
+  },
+  {
+   "key": "w720574234",
+   "name": "Italia-America Bocce Club",
+   "result": "surface",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 1343
+  },
+  {
+   "key": "w195936171",
+   "name": "Kemper Center for Home Gardening",
+   "result": "surface",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 770
+  },
+  {
+   "key": "w312990353",
+   "name": "Kingshighway Branch Library",
+   "result": "levels",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 1157
+  },
+  {
+   "key": "w429329617",
+   "name": "Sons of Rest Pavilion",
+   "result": "surface",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 197
+  },
+  {
+   "key": "w312989953",
+   "name": "SSM Health Cardinal Glennon Pediatrics - Danis Pediatrics",
+   "result": "levels",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 1455
+  },
+  {
+   "key": "w759755317",
+   "name": "QuikTrip",
+   "result": "levels",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 679
+  },
+  {
+   "key": "w605725399",
+   "name": "Hampton Hill Pizza",
+   "result": "surface",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 126
+  },
+  {
+   "key": "w429333783",
+   "name": "Humboldt South Pavilion",
+   "result": "surface",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 98
+  },
+  {
+   "key": "w857004033",
+   "name": "Code Red Safety",
+   "result": "surface",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 687
+  },
+  {
+   "key": "w857009536",
+   "name": "Consolidated Truck & Caster Co",
+   "result": "levels",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 1369
+  },
+  {
+   "key": "w431713807",
+   "name": "Tower Grove Greenhouse",
+   "result": "surface",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 407
+  },
+  {
+   "key": "w605725391",
+   "name": "Chris' Pancake & Dining",
+   "result": "surface",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 425
+  },
+  {
+   "key": "w696569452",
+   "name": "Hardee's",
+   "result": "surface",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 282
+  },
+  {
+   "key": "w720574486",
+   "name": "American Legion Post 15",
+   "result": "surface",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 149
+  },
+  {
+   "key": "w666700435",
+   "name": "Carriage House",
+   "result": "levels",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 59
+  },
+  {
+   "key": "w604055532",
+   "name": "Farmer's Insurance - Elona Murati Office",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 226
+  },
+  {
+   "key": "w1039736894",
+   "name": "Walgreens",
+   "result": "levels",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 977
+  },
+  {
+   "key": "w628158921",
+   "name": "Gateway Golf Carts",
+   "result": "levels",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 1125
+  },
+  {
+   "key": "w769572331",
+   "name": "Humboldt North Pavilion",
+   "result": "surface",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 98
+  },
+  {
+   "key": "w857005750",
+   "name": "Waterway Express",
+   "result": "levels",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 798
+  },
+  {
+   "key": "w582713004",
+   "name": "Rooster",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 614
+  },
+  {
+   "key": "w428982549",
+   "name": "Old Carriage Shelter",
+   "result": "surface",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 135
+  },
+  {
+   "key": "w1482082280",
+   "name": "Crazy Bowls & Wraps",
+   "result": "levels",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 137
+  },
+  {
+   "key": "w1202861197",
+   "name": "South City Family YMCA",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 3618
+  },
+  {
+   "key": "w628158922",
+   "name": "O'Reilly Auto Parts",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 641
+  },
+  {
+   "key": "w604055531",
+   "name": "Quality Transmission Service",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 324
+  },
+  {
+   "key": "w696569454",
+   "name": "Wendy's",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 370
+  },
+  {
+   "key": "w855195998",
+   "name": "St. Louis Office for Developmental Disability Resources",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 1136
+  },
+  {
+   "key": "w763254505",
+   "name": "QuikTrip",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 379
+  },
+  {
+   "key": "w429329610",
+   "name": "Stone Shelter",
+   "result": "surface",
+   "lidar_m": 5.0,
+   "osm_m": 3.0,
+   "area_m2": 129
+  },
+  {
+   "key": "w857009158",
+   "name": "Don Brown Chevrolet",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 4043
+  },
+  {
+   "key": "w604055528",
+   "name": "Chiro Wholeness",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 158
+  },
+  {
+   "key": "w769915062",
+   "name": "Lehmann Gazebo",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 86
+  },
+  {
+   "key": "w429328231",
+   "name": "Chinese Pavilion",
+   "result": "surface",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 35
+  },
+  {
+   "key": "w997335969",
+   "name": "Starbucks",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 170
+  },
+  {
+   "key": "w854406462",
+   "name": "Michael Riggio Auto Sales",
+   "result": "surface",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 156
+  },
+  {
+   "key": "w769937466",
+   "name": "Piper Observatory",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 81
+  },
+  {
+   "key": "w604055527",
+   "name": "Ravetta Photography, Inc.",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 300
+  },
+  {
+   "key": "w605725382",
+   "name": "Amigo Joe's",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 505
+  },
+  {
+   "key": "w855193323",
+   "name": "QuikTrip",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 925
+  },
+  {
+   "key": "w854406752",
+   "name": "No Leash Needed",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 692
+  },
+  {
+   "key": "w856999122",
+   "name": "Columbia Auto Repair",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 240
+  },
+  {
+   "key": "w1342770931",
+   "name": "Berra Park Pavilion",
+   "result": "surface",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 205
+  },
+  {
+   "key": "w1171029394",
+   "name": "Saint Margaret of Scotland Catholic School",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 808
+  },
+  {
+   "key": "w582713010",
+   "name": "Lucas Optometry",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 177
+  },
+  {
+   "key": "w628492086",
+   "name": "St. Louis Activity Center",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 617
+  },
+  {
+   "key": "w628179793",
+   "name": "U.S. Bank",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 1565
+  },
+  {
+   "key": "w1408818127",
+   "name": "Gioia's Deli",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 170
+  },
+  {
+   "key": "w628492075",
+   "name": "Premier Charter School",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 4079
+  },
+  {
+   "key": "w1446815925",
+   "name": "Enterprise",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 200
+  },
+  {
+   "key": "w997801864",
+   "name": "South CIty Scooters",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 133
+  },
+  {
+   "key": "w604055529",
+   "name": "Ari's Restaurant and Bar",
+   "result": "surface",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 250
+  },
+  {
+   "key": "w1480945407",
+   "name": "Zamani Mart",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 245
+  },
+  {
+   "key": "w997801818",
+   "name": "Imo's Pizza",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 211
+  },
+  {
+   "key": "w854406086",
+   "name": "7-Eleven",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 217
+  },
+  {
+   "key": "w429329611",
+   "name": "New Comfort Station",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": 3.0,
+   "area_m2": 163
+  },
+  {
+   "key": "w429329613",
+   "name": "Lily Pond Shelter",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 67
+  },
+  {
+   "key": "w854407293",
+   "name": "Joey B's on the Hill",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 328
+  },
+  {
+   "key": "w1209759128",
+   "name": "City House Contry Mouse",
+   "result": "surface",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 34
+  },
+  {
+   "key": "w280901675",
+   "name": "7-Eleven",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 233
+  },
+  {
+   "key": "w854406843",
+   "name": "Wash U",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 341
+  },
+  {
+   "key": "w997801847",
+   "name": "Local Harvest Grocery",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": 6.0,
+   "area_m2": 232
+  },
+  {
+   "key": "w855197234",
+   "name": "Total Access Urgent Care",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 466
+  },
+  {
+   "key": "w1209759130",
+   "name": "Pizzeria da Gloria",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 375
+  },
+  {
+   "key": "w285709259",
+   "name": "Sonic",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 334
+  },
+  {
+   "key": "w605725386",
+   "name": "Adam's Smokehouse",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 279
+  },
+  {
+   "key": "w429333921",
+   "name": "Tower Grove Park Stables",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": 4.0,
+   "area_m2": 204
+  },
+  {
+   "key": "w429332712",
+   "name": "Old Comfort Station",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 111
+  },
+  {
+   "key": "w770036576",
+   "name": "Plant House",
+   "result": "surface",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 45
+  },
+  {
+   "key": "w855195457",
+   "name": "Datamax Inc",
+   "result": "levels",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 920
+  },
+  {
+   "key": "w605725436",
+   "name": "The Hideaway",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": null,
+   "area_m2": 200
+  },
+  {
+   "key": "w429329612",
+   "name": "Tennis Center Comfort Station",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": 5.0,
+   "area_m2": 207
+  },
+  {
+   "key": "w1408652596",
+   "name": "Well House",
+   "result": "surface",
+   "lidar_m": 3.2,
+   "osm_m": null,
+   "area_m2": 16
+  },
+  {
+   "key": "w857005331",
+   "name": "O'fashion Donuts Inc",
+   "result": "levels",
+   "lidar_m": 3.2,
+   "osm_m": null,
+   "area_m2": 85
+  },
+  {
+   "key": "w770067401",
+   "name": "Cedar Pergola",
+   "result": "levels",
+   "lidar_m": 3.2,
+   "osm_m": null,
+   "area_m2": 312
+  },
+  {
+   "key": "w1486711646",
+   "name": "Arbor of the Plum Wind",
+   "result": "surface",
+   "lidar_m": 3.2,
+   "osm_m": null,
+   "area_m2": 22
+  },
+  {
+   "key": "w770078732",
+   "name": "Japanese Garden Maintenance Shed",
+   "result": "levels",
+   "lidar_m": 3.1,
+   "osm_m": null,
+   "area_m2": 81
+  },
+  {
+   "key": "w770078733",
+   "name": "Restrooms",
+   "result": "levels",
+   "lidar_m": 3.0,
+   "osm_m": null,
+   "area_m2": 62
+  },
+  {
+   "key": "w1485520474",
+   "name": "Creative Art Services",
+   "result": "levels",
+   "lidar_m": 2.9,
+   "osm_m": null,
+   "area_m2": 232
+  },
+  {
+   "key": "w195936174",
+   "name": "Experimental Greenhouse",
+   "result": "levels",
+   "lidar_m": 2.9,
+   "osm_m": null,
+   "area_m2": 105
+  },
+  {
+   "key": "w1155778751",
+   "name": "IBEW Union Local 2",
+   "result": "levels",
+   "lidar_m": 2.9,
+   "osm_m": null,
+   "area_m2": 579
+  },
+  {
+   "key": "w854407058",
+   "name": "SOHA Bar and Grill",
+   "result": "levels",
+   "lidar_m": 2.6,
+   "osm_m": null,
+   "area_m2": 292
+  },
+  {
+   "key": "w628158963",
+   "name": "Home Decor Outlets",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2470
+  },
+  {
+   "key": "w1594713221",
+   "name": "Missouri School for the Blind",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 238
+  },
+  {
+   "key": "w1393657204",
+   "name": "Fiddlehead Fern Cafe",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 197
+  },
+  {
+   "key": "w1592925421",
+   "name": "Green House Venture Education Center",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 433
+  }
+ ]
+}

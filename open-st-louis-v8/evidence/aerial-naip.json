@@ -1,0 +1,9 @@
+{
+  "claim": "Ground and roof pictures in the Downtown pilot come from USGS / USDA NAIP aerial imagery.",
+  "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+  "locator": "Pilot box in data/imagery/pilot.json; flown 2019-08-28 to 2022-06-18",
+  "credit": "USGS The National Map; USDA NAIP",
+  "date_checked": "2026-12-25",
+  "used_in": "viewer/main.js",
+  "status": "checked"
+}

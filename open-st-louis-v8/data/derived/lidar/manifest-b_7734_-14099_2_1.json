@@ -1,0 +1,79 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 6187740,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.72,
+  "contrast_after_m": 5.08
+ },
+ "counts": {
+  "levels": 245,
+  "surface": 156,
+  "absent": 4
+ },
+ "cells": [
+  "7734_-14099",
+  "7735_-14099"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w591924052",
+   "name": "Yeatman-Liddell Preparatory Middle School",
+   "result": "levels",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 4288
+  },
+  {
+   "key": "w624239663",
+   "name": "DeAndreis / Bunche School",
+   "result": "levels",
+   "lidar_m": 12.0,
+   "osm_m": null,
+   "area_m2": 3095
+  },
+  {
+   "key": "w624239677",
+   "name": "Pentecost Power Church",
+   "result": "surface",
+   "lidar_m": 11.7,
+   "osm_m": null,
+   "area_m2": 441
+  },
+  {
+   "key": "w619305081",
+   "name": "Westminster Church of God",
+   "result": "surface",
+   "lidar_m": 10.9,
+   "osm_m": null,
+   "area_m2": 230
+  },
+  {
+   "key": "w624239670",
+   "name": "Grace of God Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 402
+  }
+ ]
+}

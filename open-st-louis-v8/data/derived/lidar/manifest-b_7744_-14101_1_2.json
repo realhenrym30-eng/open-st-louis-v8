@@ -1,0 +1,70 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 4550967,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  0,
+  0
+ ],
+ "shift_quality": {
+  "contrast_before_m": 6.41,
+  "contrast_after_m": 6.41
+ },
+ "counts": {
+  "surface": 293,
+  "levels": 25
+ },
+ "cells": [
+  "7744_-14100",
+  "7744_-14101"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w632298562",
+   "name": "North Park United Methodist Church at Parkview",
+   "result": "surface",
+   "lidar_m": 21.4,
+   "osm_m": null,
+   "area_m2": 810
+  },
+  {
+   "key": "w632298568",
+   "name": "Nance Elementary School",
+   "result": "surface",
+   "lidar_m": 14.3,
+   "osm_m": null,
+   "area_m2": 3261
+  },
+  {
+   "key": "w632298553",
+   "name": "Save-A-Lot",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 2962
+  },
+  {
+   "key": "w632298555",
+   "name": "Bank of America",
+   "result": "levels",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 701
+  }
+ ]
+}

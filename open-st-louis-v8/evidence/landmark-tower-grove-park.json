@@ -1,0 +1,10 @@
+{
+  "claim": "Henry Shaw's Victorian park of 1868 with its painted pavilions. Position and outline: OpenStreetMap. Height: 2017 USGS lidar where it could see the roof.",
+  "url": "https://en.wikipedia.org/wiki/Tower_Grove_Park",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Pavilion colours and carving, ruins, statues, busts and visitors.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/parks.js",
+  "status": "needs checking"
+}

@@ -1,0 +1,294 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 11017231,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.66,
+  "contrast_after_m": 4.99
+ },
+ "counts": {
+  "surface": 705,
+  "levels": 309,
+  "absent": 8
+ },
+ "cells": [
+  "7715_-14104",
+  "7715_-14105",
+  "7715_-14106",
+  "7716_-14104",
+  "7716_-14105",
+  "7716_-14106",
+  "7717_-14104",
+  "7717_-14105",
+  "7717_-14106"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w435240007",
+   "name": "U-Haul",
+   "result": "levels",
+   "lidar_m": 38.6,
+   "osm_m": null,
+   "area_m2": 4004
+  },
+  {
+   "key": "w268715990",
+   "name": "Alex Aboussie Pavillion",
+   "result": "surface",
+   "lidar_m": 27.2,
+   "osm_m": null,
+   "area_m2": 2030
+  },
+  {
+   "key": "w627464853",
+   "name": "Saint John the Baptist Catholic Church",
+   "result": "surface",
+   "lidar_m": 23.2,
+   "osm_m": null,
+   "area_m2": 859
+  },
+  {
+   "key": "w268715595",
+   "name": "Alice Abousee Pavillion",
+   "result": "surface",
+   "lidar_m": 21.8,
+   "osm_m": null,
+   "area_m2": 972
+  },
+  {
+   "key": "w627464860",
+   "name": "Long International Middle School",
+   "result": "surface",
+   "lidar_m": 19.7,
+   "osm_m": null,
+   "area_m2": 1948
+  },
+  {
+   "key": "w624381546",
+   "name": "Das Bevo",
+   "result": "surface",
+   "lidar_m": 19.1,
+   "osm_m": null,
+   "area_m2": 709
+  },
+  {
+   "key": "w624361051",
+   "name": "Saint Mary Magdalen Catholic Church",
+   "result": "surface",
+   "lidar_m": 14.4,
+   "osm_m": null,
+   "area_m2": 1394
+  },
+  {
+   "key": "w623248857",
+   "name": "St. Louis Fire Department Engine House No. 36",
+   "result": "surface",
+   "lidar_m": 12.3,
+   "osm_m": null,
+   "area_m2": 336
+  },
+  {
+   "key": "w1549118212",
+   "name": "Pentecostal Fellowship of the Holy Spirit Church",
+   "result": "surface",
+   "lidar_m": 11.1,
+   "osm_m": null,
+   "area_m2": 364
+  },
+  {
+   "key": "w268719051",
+   "name": "Lansdowne Manor",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 4034
+  },
+  {
+   "key": "w627464855",
+   "name": "South City Deanery Parish School of Religion",
+   "result": "levels",
+   "lidar_m": 10.1,
+   "osm_m": null,
+   "area_m2": 860
+  },
+  {
+   "key": "w627464856",
+   "name": "Saint John the Baptist Elementary School",
+   "result": "levels",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 2357
+  },
+  {
+   "key": "w627464854",
+   "name": "Saint John the Baptist Catholic Elementary School",
+   "result": "levels",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 927
+  },
+  {
+   "key": "w776734226",
+   "name": "Regions Bank",
+   "result": "surface",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 311
+  },
+  {
+   "key": "w151543937",
+   "name": "Kingshighway Shopping Center",
+   "result": "levels",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 15136
+  },
+  {
+   "key": "w1467866345",
+   "name": "Zamani Gasmart",
+   "result": "surface",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 212
+  },
+  {
+   "key": "w776733970",
+   "name": "Jiffy Lube",
+   "result": "levels",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 221
+  },
+  {
+   "key": "w624361050",
+   "name": "White Castle",
+   "result": "surface",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 230
+  },
+  {
+   "key": "w386492511",
+   "name": "Majeed Mediterranean Restaurant",
+   "result": "surface",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 297
+  },
+  {
+   "key": "w624381558",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 172
+  },
+  {
+   "key": "w624361049",
+   "name": "McDonald's",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 409
+  },
+  {
+   "key": "w1549148611",
+   "name": "Q & A Auto Sales",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 118
+  },
+  {
+   "key": "w776733969",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 184
+  },
+  {
+   "key": "w1549148614",
+   "name": "Baptist Food Ministry STL",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 162
+  },
+  {
+   "key": "w1552408022",
+   "name": "South City Sports Bar",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 240
+  },
+  {
+   "key": "w1552408020",
+   "name": "Dunkin'",
+   "result": "surface",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 94
+  },
+  {
+   "key": "w624381548",
+   "name": "7-Eleven",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 252
+  },
+  {
+   "key": "w624381545",
+   "name": "Family Dollar",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 1115
+  },
+  {
+   "key": "w776733971",
+   "name": "Meineke",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 341
+  },
+  {
+   "key": "w1549118217",
+   "name": "The Christy",
+   "result": "levels",
+   "lidar_m": 2.8,
+   "osm_m": null,
+   "area_m2": 875
+  },
+  {
+   "key": "w1463751592",
+   "name": "Scooter's Coffee",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 66
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim": "William Rumbold, 1869, cast-iron dome. Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar.",
+  "url": "https://en.wikipedia.org/wiki/St._Louis_County_Insane_Asylum",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Columns, windows and dome ribs.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/list-city.js",
+  "status": "needs checking"
+}

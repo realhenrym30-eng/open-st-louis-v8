@@ -1,0 +1,3763 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 34068849,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 5.61,
+  "contrast_after_m": 5.78
+ },
+ "counts": {
+  "levels": 736,
+  "surface": 1058,
+  "absent": 126
+ },
+ "cells": [
+  "7723_-14091",
+  "7723_-14092",
+  "7723_-14093",
+  "7723_-14094",
+  "7723_-14095",
+  "7723_-14096",
+  "7724_-14091",
+  "7724_-14092",
+  "7724_-14093",
+  "7724_-14094",
+  "7724_-14095",
+  "7724_-14096",
+  "7725_-14091",
+  "7725_-14092",
+  "7725_-14093",
+  "7725_-14094",
+  "7725_-14095",
+  "7725_-14096",
+  "7726_-14091",
+  "7726_-14092",
+  "7726_-14093",
+  "7726_-14094",
+  "7726_-14095",
+  "7726_-14096",
+  "7727_-14091",
+  "7727_-14092",
+  "7727_-14093",
+  "7727_-14094",
+  "7727_-14095",
+  "7727_-14096"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w109152485",
+   "name": "Laclede Gas Building",
+   "result": "surface",
+   "lidar_m": 125.7,
+   "osm_m": 15.0,
+   "area_m2": 2743
+  },
+  {
+   "key": "w28656289",
+   "name": "1010 Market Street",
+   "result": "levels",
+   "lidar_m": 91.1,
+   "osm_m": 10.0,
+   "area_m2": 5270
+  },
+  {
+   "key": "w241183652",
+   "name": "Chemical Building",
+   "result": "surface",
+   "lidar_m": 63.6,
+   "osm_m": 6.0,
+   "area_m2": 1429
+  },
+  {
+   "key": "w42341614",
+   "name": "Old Courthouse",
+   "result": "surface",
+   "lidar_m": 52.1,
+   "osm_m": 19.5,
+   "area_m2": 2946
+  },
+  {
+   "key": "w24963449",
+   "name": "The Dome at America's Center",
+   "result": "surface",
+   "lidar_m": 63.6,
+   "osm_m": 32.0,
+   "area_m2": 44725
+  },
+  {
+   "key": "w108704344",
+   "name": "Drury Plaza Hotel St. Louis At The Arch",
+   "result": "surface",
+   "lidar_m": 63.2,
+   "osm_m": 40.0,
+   "area_m2": 2819
+  },
+  {
+   "key": "w1303307424",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 23.5,
+   "osm_m": 6.0,
+   "area_m2": 54
+  },
+  {
+   "key": "w565578443",
+   "name": "Clyde S. Cahill Courts Building",
+   "result": "surface",
+   "lidar_m": 114.1,
+   "osm_m": 100.0,
+   "area_m2": 2100
+  },
+  {
+   "key": "w241173566",
+   "name": "Greeley Lofts",
+   "result": "levels",
+   "lidar_m": 33.0,
+   "osm_m": 20.0,
+   "area_m2": 866
+  },
+  {
+   "key": "w1297756310",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 14.1,
+   "osm_m": 4.0,
+   "area_m2": 43
+  },
+  {
+   "key": "r8509980.0",
+   "name": "Mel Carnahan Courthouse",
+   "result": "surface",
+   "lidar_m": 57.4,
+   "osm_m": 49.0,
+   "area_m2": 4291
+  },
+  {
+   "key": "w241183537",
+   "name": "Hotel Saint Louis",
+   "result": "levels",
+   "lidar_m": 63.7,
+   "osm_m": 56.0,
+   "area_m2": 1582
+  },
+  {
+   "key": "w42323065",
+   "name": "Old Post Office",
+   "result": "surface",
+   "lidar_m": 45.1,
+   "osm_m": 38.0,
+   "area_m2": 4418
+  },
+  {
+   "key": "w241173547",
+   "name": "Cutlery Building",
+   "result": "surface",
+   "lidar_m": 26.7,
+   "osm_m": 20.0,
+   "area_m2": 825
+  },
+  {
+   "key": "w271777615",
+   "name": "Missouri Athletic Club",
+   "result": "levels",
+   "lidar_m": 44.2,
+   "osm_m": 38.0,
+   "area_m2": 2401
+  },
+  {
+   "key": "w1298850699",
+   "name": null,
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": 4.0,
+   "area_m2": 187
+  },
+  {
+   "key": "w1349098336",
+   "name": null,
+   "result": "levels",
+   "lidar_m": 24.1,
+   "osm_m": 20.0,
+   "area_m2": 48
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "w108706791",
+   "name": "One Metropolitan Square",
+   "result": "surface",
+   "lidar_m": 179.5,
+   "osm_m": 0.0,
+   "area_m2": 5482
+  },
+  {
+   "key": "w108706673",
+   "name": "909 Chestnut",
+   "result": "surface",
+   "lidar_m": 179.4,
+   "osm_m": null,
+   "area_m2": 4260
+  },
+  {
+   "key": "w108706545",
+   "name": "Thomas F. Eagleton Federal Courthouse",
+   "result": "levels",
+   "lidar_m": 166.2,
+   "osm_m": 170.0,
+   "area_m2": 5264
+  },
+  {
+   "key": "w661600408",
+   "name": "One US Bank Plaza",
+   "result": "levels",
+   "lidar_m": 147.1,
+   "osm_m": 140.0,
+   "area_m2": 2026
+  },
+  {
+   "key": "w109152485",
+   "name": "Laclede Gas Building",
+   "result": "surface",
+   "lidar_m": 125.7,
+   "osm_m": 15.0,
+   "area_m2": 2743
+  },
+  {
+   "key": "w42686520",
+   "name": "Bank of America Plaza",
+   "result": "levels",
+   "lidar_m": 120.2,
+   "osm_m": null,
+   "area_m2": 6590
+  },
+  {
+   "key": "w108706678",
+   "name": "Southwestern Bell Building",
+   "result": "levels",
+   "lidar_m": 120.1,
+   "osm_m": null,
+   "area_m2": 3201
+  },
+  {
+   "key": "w565578443",
+   "name": "Clyde S. Cahill Courts Building",
+   "result": "surface",
+   "lidar_m": 114.1,
+   "osm_m": 100.0,
+   "area_m2": 2100
+  },
+  {
+   "key": "w241178817",
+   "name": "600 Washington",
+   "result": "surface",
+   "lidar_m": 113.9,
+   "osm_m": 114.0,
+   "area_m2": 2718
+  },
+  {
+   "key": "w319760644",
+   "name": "7th Street Garage",
+   "result": "surface",
+   "lidar_m": 109.7,
+   "osm_m": null,
+   "area_m2": 8674
+  },
+  {
+   "key": "w241184526",
+   "name": "Tower at OPOP",
+   "result": "surface",
+   "lidar_m": 94.9,
+   "osm_m": 95.1,
+   "area_m2": 646
+  },
+  {
+   "key": "w28656289",
+   "name": "1010 Market Street",
+   "result": "levels",
+   "lidar_m": 91.1,
+   "osm_m": 10.0,
+   "area_m2": 5270
+  },
+  {
+   "key": "w316545893",
+   "name": "Mansion House",
+   "result": "levels",
+   "lidar_m": 87.9,
+   "osm_m": 87.0,
+   "area_m2": 1190
+  },
+  {
+   "key": "w316546098",
+   "name": "The Gentry's Landing",
+   "result": "surface",
+   "lidar_m": 87.4,
+   "osm_m": 87.0,
+   "area_m2": 1077
+  },
+  {
+   "key": "w241177017",
+   "name": "500 Broadway",
+   "result": "levels",
+   "lidar_m": 85.3,
+   "osm_m": 86.0,
+   "area_m2": 1746
+  },
+  {
+   "key": "w108704341",
+   "name": "Broadway Tower",
+   "result": "levels",
+   "lidar_m": 85.2,
+   "osm_m": 85.0,
+   "area_m2": 3606
+  },
+  {
+   "key": "w42366544",
+   "name": "Railway Exchange Building",
+   "result": "levels",
+   "lidar_m": 84.6,
+   "osm_m": 84.0,
+   "area_m2": 5809
+  },
+  {
+   "key": "w108704198",
+   "name": "10 South Broadway",
+   "result": "levels",
+   "lidar_m": 84.2,
+   "osm_m": null,
+   "area_m2": 4472
+  },
+  {
+   "key": "w482917416",
+   "name": "Four Seasons Hotel St. Louis",
+   "result": "surface",
+   "lidar_m": 84.2,
+   "osm_m": 88.0,
+   "area_m2": 1565
+  },
+  {
+   "key": "w108704211",
+   "name": "Hilton St. Louis at the Ballpark",
+   "result": "surface",
+   "lidar_m": 83.1,
+   "osm_m": null,
+   "area_m2": 6719
+  },
+  {
+   "key": "w202319241",
+   "name": "Marriott St. Louis Grand",
+   "result": "surface",
+   "lidar_m": 82.6,
+   "osm_m": null,
+   "area_m2": 3640
+  },
+  {
+   "key": "w109152816",
+   "name": "Park Pacific",
+   "result": "surface",
+   "lidar_m": 81.9,
+   "osm_m": 81.0,
+   "area_m2": 2543
+  },
+  {
+   "key": "w481116943",
+   "name": "Gateway Tower",
+   "result": "surface",
+   "lidar_m": 79.6,
+   "osm_m": null,
+   "area_m2": 2799
+  },
+  {
+   "key": "w202288173",
+   "name": "Courtyard St. Louis Downtown/Convention Center",
+   "result": "surface",
+   "lidar_m": 79.5,
+   "osm_m": 81.0,
+   "area_m2": 628
+  },
+  {
+   "key": "w108706792",
+   "name": "200 North Broadway",
+   "result": "levels",
+   "lidar_m": 77.4,
+   "osm_m": 77.0,
+   "area_m2": 2594
+  },
+  {
+   "key": "w253482348",
+   "name": "Millennium Center",
+   "result": "surface",
+   "lidar_m": 77.1,
+   "osm_m": 76.0,
+   "area_m2": 1243
+  },
+  {
+   "key": "w108704347",
+   "name": "Hyatt Regency St. Louis at the Arch",
+   "result": "levels",
+   "lidar_m": 76.9,
+   "osm_m": null,
+   "area_m2": 6510
+  },
+  {
+   "key": "w42323063",
+   "name": "Netrality Data Centers",
+   "result": "surface",
+   "lidar_m": 75.3,
+   "osm_m": 68.0,
+   "area_m2": 2142
+  },
+  {
+   "key": "w481461445",
+   "name": "Arcade Apartments",
+   "result": "levels",
+   "lidar_m": 73.6,
+   "osm_m": 68.0,
+   "area_m2": 859
+  },
+  {
+   "key": "w316550557",
+   "name": "Pointe 400",
+   "result": "levels",
+   "lidar_m": 73.3,
+   "osm_m": null,
+   "area_m2": 4573
+  },
+  {
+   "key": "w108706793",
+   "name": "One Financial Plaza",
+   "result": "surface",
+   "lidar_m": 70.6,
+   "osm_m": null,
+   "area_m2": 5114
+  },
+  {
+   "key": "w253314621",
+   "name": "Marquette Building",
+   "result": "levels",
+   "lidar_m": 70.5,
+   "osm_m": 69.0,
+   "area_m2": 1524
+  },
+  {
+   "key": "w481461447",
+   "name": "Webster University Gateway Campus",
+   "result": "surface",
+   "lidar_m": 70.2,
+   "osm_m": 65.0,
+   "area_m2": 2320
+  },
+  {
+   "key": "w42323064",
+   "name": "The Syndicate",
+   "result": "surface",
+   "lidar_m": 70.1,
+   "osm_m": 64.0,
+   "area_m2": 2646
+  },
+  {
+   "key": "w28750045",
+   "name": "Robert A. Young Federal Building",
+   "result": "surface",
+   "lidar_m": 68.7,
+   "osm_m": null,
+   "area_m2": 9930
+  },
+  {
+   "key": "w108704340",
+   "name": "701 Market",
+   "result": "levels",
+   "lidar_m": 66.4,
+   "osm_m": null,
+   "area_m2": 2661
+  },
+  {
+   "key": "w241361295",
+   "name": "Paul Brown Loft Apartments",
+   "result": "levels",
+   "lidar_m": 65.9,
+   "osm_m": null,
+   "area_m2": 2078
+  },
+  {
+   "key": "w269581956",
+   "name": "Nestl\u00e9 Purina Headquarters",
+   "result": "surface",
+   "lidar_m": 65.5,
+   "osm_m": 64.0,
+   "area_m2": 2551
+  },
+  {
+   "key": "w241183537",
+   "name": "Hotel Saint Louis",
+   "result": "levels",
+   "lidar_m": 63.7,
+   "osm_m": 56.0,
+   "area_m2": 1582
+  },
+  {
+   "key": "w241183652",
+   "name": "Chemical Building",
+   "result": "surface",
+   "lidar_m": 63.6,
+   "osm_m": 6.0,
+   "area_m2": 1429
+  },
+  {
+   "key": "w24963449",
+   "name": "The Dome at America's Center",
+   "result": "surface",
+   "lidar_m": 63.6,
+   "osm_m": 32.0,
+   "area_m2": 44725
+  },
+  {
+   "key": "w108704344",
+   "name": "Drury Plaza Hotel St. Louis At The Arch",
+   "result": "surface",
+   "lidar_m": 63.2,
+   "osm_m": 40.0,
+   "area_m2": 2819
+  },
+  {
+   "key": "w42434674",
+   "name": "Deloitte",
+   "result": "surface",
+   "lidar_m": 61.3,
+   "osm_m": 57.0,
+   "area_m2": 2207
+  },
+  {
+   "key": "w28655874",
+   "name": "Edison Condominiums",
+   "result": "surface",
+   "lidar_m": 60.0,
+   "osm_m": null,
+   "area_m2": 6124
+  },
+  {
+   "key": "w253471679",
+   "name": "Gallery 1014",
+   "result": "levels",
+   "lidar_m": 59.7,
+   "osm_m": null,
+   "area_m2": 1163
+  },
+  {
+   "key": "w253482355",
+   "name": "1015 Locust Building",
+   "result": "surface",
+   "lidar_m": 59.3,
+   "osm_m": 60.0,
+   "area_m2": 2579
+  },
+  {
+   "key": "w201981605",
+   "name": "Terra Cotta Lofts",
+   "result": "surface",
+   "lidar_m": 59.1,
+   "osm_m": null,
+   "area_m2": 1316
+  },
+  {
+   "key": "w313316299",
+   "name": "Magnolia Hotel St. Louis",
+   "result": "surface",
+   "lidar_m": 58.8,
+   "osm_m": 58.0,
+   "area_m2": 704
+  },
+  {
+   "key": "r8509980.0",
+   "name": "Mel Carnahan Courthouse",
+   "result": "surface",
+   "lidar_m": 57.4,
+   "osm_m": 49.0,
+   "area_m2": 4291
+  },
+  {
+   "key": "w253309118",
+   "name": "Frisco Building",
+   "result": "surface",
+   "lidar_m": 56.4,
+   "osm_m": null,
+   "area_m2": 1794
+  },
+  {
+   "key": "r2511955.0",
+   "name": "Busch Stadium",
+   "result": "surface",
+   "lidar_m": 55.3,
+   "osm_m": null,
+   "area_m2": 32574
+  },
+  {
+   "key": "w202269269",
+   "name": "City Museum",
+   "result": "surface",
+   "lidar_m": 54.6,
+   "osm_m": null,
+   "area_m2": 5752
+  },
+  {
+   "key": "w253482352",
+   "name": "10th Street Lofts",
+   "result": "levels",
+   "lidar_m": 53.4,
+   "osm_m": null,
+   "area_m2": 1252
+  },
+  {
+   "key": "w42341614",
+   "name": "Old Courthouse",
+   "result": "surface",
+   "lidar_m": 52.1,
+   "osm_m": 19.5,
+   "area_m2": 2946
+  },
+  {
+   "key": "w269697492",
+   "name": "Jefferson Arms",
+   "result": "levels",
+   "lidar_m": 52.0,
+   "osm_m": null,
+   "area_m2": 4118
+  },
+  {
+   "key": "w241185606",
+   "name": "9th Street Garage",
+   "result": "surface",
+   "lidar_m": 51.0,
+   "osm_m": null,
+   "area_m2": 2990
+  },
+  {
+   "key": "w109152491",
+   "name": "The Globe Building",
+   "result": "surface",
+   "lidar_m": 51.0,
+   "osm_m": null,
+   "area_m2": 7873
+  },
+  {
+   "key": "w109152484",
+   "name": "The Laurel Apartments",
+   "result": "levels",
+   "lidar_m": 51.0,
+   "osm_m": 56.0,
+   "area_m2": 5716
+  },
+  {
+   "key": "w108705184",
+   "name": "Stifel Theatre",
+   "result": "surface",
+   "lidar_m": 50.5,
+   "osm_m": null,
+   "area_m2": 7573
+  },
+  {
+   "key": "w202280866",
+   "name": "Fashion Square Building",
+   "result": "surface",
+   "lidar_m": 50.4,
+   "osm_m": null,
+   "area_m2": 1590
+  },
+  {
+   "key": "w253586414",
+   "name": "The Shell Building",
+   "result": "surface",
+   "lidar_m": 50.0,
+   "osm_m": 48.0,
+   "area_m2": 1058
+  },
+  {
+   "key": "w253314620",
+   "name": "Security Building",
+   "result": "surface",
+   "lidar_m": 49.9,
+   "osm_m": 46.0,
+   "area_m2": 1287
+  },
+  {
+   "key": "w253682979",
+   "name": "Louderman Building",
+   "result": "levels",
+   "lidar_m": 49.8,
+   "osm_m": null,
+   "area_m2": 823
+  },
+  {
+   "key": "w253435206",
+   "name": "Laclede Gas and Light Company Building",
+   "result": "surface",
+   "lidar_m": 49.5,
+   "osm_m": null,
+   "area_m2": 997
+  },
+  {
+   "key": "w108706994",
+   "name": "Hampton Inn at the Arch",
+   "result": "levels",
+   "lidar_m": 49.3,
+   "osm_m": null,
+   "area_m2": 2667
+  },
+  {
+   "key": "w202148880",
+   "name": "Railton Apartments",
+   "result": "levels",
+   "lidar_m": 49.0,
+   "osm_m": null,
+   "area_m2": 1000
+  },
+  {
+   "key": "w42434679",
+   "name": "St. Louis University Scott Hall",
+   "result": "levels",
+   "lidar_m": 48.4,
+   "osm_m": null,
+   "area_m2": 2238
+  },
+  {
+   "key": "w253482351",
+   "name": "Hotel Indigo St. Louis - Downtown",
+   "result": "levels",
+   "lidar_m": 48.1,
+   "osm_m": 49.0,
+   "area_m2": 556
+  },
+  {
+   "key": "w274989134",
+   "name": "Federal Reserve Bank of St. Louis",
+   "result": "levels",
+   "lidar_m": 47.7,
+   "osm_m": null,
+   "area_m2": 6704
+  },
+  {
+   "key": "w202269275",
+   "name": "Hyatt Centric Downtown St. Louis",
+   "result": "surface",
+   "lidar_m": 46.9,
+   "osm_m": null,
+   "area_m2": 1339
+  },
+  {
+   "key": "w202246434",
+   "name": "Storyboard on Pine",
+   "result": "levels",
+   "lidar_m": 46.5,
+   "osm_m": null,
+   "area_m2": 486
+  },
+  {
+   "key": "w202319225",
+   "name": "Level on Locust",
+   "result": "levels",
+   "lidar_m": 46.5,
+   "osm_m": null,
+   "area_m2": 501
+  },
+  {
+   "key": "w201971917",
+   "name": "Monogram on Washington",
+   "result": "surface",
+   "lidar_m": 46.2,
+   "osm_m": null,
+   "area_m2": 2889
+  },
+  {
+   "key": "w42323065",
+   "name": "Old Post Office",
+   "result": "surface",
+   "lidar_m": 45.1,
+   "osm_m": 38.0,
+   "area_m2": 4418
+  },
+  {
+   "key": "w202319232",
+   "name": "A.D. Brown Building",
+   "result": "surface",
+   "lidar_m": 45.1,
+   "osm_m": null,
+   "area_m2": 1815
+  },
+  {
+   "key": "w202319231",
+   "name": "Six Cord",
+   "result": "surface",
+   "lidar_m": 44.2,
+   "osm_m": null,
+   "area_m2": 3878
+  },
+  {
+   "key": "w271777615",
+   "name": "Missouri Athletic Club",
+   "result": "levels",
+   "lidar_m": 44.2,
+   "osm_m": 38.0,
+   "area_m2": 2401
+  },
+  {
+   "key": "w253682981",
+   "name": "Front Page Lofts",
+   "result": "surface",
+   "lidar_m": 43.5,
+   "osm_m": null,
+   "area_m2": 1222
+  },
+  {
+   "key": "w202269272",
+   "name": "ArtLoft",
+   "result": "surface",
+   "lidar_m": 42.9,
+   "osm_m": null,
+   "area_m2": 1260
+  },
+  {
+   "key": "w201981607",
+   "name": "21c Museum Hotel St Louis",
+   "result": "levels",
+   "lidar_m": 42.7,
+   "osm_m": null,
+   "area_m2": 2191
+  },
+  {
+   "key": "w201971928",
+   "name": "Blu Condominiums",
+   "result": "levels",
+   "lidar_m": 41.9,
+   "osm_m": null,
+   "area_m2": 959
+  },
+  {
+   "key": "w201971923",
+   "name": "City Parc @ Pine",
+   "result": "levels",
+   "lidar_m": 41.3,
+   "osm_m": null,
+   "area_m2": 815
+  },
+  {
+   "key": "w201372534",
+   "name": "St. Louis Ballpark Lofts",
+   "result": "surface",
+   "lidar_m": 40.8,
+   "osm_m": null,
+   "area_m2": 2207
+  },
+  {
+   "key": "w201987791",
+   "name": "Printer's Lofts",
+   "result": "surface",
+   "lidar_m": 40.8,
+   "osm_m": null,
+   "area_m2": 789
+  },
+  {
+   "key": "w327280751",
+   "name": "Hilton Pennywell St. Louis at the Arch",
+   "result": "levels",
+   "lidar_m": 40.6,
+   "osm_m": null,
+   "area_m2": 1348
+  },
+  {
+   "key": "w108706564",
+   "name": "St. Louis City Justice Center",
+   "result": "levels",
+   "lidar_m": 40.2,
+   "osm_m": null,
+   "area_m2": 3591
+  },
+  {
+   "key": "w202266946",
+   "name": "Ventana Lofts",
+   "result": "surface",
+   "lidar_m": 40.0,
+   "osm_m": null,
+   "area_m2": 1578
+  },
+  {
+   "key": "w253307144",
+   "name": "Le M\u00e9ridien St. Louis Downtown",
+   "result": "levels",
+   "lidar_m": 39.9,
+   "osm_m": null,
+   "area_m2": 695
+  },
+  {
+   "key": "w202266944",
+   "name": "King Bee Lofts",
+   "result": "levels",
+   "lidar_m": 39.8,
+   "osm_m": null,
+   "area_m2": 972
+  },
+  {
+   "key": "w109152488",
+   "name": "Wainwright Building",
+   "result": "levels",
+   "lidar_m": 39.7,
+   "osm_m": 41.0,
+   "area_m2": 1414
+  },
+  {
+   "key": "w109152490",
+   "name": "Central Downtown Garage",
+   "result": "levels",
+   "lidar_m": 39.6,
+   "osm_m": null,
+   "area_m2": 2577
+  },
+  {
+   "key": "w202319239",
+   "name": "St. Louis Convention Center Hotel Garage",
+   "result": "surface",
+   "lidar_m": 38.9,
+   "osm_m": null,
+   "area_m2": 3108
+  },
+  {
+   "key": "w346676901",
+   "name": "NSI Building",
+   "result": "surface",
+   "lidar_m": 38.8,
+   "osm_m": null,
+   "area_m2": 2324
+  },
+  {
+   "key": "w202258015",
+   "name": "Ely Walker Lofts",
+   "result": "surface",
+   "lidar_m": 38.5,
+   "osm_m": null,
+   "area_m2": 4613
+  },
+  {
+   "key": "w202266945",
+   "name": "Railway Lofts",
+   "result": "levels",
+   "lidar_m": 38.3,
+   "osm_m": null,
+   "area_m2": 828
+  },
+  {
+   "key": "w269701806",
+   "name": "Christ Church Cathedral",
+   "result": "surface",
+   "lidar_m": 38.3,
+   "osm_m": null,
+   "area_m2": 2060
+  },
+  {
+   "key": "w541363872",
+   "name": "Shrine of St. Joseph",
+   "result": "surface",
+   "lidar_m": 38.3,
+   "osm_m": null,
+   "area_m2": 1749
+  },
+  {
+   "key": "w270604096",
+   "name": "Ashley Street Power House",
+   "result": "surface",
+   "lidar_m": 38.3,
+   "osm_m": null,
+   "area_m2": 5906
+  },
+  {
+   "key": "w253655251",
+   "name": "Broadway & Locust Garage",
+   "result": "levels",
+   "lidar_m": 38.2,
+   "osm_m": null,
+   "area_m2": 1530
+  },
+  {
+   "key": "w202288168",
+   "name": "Lammert Building",
+   "result": "surface",
+   "lidar_m": 38.1,
+   "osm_m": null,
+   "area_m2": 2264
+  },
+  {
+   "key": "w253482356",
+   "name": "Gallery Villas",
+   "result": "surface",
+   "lidar_m": 38.0,
+   "osm_m": null,
+   "area_m2": 3649
+  },
+  {
+   "key": "w202148869",
+   "name": "Stadium One West",
+   "result": "surface",
+   "lidar_m": 38.0,
+   "osm_m": null,
+   "area_m2": 7153
+  },
+  {
+   "key": "w202376684",
+   "name": "Grace Lofts",
+   "result": "levels",
+   "lidar_m": 37.9,
+   "osm_m": null,
+   "area_m2": 717
+  },
+  {
+   "key": "w202288164",
+   "name": "Banker's Lofts",
+   "result": "surface",
+   "lidar_m": 37.6,
+   "osm_m": null,
+   "area_m2": 1971
+  },
+  {
+   "key": "w202266947",
+   "name": "University Lofts",
+   "result": "surface",
+   "lidar_m": 37.4,
+   "osm_m": null,
+   "area_m2": 750
+  },
+  {
+   "key": "w202266948",
+   "name": "Windows Lofts",
+   "result": "surface",
+   "lidar_m": 37.3,
+   "osm_m": null,
+   "area_m2": 1463
+  },
+  {
+   "key": "w201981604",
+   "name": "Annex Lofts",
+   "result": "surface",
+   "lidar_m": 37.2,
+   "osm_m": null,
+   "area_m2": 1404
+  },
+  {
+   "key": "w202280867",
+   "name": "Warehouse 7 Lofts",
+   "result": "surface",
+   "lidar_m": 37.2,
+   "osm_m": null,
+   "area_m2": 2095
+  },
+  {
+   "key": "w202241669",
+   "name": "Pear Tree Inn St. Louis Near Union Station",
+   "result": "surface",
+   "lidar_m": 37.0,
+   "osm_m": null,
+   "area_m2": 2117
+  },
+  {
+   "key": "w42369176",
+   "name": "Enterprise Center",
+   "result": "surface",
+   "lidar_m": 36.9,
+   "osm_m": null,
+   "area_m2": 17015
+  },
+  {
+   "key": "w202280868",
+   "name": "The Bogen Lofts",
+   "result": "surface",
+   "lidar_m": 36.6,
+   "osm_m": null,
+   "area_m2": 2697
+  },
+  {
+   "key": "w202288169",
+   "name": "Lucas Lofts",
+   "result": "surface",
+   "lidar_m": 36.2,
+   "osm_m": null,
+   "area_m2": 2509
+  },
+  {
+   "key": "w202319230",
+   "name": "Rudman Lofts",
+   "result": "surface",
+   "lidar_m": 36.0,
+   "osm_m": null,
+   "area_m2": 1450
+  },
+  {
+   "key": "w241177007",
+   "name": "Gallery 400 Apartments",
+   "result": "surface",
+   "lidar_m": 35.9,
+   "osm_m": null,
+   "area_m2": 1669
+  },
+  {
+   "key": "w482142934",
+   "name": "Board of Police Commissioners",
+   "result": "levels",
+   "lidar_m": 35.8,
+   "osm_m": null,
+   "area_m2": 2830
+  },
+  {
+   "key": "r18676418.0",
+   "name": "The Victor",
+   "result": "levels",
+   "lidar_m": 35.6,
+   "osm_m": null,
+   "area_m2": 8344
+  },
+  {
+   "key": "w202319227",
+   "name": "Lofts at OPOP",
+   "result": "levels",
+   "lidar_m": 35.2,
+   "osm_m": 36.0,
+   "area_m2": 1192
+  },
+  {
+   "key": "w253472063",
+   "name": "Sporting News Lofts",
+   "result": "surface",
+   "lidar_m": 35.2,
+   "osm_m": null,
+   "area_m2": 1771
+  },
+  {
+   "key": "w320756996",
+   "name": "Quik Park Garage",
+   "result": "levels",
+   "lidar_m": 35.0,
+   "osm_m": null,
+   "area_m2": 1417
+  },
+  {
+   "key": "w108703860",
+   "name": "The Westin St. Louis",
+   "result": "surface",
+   "lidar_m": 34.8,
+   "osm_m": null,
+   "area_m2": 3802
+  },
+  {
+   "key": "w482917419",
+   "name": "Horseshoe St. Louis",
+   "result": "levels",
+   "lidar_m": 34.7,
+   "osm_m": null,
+   "area_m2": 24852
+  },
+  {
+   "key": "w201971932",
+   "name": "Leather Trades Artist Lofts",
+   "result": "surface",
+   "lidar_m": 34.6,
+   "osm_m": null,
+   "area_m2": 1400
+  },
+  {
+   "key": "r11088391.0",
+   "name": "St. Louis City Hall",
+   "result": "surface",
+   "lidar_m": 34.5,
+   "osm_m": null,
+   "area_m2": 6517
+  },
+  {
+   "key": "w202376685",
+   "name": "Knickerbocker Lofts",
+   "result": "levels",
+   "lidar_m": 34.3,
+   "osm_m": null,
+   "area_m2": 1152
+  },
+  {
+   "key": "w108703820",
+   "name": "700 Market",
+   "result": "levels",
+   "lidar_m": 34.2,
+   "osm_m": null,
+   "area_m2": 4173
+  },
+  {
+   "key": "w202288171",
+   "name": "Lindell Real Estate Company Building",
+   "result": "surface",
+   "lidar_m": 34.1,
+   "osm_m": null,
+   "area_m2": 938
+  },
+  {
+   "key": "w202288167",
+   "name": "Dorsa Lofts",
+   "result": "levels",
+   "lidar_m": 33.7,
+   "osm_m": null,
+   "area_m2": 683
+  },
+  {
+   "key": "w241320627",
+   "name": "The Post Building",
+   "result": "surface",
+   "lidar_m": 33.3,
+   "osm_m": null,
+   "area_m2": 4096
+  },
+  {
+   "key": "w253309119",
+   "name": "Bell Telephone Building",
+   "result": "levels",
+   "lidar_m": 33.2,
+   "osm_m": null,
+   "area_m2": 511
+  },
+  {
+   "key": "w482925778",
+   "name": "Denim Lofts",
+   "result": "levels",
+   "lidar_m": 33.2,
+   "osm_m": null,
+   "area_m2": 746
+  },
+  {
+   "key": "w241173242",
+   "name": "Peper Lofts",
+   "result": "surface",
+   "lidar_m": 33.1,
+   "osm_m": null,
+   "area_m2": 2378
+  },
+  {
+   "key": "w241173566",
+   "name": "Greeley Lofts",
+   "result": "levels",
+   "lidar_m": 33.0,
+   "osm_m": 20.0,
+   "area_m2": 866
+  },
+  {
+   "key": "w332927955",
+   "name": "St. Louis Police Department Headquarters",
+   "result": "levels",
+   "lidar_m": 32.8,
+   "osm_m": null,
+   "area_m2": 3477
+  },
+  {
+   "key": "w202288165",
+   "name": "Bee Hat Lofts",
+   "result": "levels",
+   "lidar_m": 32.7,
+   "osm_m": null,
+   "area_m2": 862
+  },
+  {
+   "key": "w202319228",
+   "name": "Jack Thompson Square",
+   "result": "levels",
+   "lidar_m": 32.4,
+   "osm_m": null,
+   "area_m2": 705
+  },
+  {
+   "key": "w202288170",
+   "name": "Downtowner Apartments",
+   "result": "surface",
+   "lidar_m": 32.0,
+   "osm_m": null,
+   "area_m2": 1527
+  },
+  {
+   "key": "w201372550",
+   "name": "Ballpark Lofts",
+   "result": "surface",
+   "lidar_m": 31.6,
+   "osm_m": null,
+   "area_m2": 1757
+  },
+  {
+   "key": "w253482349",
+   "name": "Farm and Home Savings and Loan Association",
+   "result": "surface",
+   "lidar_m": 31.5,
+   "osm_m": null,
+   "area_m2": 1157
+  },
+  {
+   "key": "w238253737",
+   "name": "Cupples Station Loft Apartments",
+   "result": "surface",
+   "lidar_m": 31.3,
+   "osm_m": null,
+   "area_m2": 2002
+  },
+  {
+   "key": "w108704215",
+   "name": "Bandwidth Exchange Building",
+   "result": "surface",
+   "lidar_m": 31.2,
+   "osm_m": null,
+   "area_m2": 1704
+  },
+  {
+   "key": "w202319233",
+   "name": "Vangard Loft Apartments",
+   "result": "levels",
+   "lidar_m": 31.2,
+   "osm_m": null,
+   "area_m2": 1390
+  },
+  {
+   "key": "w316549956",
+   "name": "Ballpark Heights",
+   "result": "levels",
+   "lidar_m": 30.9,
+   "osm_m": null,
+   "area_m2": 1382
+  },
+  {
+   "key": "w108706997",
+   "name": "HoteLumi\u00e8re at the Arch Hotel & Casino - A Caesars Rewards Destination",
+   "result": "surface",
+   "lidar_m": 30.9,
+   "osm_m": null,
+   "area_m2": 3530
+  },
+  {
+   "key": "w241166732",
+   "name": "Justice Center Garage",
+   "result": "levels",
+   "lidar_m": 30.5,
+   "osm_m": null,
+   "area_m2": 2355
+  },
+  {
+   "key": "w108704345",
+   "name": "Kiener Plaza East Garage",
+   "result": "surface",
+   "lidar_m": 30.4,
+   "osm_m": null,
+   "area_m2": 5661
+  },
+  {
+   "key": "w202376687",
+   "name": "Garment Row Lofts",
+   "result": "levels",
+   "lidar_m": 30.3,
+   "osm_m": null,
+   "area_m2": 352
+  },
+  {
+   "key": "w253580179",
+   "name": "Hadley-Dean Glass Company",
+   "result": "levels",
+   "lidar_m": 30.3,
+   "osm_m": null,
+   "area_m2": 608
+  },
+  {
+   "key": "w201971942",
+   "name": "Saint John the Apostle and Evangelist",
+   "result": "surface",
+   "lidar_m": 30.2,
+   "osm_m": null,
+   "area_m2": 1123
+  },
+  {
+   "key": "w108706795",
+   "name": "St. Louis Centre East Garage",
+   "result": "surface",
+   "lidar_m": 30.2,
+   "osm_m": null,
+   "area_m2": 7672
+  },
+  {
+   "key": "w201987792",
+   "name": "Blackwell-Wielandy Building",
+   "result": "surface",
+   "lidar_m": 30.1,
+   "osm_m": null,
+   "area_m2": 1300
+  },
+  {
+   "key": "w201971929",
+   "name": "Samuel Aftergut Rehabilitation Center",
+   "result": "levels",
+   "lidar_m": 30.0,
+   "osm_m": null,
+   "area_m2": 1087
+  },
+  {
+   "key": "w28656411",
+   "name": "Stadium West Garage",
+   "result": "surface",
+   "lidar_m": 29.6,
+   "osm_m": null,
+   "area_m2": 9809
+  },
+  {
+   "key": "w108704348",
+   "name": "Kiener Plaza West Garage",
+   "result": "surface",
+   "lidar_m": 29.5,
+   "osm_m": null,
+   "area_m2": 5801
+  },
+  {
+   "key": "w253576471",
+   "name": "The Draper",
+   "result": "levels",
+   "lidar_m": 28.7,
+   "osm_m": null,
+   "area_m2": 1442
+  },
+  {
+   "key": "w313318884",
+   "name": "St. Louis Metropolitan Police Academy",
+   "result": "surface",
+   "lidar_m": 28.4,
+   "osm_m": null,
+   "area_m2": 1930
+  },
+  {
+   "key": "w1297259666",
+   "name": "St. Louis Union Station Soda Fountain",
+   "result": "surface",
+   "lidar_m": 28.3,
+   "osm_m": null,
+   "area_m2": 784
+  },
+  {
+   "key": "w316550120",
+   "name": "Tums Building",
+   "result": "surface",
+   "lidar_m": 28.2,
+   "osm_m": null,
+   "area_m2": 2764
+  },
+  {
+   "key": "w108705197",
+   "name": "St. Louis Processing and Distribution Center",
+   "result": "surface",
+   "lidar_m": 28.1,
+   "osm_m": null,
+   "area_m2": 14879
+  },
+  {
+   "key": "w201971918",
+   "name": "Centenary Methodist Episcopal Church",
+   "result": "levels",
+   "lidar_m": 28.1,
+   "osm_m": null,
+   "area_m2": 1706
+  },
+  {
+   "key": "w108705187",
+   "name": "St. Louis Union Station",
+   "result": "surface",
+   "lidar_m": 28.0,
+   "osm_m": null,
+   "area_m2": 59173
+  },
+  {
+   "key": "w327083513",
+   "name": "Versailles Building",
+   "result": "levels",
+   "lidar_m": 27.6,
+   "osm_m": null,
+   "area_m2": 305
+  },
+  {
+   "key": "w271778253",
+   "name": "555 Washington",
+   "result": "levels",
+   "lidar_m": 27.6,
+   "osm_m": null,
+   "area_m2": 1956
+  },
+  {
+   "key": "w241170874",
+   "name": "Witte Building",
+   "result": "surface",
+   "lidar_m": 27.6,
+   "osm_m": null,
+   "area_m2": 1330
+  },
+  {
+   "key": "w42645792",
+   "name": "Basilica of Saint Louis, King of France",
+   "result": "surface",
+   "lidar_m": 27.5,
+   "osm_m": null,
+   "area_m2": 1036
+  },
+  {
+   "key": "w346676883",
+   "name": "The Vox",
+   "result": "surface",
+   "lidar_m": 27.5,
+   "osm_m": null,
+   "area_m2": 1861
+  },
+  {
+   "key": "w241172882",
+   "name": "Raeder Place",
+   "result": "levels",
+   "lidar_m": 27.3,
+   "osm_m": null,
+   "area_m2": 757
+  },
+  {
+   "key": "w202148872",
+   "name": "Station Plaza Apartments",
+   "result": "levels",
+   "lidar_m": 27.2,
+   "osm_m": null,
+   "area_m2": 1292
+  },
+  {
+   "key": "w102759632",
+   "name": "Stadium East Garage",
+   "result": "surface",
+   "lidar_m": 27.0,
+   "osm_m": null,
+   "area_m2": 11329
+  },
+  {
+   "key": "w253576475",
+   "name": "Westgate Lofts",
+   "result": "levels",
+   "lidar_m": 26.9,
+   "osm_m": null,
+   "area_m2": 1586
+  },
+  {
+   "key": "w108706551",
+   "name": "Court Square",
+   "result": "levels",
+   "lidar_m": 26.8,
+   "osm_m": null,
+   "area_m2": 873
+  },
+  {
+   "key": "w241173547",
+   "name": "Cutlery Building",
+   "result": "surface",
+   "lidar_m": 26.7,
+   "osm_m": 20.0,
+   "area_m2": 825
+  },
+  {
+   "key": "w202246436",
+   "name": "Parkside Plaza",
+   "result": "levels",
+   "lidar_m": 26.7,
+   "osm_m": null,
+   "area_m2": 1324
+  },
+  {
+   "key": "w202381469",
+   "name": "Elder Shirt Lofts",
+   "result": "surface",
+   "lidar_m": 26.7,
+   "osm_m": null,
+   "area_m2": 1792
+  },
+  {
+   "key": "w253581633",
+   "name": "Hamilton-Brown Shoe Factory",
+   "result": "levels",
+   "lidar_m": 26.6,
+   "osm_m": null,
+   "area_m2": 454
+  },
+  {
+   "key": "w269625643",
+   "name": "Blanke Building",
+   "result": "surface",
+   "lidar_m": 26.5,
+   "osm_m": null,
+   "area_m2": 3055
+  },
+  {
+   "key": "w108707693",
+   "name": "DEA Regional HQ",
+   "result": "surface",
+   "lidar_m": 26.4,
+   "osm_m": null,
+   "area_m2": 2239
+  },
+  {
+   "key": "w271765625",
+   "name": "Hoffman Lofts",
+   "result": "surface",
+   "lidar_m": 26.2,
+   "osm_m": null,
+   "area_m2": 717
+  },
+  {
+   "key": "w269702981",
+   "name": "1220 Olive St Garage",
+   "result": "surface",
+   "lidar_m": 26.0,
+   "osm_m": null,
+   "area_m2": 3325
+  },
+  {
+   "key": "w109152492",
+   "name": "Orpheum Theater",
+   "result": "surface",
+   "lidar_m": 25.9,
+   "osm_m": null,
+   "area_m2": 1335
+  },
+  {
+   "key": "w108706996",
+   "name": "Pear Tree Inn St. Louis Convention Center",
+   "result": "surface",
+   "lidar_m": 25.9,
+   "osm_m": null,
+   "area_m2": 4753
+  },
+  {
+   "key": "w241293595",
+   "name": "St. Patrick Center",
+   "result": "surface",
+   "lidar_m": 25.5,
+   "osm_m": null,
+   "area_m2": 1771
+  },
+  {
+   "key": "w253307142",
+   "name": "Balmer & Weber Music House Co. Building",
+   "result": "levels",
+   "lidar_m": 25.4,
+   "osm_m": null,
+   "area_m2": 275
+  },
+  {
+   "key": "w618710069",
+   "name": "Eden Lofts",
+   "result": "surface",
+   "lidar_m": 25.3,
+   "osm_m": null,
+   "area_m2": 1783
+  },
+  {
+   "key": "w240569142",
+   "name": "The Edge Lofts",
+   "result": "levels",
+   "lidar_m": 25.2,
+   "osm_m": null,
+   "area_m2": 1295
+  },
+  {
+   "key": "w202148874",
+   "name": "St. Louis Language Immersion School",
+   "result": "surface",
+   "lidar_m": 25.2,
+   "osm_m": null,
+   "area_m2": 2077
+  },
+  {
+   "key": "w482147742",
+   "name": "Gaxo Smith Kline Building",
+   "result": "levels",
+   "lidar_m": 25.0,
+   "osm_m": null,
+   "area_m2": 1313
+  },
+  {
+   "key": "w201971941",
+   "name": "Henschel Hat Company",
+   "result": "levels",
+   "lidar_m": 25.0,
+   "osm_m": null,
+   "area_m2": 527
+  },
+  {
+   "key": "w270603454",
+   "name": "Cotton Belt Building",
+   "result": "surface",
+   "lidar_m": 25.0,
+   "osm_m": null,
+   "area_m2": 2992
+  },
+  {
+   "key": "w346676406",
+   "name": "Adler Frame Lofts",
+   "result": "surface",
+   "lidar_m": 24.9,
+   "osm_m": null,
+   "area_m2": 956
+  },
+  {
+   "key": "w253471675",
+   "name": "Delany Building",
+   "result": "levels",
+   "lidar_m": 24.8,
+   "osm_m": null,
+   "area_m2": 733
+  },
+  {
+   "key": "r19465423.1",
+   "name": "Majestic Stove Lofts",
+   "result": "surface",
+   "lidar_m": 24.8,
+   "osm_m": null,
+   "area_m2": 1842
+  },
+  {
+   "key": "w481461449",
+   "name": "Stickney Cigar Company Building",
+   "result": "levels",
+   "lidar_m": 24.6,
+   "osm_m": null,
+   "area_m2": 323
+  },
+  {
+   "key": "w241128314",
+   "name": "U-Haul",
+   "result": "surface",
+   "lidar_m": 24.5,
+   "osm_m": null,
+   "area_m2": 5651
+  },
+  {
+   "key": "w28656269",
+   "name": "City of St. Louis Department of Health",
+   "result": "surface",
+   "lidar_m": 24.3,
+   "osm_m": null,
+   "area_m2": 7823
+  },
+  {
+   "key": "w253307146",
+   "name": "Eleven O Eight Building",
+   "result": "levels",
+   "lidar_m": 24.2,
+   "osm_m": null,
+   "area_m2": 286
+  },
+  {
+   "key": "w201372545",
+   "name": "The Lofts at Paddy O's",
+   "result": "surface",
+   "lidar_m": 24.1,
+   "osm_m": null,
+   "area_m2": 412
+  },
+  {
+   "key": "w333153864",
+   "name": "Moon Brothers Carriage Lofts",
+   "result": "levels",
+   "lidar_m": 24.1,
+   "osm_m": null,
+   "area_m2": 1408
+  },
+  {
+   "key": "w312984364",
+   "name": "The Cosmopolitan Building",
+   "result": "levels",
+   "lidar_m": 24.0,
+   "osm_m": null,
+   "area_m2": 158
+  },
+  {
+   "key": "w253576464",
+   "name": "Halsey-Packard Building",
+   "result": "levels",
+   "lidar_m": 23.7,
+   "osm_m": null,
+   "area_m2": 1414
+  },
+  {
+   "key": "w201372541",
+   "name": "St. Mary of Victories Church",
+   "result": "surface",
+   "lidar_m": 23.5,
+   "osm_m": null,
+   "area_m2": 881
+  },
+  {
+   "key": "w153868687",
+   "name": "Patrick Henry Downtown Academy",
+   "result": "surface",
+   "lidar_m": 23.1,
+   "osm_m": null,
+   "area_m2": 2517
+  },
+  {
+   "key": "w346676894",
+   "name": "the 22",
+   "result": "levels",
+   "lidar_m": 23.0,
+   "osm_m": null,
+   "area_m2": 734
+  },
+  {
+   "key": "w108706999",
+   "name": "America\u2019s Center Convention Complex",
+   "result": "levels",
+   "lidar_m": 23.0,
+   "osm_m": 20.0,
+   "area_m2": 73924
+  },
+  {
+   "key": "r8509951.0",
+   "name": "Old Municipal Courts Building",
+   "result": "surface",
+   "lidar_m": 22.8,
+   "osm_m": null,
+   "area_m2": 5123
+  },
+  {
+   "key": "w346675346",
+   "name": "Lofts at the Mac",
+   "result": "levels",
+   "lidar_m": 22.8,
+   "osm_m": null,
+   "area_m2": 1462
+  },
+  {
+   "key": "w152503837",
+   "name": "Ameren Corporation",
+   "result": "levels",
+   "lidar_m": 22.7,
+   "osm_m": null,
+   "area_m2": 17602
+  },
+  {
+   "key": "w202255933",
+   "name": "Confluence Preparatory Academy",
+   "result": "levels",
+   "lidar_m": 22.7,
+   "osm_m": null,
+   "area_m2": 4296
+  },
+  {
+   "key": "w238246519",
+   "name": "Drury Inn St. Louis At Union Station",
+   "result": "surface",
+   "lidar_m": 22.5,
+   "osm_m": null,
+   "area_m2": 1636
+  },
+  {
+   "key": "w108706561",
+   "name": "Chouteau Center",
+   "result": "surface",
+   "lidar_m": 22.5,
+   "osm_m": null,
+   "area_m2": 966
+  },
+  {
+   "key": "w241181104",
+   "name": "Mercantile Building",
+   "result": "surface",
+   "lidar_m": 22.5,
+   "osm_m": null,
+   "area_m2": 2887
+  },
+  {
+   "key": "w563100138",
+   "name": "Weisert Building",
+   "result": "levels",
+   "lidar_m": 22.4,
+   "osm_m": null,
+   "area_m2": 1158
+  },
+  {
+   "key": "w253435205",
+   "name": "Kieselhorst Piano Company Building",
+   "result": "levels",
+   "lidar_m": 22.1,
+   "osm_m": null,
+   "area_m2": 246
+  },
+  {
+   "key": "w327283559",
+   "name": "220 Mansion House",
+   "result": "levels",
+   "lidar_m": 21.7,
+   "osm_m": null,
+   "area_m2": 1743
+  },
+  {
+   "key": "w330454059",
+   "name": "CannonDesign",
+   "result": "levels",
+   "lidar_m": 21.6,
+   "osm_m": null,
+   "area_m2": 1301
+  },
+  {
+   "key": "w253682978",
+   "name": "TierPoint",
+   "result": "surface",
+   "lidar_m": 21.6,
+   "osm_m": null,
+   "area_m2": 2229
+  },
+  {
+   "key": "w1297259667",
+   "name": "Landry's Seafood House",
+   "result": "surface",
+   "lidar_m": 21.5,
+   "osm_m": null,
+   "area_m2": 950
+  },
+  {
+   "key": "w28750051",
+   "name": "St. Louis Fire Department Engine House No. 2 and Repair Shop",
+   "result": "surface",
+   "lidar_m": 21.3,
+   "osm_m": null,
+   "area_m2": 2608
+  },
+  {
+   "key": "r18049260.0",
+   "name": "St. Louis Central Public Library",
+   "result": "surface",
+   "lidar_m": 21.2,
+   "osm_m": null,
+   "area_m2": 4207
+  },
+  {
+   "key": "w919361830",
+   "name": "Zappi Building",
+   "result": "surface",
+   "lidar_m": 20.9,
+   "osm_m": null,
+   "area_m2": 2896
+  },
+  {
+   "key": "r19465423.0",
+   "name": "Majestic Stove Lofts",
+   "result": "levels",
+   "lidar_m": 20.9,
+   "osm_m": null,
+   "area_m2": 1423
+  },
+  {
+   "key": "w255486247",
+   "name": "Ballpark Village",
+   "result": "surface",
+   "lidar_m": 20.7,
+   "osm_m": null,
+   "area_m2": 5799
+  },
+  {
+   "key": "w241184024",
+   "name": "Republic National Bank Building",
+   "result": "surface",
+   "lidar_m": 20.7,
+   "osm_m": null,
+   "area_m2": 555
+  },
+  {
+   "key": "w253435201",
+   "name": "Spool Thread Building",
+   "result": "levels",
+   "lidar_m": 20.5,
+   "osm_m": null,
+   "area_m2": 350
+  },
+  {
+   "key": "w346676414",
+   "name": "St. Louis Braid Co",
+   "result": "surface",
+   "lidar_m": 20.3,
+   "osm_m": null,
+   "area_m2": 1193
+  },
+  {
+   "key": "w238247516",
+   "name": "Build-A-Bear Workshop Corporate Office",
+   "result": "surface",
+   "lidar_m": 20.2,
+   "osm_m": null,
+   "area_m2": 1588
+  },
+  {
+   "key": "w108706676",
+   "name": "AT&T Garage",
+   "result": "levels",
+   "lidar_m": 20.2,
+   "osm_m": null,
+   "area_m2": 6552
+  },
+  {
+   "key": "w108704943",
+   "name": "Soldiers Memorial Military Museum",
+   "result": "levels",
+   "lidar_m": 20.2,
+   "osm_m": null,
+   "area_m2": 1597
+  },
+  {
+   "key": "w1360457731",
+   "name": "Brenntag Mid-South",
+   "result": "surface",
+   "lidar_m": 19.9,
+   "osm_m": null,
+   "area_m2": 5824
+  },
+  {
+   "key": "w241181321",
+   "name": "US Bank Plaza Parking Garage",
+   "result": "levels",
+   "lidar_m": 19.9,
+   "osm_m": null,
+   "area_m2": 2270
+  },
+  {
+   "key": "w202319240",
+   "name": "Marriott Grand Ballrooms",
+   "result": "surface",
+   "lidar_m": 19.8,
+   "osm_m": null,
+   "area_m2": 4143
+  },
+  {
+   "key": "w253573707",
+   "name": "William A. Gill Building",
+   "result": "surface",
+   "lidar_m": 19.7,
+   "osm_m": null,
+   "area_m2": 107
+  },
+  {
+   "key": "w241320694",
+   "name": "Radisson",
+   "result": "levels",
+   "lidar_m": 19.7,
+   "osm_m": null,
+   "area_m2": 5132
+  },
+  {
+   "key": "w108707694",
+   "name": "Veterans Administration Regional HQ",
+   "result": "surface",
+   "lidar_m": 19.6,
+   "osm_m": null,
+   "area_m2": 3003
+  },
+  {
+   "key": "w202255938",
+   "name": "St. Louis Public Library Administrative Offices",
+   "result": "levels",
+   "lidar_m": 19.4,
+   "osm_m": null,
+   "area_m2": 1640
+  },
+  {
+   "key": "w253586412",
+   "name": "Jefferson Arms Garage",
+   "result": "levels",
+   "lidar_m": 19.4,
+   "osm_m": null,
+   "area_m2": 1364
+  },
+  {
+   "key": "w544359354",
+   "name": "The Lofts at Lafayette Square",
+   "result": "levels",
+   "lidar_m": 19.3,
+   "osm_m": null,
+   "area_m2": 3040
+  },
+  {
+   "key": "w108705198",
+   "name": "USPS Parking Garage",
+   "result": "levels",
+   "lidar_m": 19.3,
+   "osm_m": null,
+   "area_m2": 14440
+  },
+  {
+   "key": "r18873992.0",
+   "name": "Franklin School Apartments",
+   "result": "levels",
+   "lidar_m": 18.8,
+   "osm_m": null,
+   "area_m2": 3068
+  },
+  {
+   "key": "w28655866",
+   "name": "Cupples Station Garage",
+   "result": "levels",
+   "lidar_m": 18.7,
+   "osm_m": null,
+   "area_m2": 3602
+  },
+  {
+   "key": "w253655257",
+   "name": "Lambert Building",
+   "result": "levels",
+   "lidar_m": 18.4,
+   "osm_m": null,
+   "area_m2": 450
+  },
+  {
+   "key": "w201971920",
+   "name": "Streetcar Powerstation Building",
+   "result": "surface",
+   "lidar_m": 18.4,
+   "osm_m": null,
+   "area_m2": 794
+  },
+  {
+   "key": "w202148876",
+   "name": "Jack Dempsey Needle Art",
+   "result": "levels",
+   "lidar_m": 18.4,
+   "osm_m": null,
+   "area_m2": 420
+  },
+  {
+   "key": "w241173397",
+   "name": "Cherrick Building",
+   "result": "surface",
+   "lidar_m": 18.4,
+   "osm_m": null,
+   "area_m2": 643
+  },
+  {
+   "key": "w327281440",
+   "name": "Schupp Building",
+   "result": "surface",
+   "lidar_m": 18.1,
+   "osm_m": null,
+   "area_m2": 947
+  },
+  {
+   "key": "w238252897",
+   "name": "St. Louis Gateway Transportation Center",
+   "result": "surface",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 2613
+  },
+  {
+   "key": "w42369162",
+   "name": "Enterprise Center Parking Garage",
+   "result": "surface",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 6722
+  },
+  {
+   "key": "w253307145",
+   "name": "Pennsylvania Building",
+   "result": "levels",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 557
+  },
+  {
+   "key": "w253435198",
+   "name": "The Thaxton",
+   "result": "levels",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 260
+  },
+  {
+   "key": "w202269274",
+   "name": "Siba \u2013 Stevens Institute of Business & Arts",
+   "result": "levels",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 454
+  },
+  {
+   "key": "w202319234",
+   "name": "Tober Lofts",
+   "result": "levels",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 360
+  },
+  {
+   "key": "w618701410",
+   "name": "Madison School",
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 2525
+  },
+  {
+   "key": "w241296365",
+   "name": "Saint Louis Public Schools",
+   "result": "levels",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 5401
+  },
+  {
+   "key": "w201981603",
+   "name": "Terra Cotta Lofts Garage",
+   "result": "surface",
+   "lidar_m": 17.4,
+   "osm_m": null,
+   "area_m2": 1759
+  },
+  {
+   "key": "w618710064",
+   "name": "Saint Mary's Assumption Catholic Church",
+   "result": "surface",
+   "lidar_m": 16.7,
+   "osm_m": null,
+   "area_m2": 584
+  },
+  {
+   "key": "w241170652",
+   "name": "Levee House",
+   "result": "levels",
+   "lidar_m": 16.7,
+   "osm_m": null,
+   "area_m2": 801
+  },
+  {
+   "key": "w253576465",
+   "name": "Mendenhall Building",
+   "result": "levels",
+   "lidar_m": 16.6,
+   "osm_m": null,
+   "area_m2": 554
+  },
+  {
+   "key": "w1193907281",
+   "name": "1950 Olive Garage",
+   "result": "levels",
+   "lidar_m": 16.6,
+   "osm_m": null,
+   "area_m2": 5132
+  },
+  {
+   "key": "w271777689",
+   "name": "Missouri Athletic Club Garage",
+   "result": "surface",
+   "lidar_m": 16.6,
+   "osm_m": null,
+   "area_m2": 2748
+  },
+  {
+   "key": "w253437291",
+   "name": "Malt House Lofts",
+   "result": "surface",
+   "lidar_m": 16.3,
+   "osm_m": null,
+   "area_m2": 996
+  },
+  {
+   "key": "w593444518",
+   "name": "KIPP Wisdom Academy",
+   "result": "surface",
+   "lidar_m": 16.2,
+   "osm_m": null,
+   "area_m2": 1480
+  },
+  {
+   "key": "w544359769",
+   "name": "M Lofts",
+   "result": "levels",
+   "lidar_m": 16.2,
+   "osm_m": null,
+   "area_m2": 1064
+  },
+  {
+   "key": "w622613604",
+   "name": "Hammond Apartments",
+   "result": "levels",
+   "lidar_m": 16.1,
+   "osm_m": null,
+   "area_m2": 832
+  },
+  {
+   "key": "w267439212",
+   "name": "Ponce Health Sciences University, St. Louis",
+   "result": "levels",
+   "lidar_m": 15.6,
+   "osm_m": null,
+   "area_m2": 2869
+  },
+  {
+   "key": "w201981600",
+   "name": "Campbell House Museum",
+   "result": "surface",
+   "lidar_m": 15.4,
+   "osm_m": null,
+   "area_m2": 411
+  },
+  {
+   "key": "w581999480",
+   "name": "Planter's House",
+   "result": "levels",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 165
+  },
+  {
+   "key": "w1041179380",
+   "name": "Gateway 180 Homeless Services",
+   "result": "levels",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 818
+  },
+  {
+   "key": "w153879953",
+   "name": "Carr School",
+   "result": "surface",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 1175
+  },
+  {
+   "key": "w271571311",
+   "name": "Senior Living At Cambridge Heights",
+   "result": "surface",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 2970
+  },
+  {
+   "key": "w201971952",
+   "name": "18th Street Garage",
+   "result": "surface",
+   "lidar_m": 15.1,
+   "osm_m": null,
+   "area_m2": 6992
+  },
+  {
+   "key": "w202376688",
+   "name": "Decide Technologies",
+   "result": "levels",
+   "lidar_m": 15.1,
+   "osm_m": null,
+   "area_m2": 724
+  },
+  {
+   "key": "w563130246",
+   "name": "The Bordeaux",
+   "result": "levels",
+   "lidar_m": 14.9,
+   "osm_m": null,
+   "area_m2": 1220
+  },
+  {
+   "key": "w269609298",
+   "name": "The Art of Living",
+   "result": "surface",
+   "lidar_m": 14.8,
+   "osm_m": null,
+   "area_m2": 1507
+  },
+  {
+   "key": "w202148881",
+   "name": "Lofts at the HUPP",
+   "result": "levels",
+   "lidar_m": 14.8,
+   "osm_m": null,
+   "area_m2": 3462
+  },
+  {
+   "key": "w276252028",
+   "name": "KIPP St. Louis High School",
+   "result": "levels",
+   "lidar_m": 14.7,
+   "osm_m": null,
+   "area_m2": 3505
+  },
+  {
+   "key": "w202381472",
+   "name": "Terrace Lofts",
+   "result": "levels",
+   "lidar_m": 14.6,
+   "osm_m": null,
+   "area_m2": 1491
+  },
+  {
+   "key": "w622613577",
+   "name": "Central Waste Material Co",
+   "result": "surface",
+   "lidar_m": 14.5,
+   "osm_m": null,
+   "area_m2": 1076
+  },
+  {
+   "key": "w270600892",
+   "name": "Laclede Power House",
+   "result": "levels",
+   "lidar_m": 14.3,
+   "osm_m": null,
+   "area_m2": 1622
+  },
+  {
+   "key": "w202276530",
+   "name": "Washington Building",
+   "result": "levels",
+   "lidar_m": 14.1,
+   "osm_m": null,
+   "area_m2": 338
+  },
+  {
+   "key": "w238246817",
+   "name": "Drury Inn Parking Garage",
+   "result": "surface",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 1599
+  },
+  {
+   "key": "w253658462",
+   "name": "Schlafly Tap room",
+   "result": "surface",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 899
+  },
+  {
+   "key": "w593444552",
+   "name": "Peabody Elementary School",
+   "result": "surface",
+   "lidar_m": 13.9,
+   "osm_m": null,
+   "area_m2": 4088
+  },
+  {
+   "key": "w241170721",
+   "name": "Schoelhorn-Albrecht Building",
+   "result": "levels",
+   "lidar_m": 13.8,
+   "osm_m": null,
+   "area_m2": 277
+  },
+  {
+   "key": "w346675351",
+   "name": "160over90 St. Louis",
+   "result": "surface",
+   "lidar_m": 13.6,
+   "osm_m": null,
+   "area_m2": 2653
+  },
+  {
+   "key": "w201372549",
+   "name": "Eugene Field House",
+   "result": "surface",
+   "lidar_m": 13.2,
+   "osm_m": null,
+   "area_m2": 92
+  },
+  {
+   "key": "w271772703",
+   "name": "Laclede's Landing Wax Museum",
+   "result": "levels",
+   "lidar_m": 13.1,
+   "osm_m": null,
+   "area_m2": 228
+  },
+  {
+   "key": "w662246333",
+   "name": "Parker Place Lofts",
+   "result": "levels",
+   "lidar_m": 13.0,
+   "osm_m": null,
+   "area_m2": 616
+  },
+  {
+   "key": "w329206674",
+   "name": "Municipal Garage",
+   "result": "levels",
+   "lidar_m": 13.0,
+   "osm_m": null,
+   "area_m2": 3257
+  },
+  {
+   "key": "w202255935",
+   "name": "Monkey Building",
+   "result": "levels",
+   "lidar_m": 13.0,
+   "osm_m": null,
+   "area_m2": 830
+  },
+  {
+   "key": "w271774206",
+   "name": "Paintcourt Lofts",
+   "result": "levels",
+   "lidar_m": 13.0,
+   "osm_m": null,
+   "area_m2": 406
+  },
+  {
+   "key": "w276252027",
+   "name": "Store Space",
+   "result": "levels",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 3633
+  },
+  {
+   "key": "w253472064",
+   "name": "Brick River Cider St. Louis",
+   "result": "levels",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 1002
+  },
+  {
+   "key": "w269604665",
+   "name": "Saint Raymond Maronite Cathedral",
+   "result": "surface",
+   "lidar_m": 12.1,
+   "osm_m": null,
+   "area_m2": 1206
+  },
+  {
+   "key": "w269588362",
+   "name": "Maronite Catholic Pastoral Center",
+   "result": "levels",
+   "lidar_m": 12.0,
+   "osm_m": null,
+   "area_m2": 2815
+  },
+  {
+   "key": "w319756577",
+   "name": "Mansion House Parking Garage",
+   "result": "levels",
+   "lidar_m": 12.0,
+   "osm_m": null,
+   "area_m2": 12554
+  },
+  {
+   "key": "w346675364",
+   "name": "The Flag Loft",
+   "result": "levels",
+   "lidar_m": 12.0,
+   "osm_m": null,
+   "area_m2": 673
+  },
+  {
+   "key": "w622123307",
+   "name": "Vail Place Condominium",
+   "result": "levels",
+   "lidar_m": 11.9,
+   "osm_m": null,
+   "area_m2": 686
+  },
+  {
+   "key": "w241170715",
+   "name": "Landing Building",
+   "result": "levels",
+   "lidar_m": 11.9,
+   "osm_m": null,
+   "area_m2": 500
+  },
+  {
+   "key": "w240552327",
+   "name": "Carr Lane VPA Middle School",
+   "result": "surface",
+   "lidar_m": 11.9,
+   "osm_m": null,
+   "area_m2": 6247
+  },
+  {
+   "key": "w477718180",
+   "name": "Wireworks",
+   "result": "surface",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 4910
+  },
+  {
+   "key": "w313318454",
+   "name": "St Louis Metro Police",
+   "result": "levels",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 876
+  },
+  {
+   "key": "w312984365",
+   "name": "The Crack Fox",
+   "result": "levels",
+   "lidar_m": 10.6,
+   "osm_m": null,
+   "area_m2": 227
+  },
+  {
+   "key": "w561309693",
+   "name": "Old Rock House",
+   "result": "levels",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 511
+  },
+  {
+   "key": "w201971924",
+   "name": "Saint Louis Public Library - Film Library",
+   "result": "levels",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 1308
+  },
+  {
+   "key": "w622104779",
+   "name": "Rutger Lofts",
+   "result": "levels",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 1586
+  },
+  {
+   "key": "w1232062728",
+   "name": "Carousel",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 89
+  },
+  {
+   "key": "w477718712",
+   "name": "SqWires Restaurant & Market",
+   "result": "levels",
+   "lidar_m": 10.1,
+   "osm_m": null,
+   "area_m2": 2151
+  },
+  {
+   "key": "w483138581",
+   "name": "St. Louis City Medical Examiner",
+   "result": "levels",
+   "lidar_m": 10.1,
+   "osm_m": null,
+   "area_m2": 689
+  },
+  {
+   "key": "w238258469",
+   "name": "Ameren Fleet Services",
+   "result": "surface",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 2937
+  },
+  {
+   "key": "w269633909",
+   "name": "Ameren Laboratory Services",
+   "result": "surface",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 1859
+  },
+  {
+   "key": "w271796816",
+   "name": "Greencubator",
+   "result": "levels",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 951
+  },
+  {
+   "key": "r18467736.0",
+   "name": "Federal Bureau of Investigation St. Louis Field Office",
+   "result": "levels",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 7409
+  },
+  {
+   "key": "w240568928",
+   "name": "Medco Tool",
+   "result": "levels",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 4439
+  },
+  {
+   "key": "w201372543",
+   "name": "Paddy O's",
+   "result": "surface",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 1263
+  },
+  {
+   "key": "w202241666",
+   "name": "Lincoln Hotel",
+   "result": "levels",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 1019
+  },
+  {
+   "key": "w346675353",
+   "name": "The Marquee Restaurant & Lounge",
+   "result": "surface",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 800
+  },
+  {
+   "key": "w270605178",
+   "name": "Americas Best Value Inn St. Louis Downtown",
+   "result": "levels",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 966
+  },
+  {
+   "key": "w267439103",
+   "name": "First Mid Bank & Trust",
+   "result": "levels",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 1373
+  },
+  {
+   "key": "w271570388",
+   "name": "Grace Baptist Church",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 1690
+  },
+  {
+   "key": "w239254015",
+   "name": "City of St. Louis Forestry Division",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 4285
+  },
+  {
+   "key": "w241183916",
+   "name": "Columbia Building",
+   "result": "levels",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 233
+  },
+  {
+   "key": "w201971915",
+   "name": "Fathers & Families Support Center",
+   "result": "levels",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 1296
+  },
+  {
+   "key": "w241170594",
+   "name": "Luxury Events Venue",
+   "result": "levels",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 208
+  },
+  {
+   "key": "w238209889",
+   "name": "Grainger",
+   "result": "surface",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 3230
+  },
+  {
+   "key": "w271634272",
+   "name": "Imo's Pizza Headquarters",
+   "result": "levels",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 8361
+  },
+  {
+   "key": "w627300543",
+   "name": "Saint Nicholas Catholic Church",
+   "result": "levels",
+   "lidar_m": 9.1,
+   "osm_m": null,
+   "area_m2": 722
+  },
+  {
+   "key": "w271629347",
+   "name": "Biddle Housing Opportunity Center",
+   "result": "surface",
+   "lidar_m": 9.1,
+   "osm_m": null,
+   "area_m2": 1310
+  },
+  {
+   "key": "w346676890",
+   "name": "Provide Dental",
+   "result": "levels",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 314
+  },
+  {
+   "key": "w271631227",
+   "name": "National Sales Co",
+   "result": "levels",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 7436
+  },
+  {
+   "key": "w1338469812",
+   "name": "Broadway Electrical Pros",
+   "result": "surface",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 924
+  },
+  {
+   "key": "w241319935",
+   "name": "911 North 11th Street Garage",
+   "result": "surface",
+   "lidar_m": 8.9,
+   "osm_m": null,
+   "area_m2": 4282
+  },
+  {
+   "key": "w271637809",
+   "name": "The Youth and Family Center",
+   "result": "levels",
+   "lidar_m": 8.9,
+   "osm_m": null,
+   "area_m2": 1776
+  },
+  {
+   "key": "w622613576",
+   "name": "Savers Pro Towing Services",
+   "result": "levels",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 440
+  },
+  {
+   "key": "w662584447",
+   "name": "LifeWise StL",
+   "result": "surface",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 1392
+  },
+  {
+   "key": "w253307143",
+   "name": "Gateway Metro Federal Credit Union",
+   "result": "levels",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 746
+  },
+  {
+   "key": "w511791478",
+   "name": "Transfiguration Lutheran Church",
+   "result": "levels",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 701
+  },
+  {
+   "key": "w561309696",
+   "name": "Broadway Oyster Bar",
+   "result": "surface",
+   "lidar_m": 8.5,
+   "osm_m": null,
+   "area_m2": 554
+  },
+  {
+   "key": "w1351027205",
+   "name": "The Garage at Music Quarter",
+   "result": "levels",
+   "lidar_m": 8.5,
+   "osm_m": null,
+   "area_m2": 662
+  },
+  {
+   "key": "w269633991",
+   "name": "Ameren Underground Operating Center & Storeroom",
+   "result": "levels",
+   "lidar_m": 8.5,
+   "osm_m": null,
+   "area_m2": 3099
+  },
+  {
+   "key": "w202384630",
+   "name": "Social Security Administration",
+   "result": "levels",
+   "lidar_m": 8.5,
+   "osm_m": null,
+   "area_m2": 1133
+  },
+  {
+   "key": "w271636758",
+   "name": "Parks Auto Sales",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 2139
+  },
+  {
+   "key": "w563130243",
+   "name": "Spirits of St. Louis Distillery",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 455
+  },
+  {
+   "key": "w346673141",
+   "name": "St. Louis Auto Car Sales",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 130
+  },
+  {
+   "key": "w346673144",
+   "name": "Missouri Analytical Lab",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 599
+  },
+  {
+   "key": "w919362604",
+   "name": "Ameren Service Building",
+   "result": "surface",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 1581
+  },
+  {
+   "key": "w276254924",
+   "name": "Tudor Lofts",
+   "result": "levels",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 4763
+  },
+  {
+   "key": "w333155520",
+   "name": "Butler Brothers Steel Rule",
+   "result": "levels",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 1224
+  },
+  {
+   "key": "w842441395",
+   "name": "People\u2019s Health Centers Behavioral Health Adult Program",
+   "result": "surface",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 1466
+  },
+  {
+   "key": "w202381461",
+   "name": "Europe Night Club",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 367
+  },
+  {
+   "key": "w1351000964",
+   "name": "Angry Beaver",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 195
+  },
+  {
+   "key": "w269609008",
+   "name": "Lohr Distributing",
+   "result": "levels",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 5173
+  },
+  {
+   "key": "w237879557",
+   "name": "Maggie O'Brien's",
+   "result": "levels",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 846
+  },
+  {
+   "key": "w346676908",
+   "name": "Firestone",
+   "result": "levels",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 728
+  },
+  {
+   "key": "w616027660",
+   "name": "Jefferson Avenue VA Clinic",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 881
+  },
+  {
+   "key": "w346676411",
+   "name": "General Hydraulics",
+   "result": "levels",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 1370
+  },
+  {
+   "key": "w563130245",
+   "name": "4 Muddy Paws",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 297
+  },
+  {
+   "key": "w346593186",
+   "name": "Saint Nicholas Parish Center",
+   "result": "surface",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 3016
+  },
+  {
+   "key": "w1351011329",
+   "name": "Kilroys",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 655
+  },
+  {
+   "key": "w269633920",
+   "name": "S-T Leather Co",
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 720
+  },
+  {
+   "key": "w240547732",
+   "name": "St. Louis Metropolitan Police Department",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 1522
+  },
+  {
+   "key": "r19378589.0",
+   "name": "Perpetual Life Church",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 890
+  },
+  {
+   "key": "w278054285",
+   "name": "Stray Rescue of St Louis",
+   "result": "levels",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 1234
+  },
+  {
+   "key": "w271633715",
+   "name": "Koken Manufacturing",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 10663
+  },
+  {
+   "key": "w270603647",
+   "name": "Al's Restaurant",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 624
+  },
+  {
+   "key": "w511790162",
+   "name": "Affinia Healthcare",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 2627
+  },
+  {
+   "key": "w238321501",
+   "name": "ARCH Air Medical Services",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 1076
+  },
+  {
+   "key": "w201372555",
+   "name": "Saint Louis Trolley Company",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 945
+  },
+  {
+   "key": "w269701510",
+   "name": "U.S. Bank",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 613
+  },
+  {
+   "key": "w912968520",
+   "name": "Fairfield Inn & Suites St. Louis Downtown",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 1415
+  },
+  {
+   "key": "w253435202",
+   "name": "Domino's",
+   "result": "levels",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 206
+  },
+  {
+   "key": "w640368496",
+   "name": "Ros\u00e9 By Peno",
+   "result": "surface",
+   "lidar_m": 6.5,
+   "osm_m": null,
+   "area_m2": 162
+  },
+  {
+   "key": "w617745446",
+   "name": "Cardinals Authentics Shop",
+   "result": "levels",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 282
+  },
+  {
+   "key": "w286008863",
+   "name": "ZX",
+   "result": "surface",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 244
+  },
+  {
+   "key": "w1389926769",
+   "name": "Mid America Specialty Services",
+   "result": "levels",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 537
+  },
+  {
+   "key": "w201372552",
+   "name": "Meineke Car Care Center",
+   "result": "levels",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 384
+  },
+  {
+   "key": "w271639989",
+   "name": "Fritz Brothers Cutlery",
+   "result": "levels",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 1392
+  },
+  {
+   "key": "w1265941497",
+   "name": "Visitor Center",
+   "result": "surface",
+   "lidar_m": 5.9,
+   "osm_m": 4.0,
+   "area_m2": 204
+  },
+  {
+   "key": "w346676893",
+   "name": "State Farm",
+   "result": "levels",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 390
+  },
+  {
+   "key": "w919364481",
+   "name": "Ameren Underground Annex",
+   "result": "levels",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 638
+  },
+  {
+   "key": "w616033317",
+   "name": "E M Harris Construction",
+   "result": "levels",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 762
+  },
+  {
+   "key": "w616033318",
+   "name": "The Club St. Louis",
+   "result": "surface",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 1095
+  },
+  {
+   "key": "w519671104",
+   "name": "Belle Midwest Furniture store",
+   "result": "levels",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 677
+  },
+  {
+   "key": "w1085474154",
+   "name": "Logic Systems Sound and Lighting",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 2856
+  },
+  {
+   "key": "w519671121",
+   "name": "Crown Food Mart",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 601
+  },
+  {
+   "key": "w346675347",
+   "name": "Ultra-Color Corporation",
+   "result": "levels",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 1164
+  },
+  {
+   "key": "w202241658",
+   "name": "ASI Signage Innovations",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 946
+  },
+  {
+   "key": "w269707237",
+   "name": "Taco Bell",
+   "result": "surface",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 217
+  },
+  {
+   "key": "w271634932",
+   "name": "Brink's",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 2802
+  },
+  {
+   "key": "w253311158",
+   "name": "Berry Motor Car Service Building",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 895
+  },
+  {
+   "key": "w267439227",
+   "name": "RIO Syrup Company",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 2140
+  },
+  {
+   "key": "w1583351440",
+   "name": "Angel\u2019s Touch Adult Day Center",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 551
+  },
+  {
+   "key": "w544359560",
+   "name": "Eleven Eleven Mississippi",
+   "result": "surface",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 1083
+  },
+  {
+   "key": "w269589100",
+   "name": "GardaWorld",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 2486
+  },
+  {
+   "key": "w1351027242",
+   "name": "Claddagh Carriage Company",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 186
+  },
+  {
+   "key": "w1171025232",
+   "name": "ZX",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 246
+  },
+  {
+   "key": "w202381476",
+   "name": "Missouri Payday Loans",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 274
+  },
+  {
+   "key": "w201372537",
+   "name": "Dobbs Tire & Auto Center",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 478
+  },
+  {
+   "key": "w1351236292",
+   "name": "BP Shop",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 85
+  },
+  {
+   "key": "w640428316",
+   "name": "Midwest Petroleum",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 438
+  },
+  {
+   "key": "w1350987738",
+   "name": "The Field House Museum",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 392
+  },
+  {
+   "key": "w237879673",
+   "name": "Police Retirement System of St. Louis",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 851
+  },
+  {
+   "key": "w346675371",
+   "name": "Karen J Harris & Associates",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 306
+  },
+  {
+   "key": "w519671119",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 522
+  },
+  {
+   "key": "w563100141",
+   "name": "BP",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 218
+  },
+  {
+   "key": "w1053994059",
+   "name": "Hogan Truck Leasing & Rental",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 2141
+  },
+  {
+   "key": "w269605050",
+   "name": "Cedars Banquet Hall",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 2062
+  },
+  {
+   "key": "w239254210",
+   "name": "McDonald's",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 422
+  },
+  {
+   "key": "w617745445",
+   "name": "Gate 6",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 113
+  },
+  {
+   "key": "w269706785",
+   "name": "StilL 630 Distillery",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 380
+  },
+  {
+   "key": "w201971916",
+   "name": "Ad Creations",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 646
+  },
+  {
+   "key": "w269713595",
+   "name": "White Castle",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 240
+  },
+  {
+   "key": "w1462606677",
+   "name": "Midway Games",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 717
+  },
+  {
+   "key": "w374140755",
+   "name": "Park Chop Suey",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 249
+  },
+  {
+   "key": "w346675366",
+   "name": "Viola STL Dispensary",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 458
+  },
+  {
+   "key": "w271782580",
+   "name": "Casino Tunnel Entrance",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 308
+  },
+  {
+   "key": "w271629236",
+   "name": "Stranger's Home Missionary Baptist Church",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 292
+  },
+  {
+   "key": "w1312645498",
+   "name": "Gratiot Tower",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 97
+  },
+  {
+   "key": "w617745452",
+   "name": "Gate 5",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 118
+  },
+  {
+   "key": "w1462606678",
+   "name": "Wave Swinger",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 166
+  },
+  {
+   "key": "w581996073",
+   "name": "Hamilton's Urban Steakhouse & Bourbon Bar",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 221
+  },
+  {
+   "key": "w278054224",
+   "name": "Second Chances Resale Shop",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 205
+  },
+  {
+   "key": "w202148882",
+   "name": "White Knight Diner",
+   "result": "surface",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 57
+  },
+  {
+   "key": "w333154125",
+   "name": "Moon Bros Parking",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 763
+  },
+  {
+   "key": "w809893588",
+   "name": "Mississippi Underground Hall",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 927
+  },
+  {
+   "key": "w1380476999",
+   "name": "Stadium Liquor",
+   "result": "surface",
+   "lidar_m": 3.6,
+   "osm_m": null,
+   "area_m2": 46
+  },
+  {
+   "key": "w271625528",
+   "name": "Special Services",
+   "result": "levels",
+   "lidar_m": 3.6,
+   "osm_m": null,
+   "area_m2": 280
+  },
+  {
+   "key": "w286008862",
+   "name": "Fleur STL",
+   "result": "surface",
+   "lidar_m": 3.3,
+   "osm_m": null,
+   "area_m2": 65
+  },
+  {
+   "key": "w269589745",
+   "name": "Nestle Purina Child Development Center",
+   "result": "levels",
+   "lidar_m": 3.1,
+   "osm_m": null,
+   "area_m2": 650
+  },
+  {
+   "key": "w617745449",
+   "name": "Build-A-Bear",
+   "result": "surface",
+   "lidar_m": 3.1,
+   "osm_m": null,
+   "area_m2": 32
+  },
+  {
+   "key": "w617745450",
+   "name": "Stage",
+   "result": "levels",
+   "lidar_m": 3.0,
+   "osm_m": null,
+   "area_m2": 70
+  },
+  {
+   "key": "w1356515641",
+   "name": "Wave Taco",
+   "result": "levels",
+   "lidar_m": 2.8,
+   "osm_m": null,
+   "area_m2": 159
+  },
+  {
+   "key": "w269634097",
+   "name": "Singleton Building",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2151
+  },
+  {
+   "key": "w1193907040",
+   "name": "11th & Spruce",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2721
+  },
+  {
+   "key": "w743116499",
+   "name": "One Cardinal Way",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 3215
+  },
+  {
+   "key": "w743116497",
+   "name": "The PwC Pennant Building",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2756
+  },
+  {
+   "key": "w743116498",
+   "name": "Live! By Loews",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2882
+  },
+  {
+   "key": "w1321451657",
+   "name": "Prairie Farms Ice Cream Barn",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 31
+  },
+  {
+   "key": "w1112409178",
+   "name": "Washington University Orthopedics High Performance Center",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1603
+  },
+  {
+   "key": "w1112409179",
+   "name": "CITY Pavilion",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 454
+  },
+  {
+   "key": "w1312534493",
+   "name": "Kiener Plaza Visitor Services Center",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 80
+  },
+  {
+   "key": "r11502812.0",
+   "name": "Energizer Park",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": 6.0,
+   "area_m2": 14721
+  },
+  {
+   "key": "r11502812.1",
+   "name": "Energizer Park",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": 6.0,
+   "area_m2": 4307
+  },
+  {
+   "key": "w241322362",
+   "name": "United Way of Greater Saint Louis",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2264
+  },
+  {
+   "key": "w239253949",
+   "name": "Cass Commercial Bank",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 297
+  },
+  {
+   "key": "w1005937746",
+   "name": "BP",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 436
+  },
+  {
+   "key": "w1054048865",
+   "name": "Zoom Convenience Store",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 579
+  }
+ ]
+}

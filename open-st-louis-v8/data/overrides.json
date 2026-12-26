@@ -1,0 +1,79 @@
+{
+ "w743116499": {
+  "name": "One Cardinal Way",
+  "h": 102,
+  "quality": 1,
+  "evidence": "one-cardinal-way-height.json",
+  "src": "tower 102 m (published height, see evidence/one-cardinal-way-height.json); the 15 m base and where the tower stands on it are estimated from the 2022 aerial. Opened after the lidar flight",
+  "layers": [
+   {
+    "top": 15
+   },
+   {
+    "top": 102,
+    "rings": [
+     [
+      [
+       [
+        -12.1,
+        -324.7
+       ],
+       [
+        5.8,
+        -330.6
+       ],
+       [
+        10.3,
+        -332.2
+       ],
+       [
+        13.1,
+        -333.1
+       ],
+       [
+        12.7,
+        -334.2
+       ],
+       [
+        19.4,
+        -336.2
+       ],
+       [
+        18.5,
+        -339.1
+       ],
+       [
+        20.4,
+        -339.7
+       ],
+       [
+        3.1,
+        -393.1
+       ],
+       [
+        -32.3,
+        -380.2
+       ],
+       [
+        -22.2,
+        -350.3
+       ],
+       [
+        -20.0,
+        -343.9
+       ],
+       [
+        -15.1,
+        -329.2
+       ],
+       [
+        -13.5,
+        -324.2
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ }
+}

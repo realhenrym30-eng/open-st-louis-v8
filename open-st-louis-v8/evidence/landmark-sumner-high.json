@@ -1,0 +1,10 @@
+{
+  "claim": "William Ittner, 1910; school founded 1875. Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar.",
+  "url": "https://en.wikipedia.org/wiki/Charles_H._Sumner_High_School",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Window grid, doors and cupola.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/list-city.js",
+  "status": "needs checking"
+}

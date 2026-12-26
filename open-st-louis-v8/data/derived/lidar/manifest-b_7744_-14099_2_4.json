@@ -1,0 +1,221 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 12567192,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.38,
+  "contrast_after_m": 4.64
+ },
+ "counts": {
+  "levels": 106,
+  "surface": 316,
+  "absent": 2
+ },
+ "cells": [
+  "7744_-14096",
+  "7744_-14097",
+  "7744_-14098",
+  "7744_-14099",
+  "7745_-14096",
+  "7745_-14097",
+  "7745_-14098",
+  "7745_-14099"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w569791254",
+   "name": "Riverview Church of God",
+   "result": "surface",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 799
+  },
+  {
+   "key": "w569791262",
+   "name": "Mauller Heating & Cooling",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 127
+  },
+  {
+   "key": "w569805840",
+   "name": "CDE Health Care Services Inc",
+   "result": "surface",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 162
+  },
+  {
+   "key": "w569791241",
+   "name": "Riverview Building",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 337
+  },
+  {
+   "key": "w569805835",
+   "name": "Magic Moments Pre-School & Learning Center",
+   "result": "surface",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 133
+  },
+  {
+   "key": "w569791261",
+   "name": "Fath Deliverance Temple",
+   "result": "surface",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 101
+  },
+  {
+   "key": "w569805841",
+   "name": "Trinity Baptist Church",
+   "result": "surface",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 292
+  },
+  {
+   "key": "w1341860214",
+   "name": "Riverview Pumping Station",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 98
+  },
+  {
+   "key": "w569791264",
+   "name": "Right Choice Auto Sales & Service",
+   "result": "surface",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 132
+  },
+  {
+   "key": "w569791256",
+   "name": "Pohl & King Monument Company",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 212
+  },
+  {
+   "key": "w1391846264",
+   "name": "Sky Lounge",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 486
+  },
+  {
+   "key": "w569791237",
+   "name": "JC Supper Club",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 904
+  },
+  {
+   "key": "w569791244",
+   "name": "Riverview Transit Center",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 524
+  },
+  {
+   "key": "w569791251",
+   "name": "Speedie Gas",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 890
+  },
+  {
+   "key": "w569791239",
+   "name": "Lincoln University",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 485
+  },
+  {
+   "key": "w569791266",
+   "name": "ADAM Auto Sales",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 74
+  },
+  {
+   "key": "w569791253",
+   "name": "J's Food Mart",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 443
+  },
+  {
+   "key": "w569791274",
+   "name": "Haven House City of Refuge",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 280
+  },
+  {
+   "key": "w569791275",
+   "name": "Odd Lots Flea Market",
+   "result": "surface",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 170
+  },
+  {
+   "key": "w569805837",
+   "name": "In & Out Window Tinting",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 455
+  },
+  {
+   "key": "w569791273",
+   "name": "M&J Auto Sales",
+   "result": "levels",
+   "lidar_m": 2.6,
+   "osm_m": null,
+   "area_m2": 61
+  },
+  {
+   "key": "w1391737992",
+   "name": "Maline Creek Pump Station",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 441
+  }
+ ]
+}

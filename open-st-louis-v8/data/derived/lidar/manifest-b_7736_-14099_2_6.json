@@ -1,0 +1,185 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 20779189,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.97,
+  "contrast_after_m": 5.09
+ },
+ "counts": {
+  "levels": 233,
+  "surface": 173,
+  "absent": 9
+ },
+ "cells": [
+  "7736_-14094",
+  "7736_-14095",
+  "7736_-14096",
+  "7736_-14097",
+  "7736_-14098",
+  "7736_-14099",
+  "7737_-14094",
+  "7737_-14095",
+  "7737_-14096",
+  "7737_-14097",
+  "7737_-14098",
+  "7737_-14099"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w1559230288",
+   "name": "Brown Brother-Buster Brown Shoes",
+   "result": "surface",
+   "lidar_m": 19.1,
+   "osm_m": null,
+   "area_m2": 33
+  },
+  {
+   "key": "w1559230287",
+   "name": "Cupples Mausoleum-Warehouse Developer",
+   "result": "surface",
+   "lidar_m": 17.2,
+   "osm_m": null,
+   "area_m2": 32
+  },
+  {
+   "key": "w619257712",
+   "name": "O'Fallon Park Rec Complex",
+   "result": "surface",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 6429
+  },
+  {
+   "key": "w570019522",
+   "name": "YWCA Head Start",
+   "result": "surface",
+   "lidar_m": 13.9,
+   "osm_m": null,
+   "area_m2": 2573
+  },
+  {
+   "key": "w570019502",
+   "name": "A.L. Beal Mortuary",
+   "result": "surface",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 448
+  },
+  {
+   "key": "w1559230290",
+   "name": "Spink Mausoleum-Sporting News Founder",
+   "result": "surface",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 25
+  },
+  {
+   "key": "w1559230293",
+   "name": "Lemp-Brewer",
+   "result": "surface",
+   "lidar_m": 7.3,
+   "osm_m": null,
+   "area_m2": 66
+  },
+  {
+   "key": "w1559230292",
+   "name": "Wainright Tomb-Louis Sullivan Designed",
+   "result": "surface",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 92
+  },
+  {
+   "key": "w991022644",
+   "name": "Love's",
+   "result": "levels",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 376
+  },
+  {
+   "key": "w291658243",
+   "name": "Love's",
+   "result": "levels",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 276
+  },
+  {
+   "key": "w464636766",
+   "name": "St. Louis Fire Department Engine House No. 20",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 834
+  },
+  {
+   "key": "w1559230289",
+   "name": "Milliken Mausoleum-Classic Greek Mausoleum",
+   "result": "surface",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 44
+  },
+  {
+   "key": "w1559230291",
+   "name": "Tate Mausoleum-Egyptian Mausoleum",
+   "result": "surface",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 27
+  },
+  {
+   "key": "w464636763",
+   "name": "Mobil",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 497
+  },
+  {
+   "key": "w464636773",
+   "name": "Gas Mart",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 362
+  },
+  {
+   "key": "w1412644429",
+   "name": "Cascade Mausoleum",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 173
+  },
+  {
+   "key": "w637463958",
+   "name": "Super 8 by Wyndham St. Louis North",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1101
+  }
+ ]
+}

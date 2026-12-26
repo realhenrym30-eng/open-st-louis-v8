@@ -1,0 +1,393 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 13680121,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 3.97,
+  "contrast_after_m": 4.18
+ },
+ "counts": {
+  "levels": 358,
+  "surface": 349,
+  "absent": 30
+ },
+ "cells": [
+  "7707_-14102",
+  "7707_-14103",
+  "7707_-14104",
+  "7707_-14105",
+  "7708_-14102",
+  "7708_-14103",
+  "7708_-14104",
+  "7708_-14105",
+  "7709_-14102",
+  "7709_-14103",
+  "7709_-14104",
+  "7709_-14105"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w1528538636",
+   "name": "US Durum Milling",
+   "result": "surface",
+   "lidar_m": 63.3,
+   "osm_m": null,
+   "area_m2": 11167
+  },
+  {
+   "key": "w622922607",
+   "name": "Ivory Theater",
+   "result": "surface",
+   "lidar_m": 26.1,
+   "osm_m": null,
+   "area_m2": 680
+  },
+  {
+   "key": "w388902848",
+   "name": "Winland Foods",
+   "result": "surface",
+   "lidar_m": 23.5,
+   "osm_m": null,
+   "area_m2": 24698
+  },
+  {
+   "key": "w622825625",
+   "name": "Conflux Co-Learning",
+   "result": "surface",
+   "lidar_m": 22.0,
+   "osm_m": null,
+   "area_m2": 727
+  },
+  {
+   "key": "w624472802",
+   "name": "St. Louis Fire Department Engine House No. 34",
+   "result": "surface",
+   "lidar_m": 13.4,
+   "osm_m": null,
+   "area_m2": 217
+  },
+  {
+   "key": "w1530118007",
+   "name": "Arch Metals",
+   "result": "surface",
+   "lidar_m": 11.2,
+   "osm_m": null,
+   "area_m2": 3927
+  },
+  {
+   "key": "w624472789",
+   "name": "Friendship Assembly of God Church",
+   "result": "surface",
+   "lidar_m": 10.7,
+   "osm_m": null,
+   "area_m2": 1048
+  },
+  {
+   "key": "w1177326670",
+   "name": "Sugarwitch",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 162
+  },
+  {
+   "key": "w624472800",
+   "name": "Surety Refrigeration Service & Equipment Co",
+   "result": "levels",
+   "lidar_m": 10.2,
+   "osm_m": null,
+   "area_m2": 1524
+  },
+  {
+   "key": "w388902845",
+   "name": "Heat Transfer Systems",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 7602
+  },
+  {
+   "key": "w1528525102",
+   "name": "South Broadway Autoplex",
+   "result": "levels",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 877
+  },
+  {
+   "key": "w622922594",
+   "name": "Kabul Express STL",
+   "result": "levels",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 487
+  },
+  {
+   "key": "w1528525125",
+   "name": "Rivercity Cycle Parts",
+   "result": "surface",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 355
+  },
+  {
+   "key": "w622922578",
+   "name": "Stacked STL",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 641
+  },
+  {
+   "key": "w622883675",
+   "name": "South Public Market",
+   "result": "surface",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 603
+  },
+  {
+   "key": "w1528538649",
+   "name": "Europa Market Import Foods",
+   "result": "levels",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 8693
+  },
+  {
+   "key": "w622883704",
+   "name": "Apex Metal Finishing Co.",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 2455
+  },
+  {
+   "key": "w1528525182",
+   "name": "Riverside Diner",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 176
+  },
+  {
+   "key": "w1528525167",
+   "name": "Vehicare",
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 687
+  },
+  {
+   "key": "w1530118025",
+   "name": "Lincoln Auto Body Paint & Repair",
+   "result": "surface",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 551
+  },
+  {
+   "key": "w1528525171",
+   "name": "Diversified Contractors",
+   "result": "levels",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 757
+  },
+  {
+   "key": "w1530118060",
+   "name": "Motor City Motors",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 492
+  },
+  {
+   "key": "w1528525128",
+   "name": "Awning Concepts",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 406
+  },
+  {
+   "key": "w1202444721",
+   "name": "Lemay Concrete Block",
+   "result": "surface",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 372
+  },
+  {
+   "key": "w1563911785",
+   "name": "Automotive Unlimited",
+   "result": "surface",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 635
+  },
+  {
+   "key": "w1563911775",
+   "name": "Hillco Auto & Truck Repair",
+   "result": "levels",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 1147
+  },
+  {
+   "key": "w622828984",
+   "name": "McGuire Moving and Storage",
+   "result": "levels",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 10229
+  },
+  {
+   "key": "w624472799",
+   "name": "St. Louis Skatium",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 1656
+  },
+  {
+   "key": "w1265865973",
+   "name": "Galaxy Motors",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 81
+  },
+  {
+   "key": "w1528525120",
+   "name": "Action Hydraulic Inc",
+   "result": "levels",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 594
+  },
+  {
+   "key": "w1528525173",
+   "name": "Portable Water Closet",
+   "result": "levels",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 290
+  },
+  {
+   "key": "w622883677",
+   "name": "Dollar General",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 728
+  },
+  {
+   "key": "w624472804",
+   "name": "STL Freight Haulers",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 465
+  },
+  {
+   "key": "w1528525117",
+   "name": "Superior Industrial Supply",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 1617
+  },
+  {
+   "key": "w1528525151",
+   "name": "Industrial Wiping Cloth Co",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 4084
+  },
+  {
+   "key": "w622922564",
+   "name": "Route 66 Transmission Rebuilders",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 262
+  },
+  {
+   "key": "w1279121834",
+   "name": "Circle K",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 111
+  },
+  {
+   "key": "w1528538647",
+   "name": "Bruhy Body and Paint",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 2129
+  },
+  {
+   "key": "w1279121831",
+   "name": "Circle K",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 179
+  },
+  {
+   "key": "w388912135",
+   "name": "Gateway Waterproofing & Restoration",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 313
+  },
+  {
+   "key": "w1265865976",
+   "name": "Monumental Finishers",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 264
+  },
+  {
+   "key": "w1528525193",
+   "name": "Raging Bull Social Club",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 172
+  },
+  {
+   "key": "w1563911768",
+   "name": "Ultimate Auto Body",
+   "result": "levels",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 366
+  }
+ ]
+}

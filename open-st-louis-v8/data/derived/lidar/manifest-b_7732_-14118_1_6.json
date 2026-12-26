@@ -1,0 +1,130 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 14343158,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.27,
+  "contrast_after_m": 4.55
+ },
+ "counts": {
+  "levels": 63,
+  "surface": 1222
+ },
+ "cells": [
+  "7732_-14113",
+  "7732_-14114",
+  "7732_-14115",
+  "7732_-14116",
+  "7732_-14117",
+  "7732_-14118"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w635097327",
+   "name": "Christ the King Catholic Church",
+   "result": "surface",
+   "lidar_m": 23.6,
+   "osm_m": null,
+   "area_m2": 929
+  },
+  {
+   "key": "w1572253567",
+   "name": "Jackson Park Elemenary School",
+   "result": "surface",
+   "lidar_m": 18.8,
+   "osm_m": null,
+   "area_m2": 3471
+  },
+  {
+   "key": "w649381826",
+   "name": "Refresh Community Church",
+   "result": "surface",
+   "lidar_m": 12.0,
+   "osm_m": null,
+   "area_m2": 2599
+  },
+  {
+   "key": "w635124804",
+   "name": "Miller Brothers Auto Service",
+   "result": "surface",
+   "lidar_m": 11.6,
+   "osm_m": null,
+   "area_m2": 2113
+  },
+  {
+   "key": "w312987553",
+   "name": "Young Israel of St. Louis",
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 753
+  },
+  {
+   "key": "w635097328",
+   "name": "Christ the King School",
+   "result": "levels",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 1201
+  },
+  {
+   "key": "w649381842",
+   "name": "U. City Shul",
+   "result": "levels",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 860
+  },
+  {
+   "key": "w374781608",
+   "name": "La Pizza",
+   "result": "levels",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 258
+  },
+  {
+   "key": "w390878101",
+   "name": "Chabad of Greater St. Louis",
+   "result": "levels",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 306
+  },
+  {
+   "key": "w1270416984",
+   "name": "Diego\u2019s Cantina",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 323
+  },
+  {
+   "key": "w312987927",
+   "name": "Agudas Israel Synagogue",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 676
+  }
+ ]
+}

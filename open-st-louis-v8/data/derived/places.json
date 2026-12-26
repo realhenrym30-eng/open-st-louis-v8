@@ -1,0 +1,394 @@
+[
+{
+"name": "Anheuser-Busch Brewery",
+"osm": "Budweiser Brewery Experience",
+"lat": 38.599065,
+"lon": -90.214544,
+"size": 102
+},
+{
+"name": "Old Cathedral",
+"osm": "Basilica of Saint Louis, King of France",
+"lat": 38.624058,
+"lon": -90.187283,
+"size": 47
+},
+{
+"name": "City Hall",
+"osm": "St. Louis City Hall",
+"lat": 38.626806,
+"lon": -90.199412,
+"size": 131
+},
+{
+"name": "Old Post Office",
+"osm": "Old Post Office",
+"lat": 38.629112,
+"lon": -90.1928,
+"size": 88
+},
+{
+"name": "Central Library",
+"osm": "St. Louis Central Public Library",
+"lat": 38.630756,
+"lon": -90.199479,
+"size": 87
+},
+{
+"name": "Railway Exchange Building",
+"osm": "Railway Exchange Building",
+"lat": 38.62855,
+"lon": -90.190598,
+"size": 101
+},
+{
+"name": "Chemical Building",
+"osm": "Chemical Building",
+"lat": 38.628732,
+"lon": -90.191996,
+"size": 49
+},
+{
+"name": "Security Building",
+"osm": "Security Building",
+"lat": 38.628071,
+"lon": -90.188033,
+"size": 45
+},
+{
+"name": "Arcade Building",
+"osm": "Arcade Apartments",
+"lat": 38.628099,
+"lon": -90.19286,
+"size": 40
+},
+{
+"name": "Southwestern Bell Building",
+"osm": "Southwestern Bell Building",
+"lat": 38.628183,
+"lon": -90.195516,
+"size": 77
+},
+{
+"name": "Eagleton Courthouse",
+"osm": "Thomas F. Eagleton Federal Courthouse",
+"lat": 38.625453,
+"lon": -90.196967,
+"size": 108
+},
+{
+"name": "Soldiers Memorial",
+"osm": "Soldiers Memorial Military Museum",
+"lat": 38.629035,
+"lon": -90.200044,
+"size": 63
+},
+{
+"name": "Stifel Theatre",
+"osm": "Stifel Theatre",
+"lat": 38.62752,
+"lon": -90.202006,
+"size": 127
+},
+{
+"name": "Campbell House",
+"osm": "Campbell House Museum",
+"lat": 38.631276,
+"lon": -90.201861,
+"size": 44
+},
+{
+"name": "Christ Church Cathedral",
+"osm": "Christ Church Cathedral",
+"lat": 38.630502,
+"lon": -90.198312,
+"size": 72
+},
+{
+"name": "Eugene Field House",
+"osm": "The Field House Museum",
+"lat": 38.620212,
+"lon": -90.191906,
+"size": 37
+},
+{
+"name": "Missouri Athletic Club",
+"osm": "Missouri Athletic Club",
+"lat": 38.630207,
+"lon": -90.18719,
+"size": 75
+},
+{
+"name": "Lammert Building",
+"osm": "Lammert Building",
+"lat": 38.631453,
+"lon": -90.193173,
+"size": 76
+},
+{
+"name": "Cupples Station",
+"osm": "Cupples Station Loft Apartments",
+"lat": 38.62415,
+"lon": -90.197645,
+"size": 60
+},
+{
+"name": "Raeder Place",
+"osm": "Raeder Place",
+"lat": 38.630607,
+"lon": -90.183507,
+"size": 41
+},
+{
+"name": "American Theatre",
+"osm": "Orpheum Theater",
+"lat": 38.630074,
+"lon": -90.192664,
+"size": 47
+},
+{
+"name": "Shell Building",
+"osm": "The Shell Building",
+"lat": 38.630961,
+"lon": -90.198288,
+"size": 42
+},
+{
+"name": "Hotel Statler",
+"osm": "Marriott St. Louis Grand",
+"lat": 38.630511,
+"lon": -90.19226,
+"size": 89
+},
+{
+"name": "Powell Hall",
+"osm": "Powell Hall at the Jack C. Taylor Music Center",
+"lat": 38.640145,
+"lon": -90.229895,
+"size": 112
+},
+{
+"name": "The Sheldon",
+"osm": "The Sheldon Concert Hall and Art Galleries",
+"lat": 38.639752,
+"lon": -90.23337,
+"size": 66
+},
+{
+"name": "Scottish Rite Cathedral",
+"osm": "Scottish Rite Cathedral",
+"lat": 38.638033,
+"lon": -90.233961,
+"size": 85
+},
+{
+"name": "Samuel Cupples House",
+"osm": "Cupples House",
+"lat": 38.63674,
+"lon": -90.23578,
+"size": 36
+},
+{
+"name": "Continental Life Building",
+"osm": "Continental Life Building",
+"lat": 38.638658,
+"lon": -90.232596,
+"size": 52
+},
+{
+"name": "Pulitzer Arts Foundation",
+"osm": "Pulitzer Arts Foundation",
+"lat": 38.640207,
+"lon": -90.23452,
+"size": 69
+},
+{
+"name": "Contemporary Art Museum",
+"osm": "Contemporary Art Museum St. Louis",
+"lat": 38.640493,
+"lon": -90.234889,
+"size": 59
+},
+{
+"name": "Rock Church",
+"osm": "Saint Alphonsus Church",
+"lat": 38.64405,
+"lon": -90.227752,
+"size": 64
+},
+{
+"name": "City Foundry",
+"osm": "City Foundry Food Hall",
+"lat": 38.632921,
+"lon": -90.239674,
+"size": 269
+},
+{
+"name": "The Armory",
+"osm": "Armory",
+"lat": 38.631587,
+"lon": -90.237648,
+"size": 121
+},
+{
+"name": "Washington Tabernacle",
+"osm": "Washington Tabernacle Baptist Church",
+"lat": 38.637285,
+"lon": -90.225405,
+"size": 43
+},
+{
+"name": "Chase Park Plaza",
+"osm": "The Royal Sonesta Chase Park Plaza St. Louis",
+"lat": 38.644201,
+"lon": -90.263675,
+"size": 134
+},
+{
+"name": "Second Presbyterian Church",
+"osm": "Second Presbyterian Church",
+"lat": 38.647703,
+"lon": -90.255805,
+"size": 68
+},
+{
+"name": "Tuscan Temple",
+"osm": "Tuscan Hall",
+"lat": 38.649764,
+"lon": -90.264353,
+"size": 38
+},
+{
+"name": "First Church of Christ, Scientist",
+"osm": "First Church of Christ Scientist Saint Louis",
+"lat": 38.649125,
+"lon": -90.264509,
+"size": 49
+},
+{
+"name": "Linnean House",
+"osm": "Linnean House",
+"lat": 38.615049,
+"lon": -90.25759,
+"size": 47
+},
+{
+"name": "Tower Grove House",
+"osm": "Tower Grove House",
+"lat": 38.611514,
+"lon": -90.258355,
+"size": 22
+},
+{
+"name": "Soulard Market",
+"osm": "Soulard Market Lofts",
+"lat": 38.611661,
+"lon": -90.200725,
+"size": 127
+},
+{
+"name": "Chatillon-DeMenil Mansion",
+"osm": "Chatillon-DeMenil House",
+"lat": 38.592369,
+"lon": -90.216088,
+"size": 27
+},
+{
+"name": "Lemp Mansion",
+"osm": "Lemp Mansion",
+"lat": 38.593173,
+"lon": -90.215771,
+"size": 34
+},
+{
+"name": "St. Francis de Sales Oratory",
+"osm": "Oratory of St. Francis de Sales",
+"lat": 38.604196,
+"lon": -90.226192,
+"size": 70
+},
+{
+"name": "SS. Peter and Paul Church",
+"osm": "Saints Peter and Paul Catholic Church",
+"lat": 38.607226,
+"lon": -90.203189,
+"size": 61
+},
+{
+"name": "St. John Nepomuk Church",
+"osm": "Saint John Nepomuk Catholic Church",
+"lat": 38.612536,
+"lon": -90.205537,
+"size": 48
+},
+{
+"name": "St. Vincent de Paul Church",
+"osm": "Saint Vincent de Paul Catholic Church",
+"lat": 38.613429,
+"lon": -90.200949,
+"size": 80
+},
+{
+"name": "St. Mary of Victories Church",
+"osm": "St. Mary of Victories Church",
+"lat": 38.617957,
+"lon": -90.190386,
+"size": 51
+},
+{
+"name": "Old City Hospital",
+"osm": "The Georgian Condominiums",
+"lat": 38.613722,
+"lon": -90.208422,
+"size": 152
+},
+{
+"name": "Magic Chef Mansion",
+"osm": "Magic Chef Mansion",
+"lat": 38.612344,
+"lon": -90.236334,
+"size": 28
+},
+{
+"name": "Scott Joplin House",
+"osm": "Scott Joplin House",
+"lat": 38.637038,
+"lon": -90.214948,
+"size": 21
+},
+{
+"name": "Shrine of St. Joseph",
+"osm": "Shrine of St. Joseph",
+"lat": 38.637314,
+"lon": -90.192604,
+"size": 81
+},
+{
+"name": "Brookings Hall, WashU",
+"osm": "Brookings Hall",
+"lat": 38.648033,
+"lon": -90.305104,
+"size": 104
+},
+{
+"name": "Graham Chapel, WashU",
+"osm": "Graham Chapel",
+"lat": 38.648234,
+"lon": -90.308897,
+"size": 43
+},
+{
+"name": "Olin Library, WashU",
+"osm": "Olin Library",
+"lat": 38.648584,
+"lon": -90.307729,
+"size": 79
+},
+{
+"name": "Danforth University Center, WashU",
+"osm": "Danforth University Center",
+"lat": 38.647783,
+"lon": -90.310484,
+"size": 109
+}
+]

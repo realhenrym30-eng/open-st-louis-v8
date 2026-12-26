@@ -1,0 +1,10 @@
+{
+  "claim": "Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar. Granite and brown sandstone base, brick piers about 8 ft apart, terracotta spandrels, bull's-eye attic windows, slab cornice.",
+  "url": "https://en.wikipedia.org/wiki/Wainwright_Building",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "The terracotta pattern is a stand-in, not Sullivan's design.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

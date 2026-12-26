@@ -1,0 +1,10 @@
+{
+  "claim": "Phillips 66 station of 1967; concrete roof 5.5 inches thick and 120 ft across. Position and heights: 2017 lidar.",
+  "url": "https://www.stlpr.org/post/take-five-architect-richard-henmi-designed-del-taco-building",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "stlpr.org",
+  "drawn_by_hand": "Columns, glazing and tables.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

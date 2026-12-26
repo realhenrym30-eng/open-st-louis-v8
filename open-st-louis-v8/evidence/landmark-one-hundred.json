@@ -1,0 +1,10 @@
+{
+  "claim": "36 floors, 385 ft, 2020, by Studio Gang: leaf-shaped floors in stacked tiers with angled glass. Footprint: OpenStreetMap.",
+  "url": "https://informedinfrastructure.com/post/one-hundred-above-the-park-a-new-st-louis-landmark",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "informedinfrastructure.com",
+  "drawn_by_hand": "How far each tier leans, and the glazing grid.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

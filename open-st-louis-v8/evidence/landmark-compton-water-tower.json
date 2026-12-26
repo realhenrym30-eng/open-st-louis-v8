@@ -1,0 +1,10 @@
+{
+  "claim": "Stone base 34 ft high, then a square and a smaller round shaft for 101 ft, 1898; limestone, buff brick and terracotta. Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar.",
+  "url": "https://theclio.com/tour/510/34/reverse",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "theclio.com",
+  "drawn_by_hand": "Turrets, windows, roof colour and the stair tower's corner: not compared with photos.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

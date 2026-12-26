@@ -1,0 +1,414 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 35276394,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  0,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.49,
+  "contrast_after_m": 4.62
+ },
+ "counts": {
+  "surface": 3337,
+  "levels": 675,
+  "absent": 17
+ },
+ "cells": [
+  "7710_-14103",
+  "7710_-14104",
+  "7710_-14105",
+  "7710_-14106",
+  "7710_-14107",
+  "7711_-14103",
+  "7711_-14104",
+  "7711_-14105",
+  "7711_-14106",
+  "7711_-14107",
+  "7712_-14103",
+  "7712_-14104",
+  "7712_-14105",
+  "7712_-14106",
+  "7712_-14107",
+  "7713_-14103",
+  "7713_-14104",
+  "7713_-14105",
+  "7713_-14106",
+  "7713_-14107",
+  "7714_-14103",
+  "7714_-14104",
+  "7714_-14105",
+  "7714_-14106",
+  "7714_-14107"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w622825647",
+   "name": "Saint Trinity Lutheran Church",
+   "result": "surface",
+   "lidar_m": 23.2,
+   "osm_m": null,
+   "area_m2": 416
+  },
+  {
+   "key": "w1422740616",
+   "name": "Carondelet Pavilion 1-A",
+   "result": "surface",
+   "lidar_m": 19.8,
+   "osm_m": null,
+   "area_m2": 83
+  },
+  {
+   "key": "w624361012",
+   "name": "Redeemer Evangelical United Church of Christ",
+   "result": "surface",
+   "lidar_m": 19.7,
+   "osm_m": null,
+   "area_m2": 904
+  },
+  {
+   "key": "w627433299",
+   "name": "Epiphany Lutheran Church",
+   "result": "surface",
+   "lidar_m": 19.4,
+   "osm_m": null,
+   "area_m2": 763
+  },
+  {
+   "key": "w622825651",
+   "name": "Lyon Academy at Blow School",
+   "result": "surface",
+   "lidar_m": 18.1,
+   "osm_m": null,
+   "area_m2": 2925
+  },
+  {
+   "key": "w1422740621",
+   "name": "Alexander Lyle House",
+   "result": "surface",
+   "lidar_m": 18.1,
+   "osm_m": null,
+   "area_m2": 275
+  },
+  {
+   "key": "w630497911",
+   "name": "Saint Lucas Evangelical Lutheran Church",
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 471
+  },
+  {
+   "key": "w1361739655",
+   "name": "Gateway Science Academy",
+   "result": "surface",
+   "lidar_m": 17.1,
+   "osm_m": null,
+   "area_m2": 1816
+  },
+  {
+   "key": "w627433287",
+   "name": "Woerner Elementary School",
+   "result": "surface",
+   "lidar_m": 17.0,
+   "osm_m": null,
+   "area_m2": 2448
+  },
+  {
+   "key": "w622825640",
+   "name": "Lyon Apartments",
+   "result": "surface",
+   "lidar_m": 16.6,
+   "osm_m": null,
+   "area_m2": 2060
+  },
+  {
+   "key": "w627433306",
+   "name": "Saint Stephen Protomartyr School",
+   "result": "surface",
+   "lidar_m": 14.1,
+   "osm_m": null,
+   "area_m2": 2101
+  },
+  {
+   "key": "w559181966",
+   "name": "Schnucks",
+   "result": "surface",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 5558
+  },
+  {
+   "key": "w623698549",
+   "name": "Southside Church of the Nazarene",
+   "result": "surface",
+   "lidar_m": 13.1,
+   "osm_m": null,
+   "area_m2": 548
+  },
+  {
+   "key": "w532780313",
+   "name": "Saint Louis Public Library - Carondelet Branch",
+   "result": "levels",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 666
+  },
+  {
+   "key": "w627433305",
+   "name": "Saint Stephen Protomartyr Catholic Church",
+   "result": "surface",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 874
+  },
+  {
+   "key": "w622922552",
+   "name": "Carondelet United Church of Christ",
+   "result": "surface",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 934
+  },
+  {
+   "key": "w627457799",
+   "name": "Immaculate Heart of Mary Catholic Church",
+   "result": "levels",
+   "lidar_m": 11.3,
+   "osm_m": null,
+   "area_m2": 1355
+  },
+  {
+   "key": "w276086653",
+   "name": "Carondelet Park Rec Complex",
+   "result": "surface",
+   "lidar_m": 10.7,
+   "osm_m": null,
+   "area_m2": 6004
+  },
+  {
+   "key": "w533893855",
+   "name": "Carondelet Pavilion #1",
+   "result": "surface",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 322
+  },
+  {
+   "key": "w482334689",
+   "name": "Immaculate Heart of Mary Catholic School",
+   "result": "levels",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 716
+  },
+  {
+   "key": "w700779832",
+   "name": "St. Louis Fire Department Engine House No. 19",
+   "result": "surface",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 202
+  },
+  {
+   "key": "w622922557",
+   "name": "Carondelet Baptist Church",
+   "result": "levels",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 1480
+  },
+  {
+   "key": "w559181965",
+   "name": "Lowe's",
+   "result": "surface",
+   "lidar_m": 9.2,
+   "osm_m": null,
+   "area_m2": 15879
+  },
+  {
+   "key": "w482334846",
+   "name": "Carondelet Park Boathouse",
+   "result": "surface",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 299
+  },
+  {
+   "key": "w622929279",
+   "name": "Southside Pentecostal Church of God",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 560
+  },
+  {
+   "key": "w627433300",
+   "name": "Apostolic Faith Pentecostal Church",
+   "result": "surface",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 306
+  },
+  {
+   "key": "w466975418",
+   "name": "Firestone",
+   "result": "surface",
+   "lidar_m": 7.3,
+   "osm_m": null,
+   "area_m2": 741
+  },
+  {
+   "key": "w627287840",
+   "name": "Chulick Funeral Home",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 407
+  },
+  {
+   "key": "w627435073",
+   "name": "Oak Hill Chapel",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 464
+  },
+  {
+   "key": "w627287843",
+   "name": "Jack in the Box",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 180
+  },
+  {
+   "key": "w559181969",
+   "name": "Ross",
+   "result": "levels",
+   "lidar_m": 6.5,
+   "osm_m": null,
+   "area_m2": 1766
+  },
+  {
+   "key": "w559181968",
+   "name": "St. Louis Bread Company",
+   "result": "levels",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 528
+  },
+  {
+   "key": "w466777674",
+   "name": "AutoZone",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 683
+  },
+  {
+   "key": "w624361043",
+   "name": "Walgreens",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 1204
+  },
+  {
+   "key": "w1415433844",
+   "name": "Taco Bell",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 344
+  },
+  {
+   "key": "w624361007",
+   "name": "Aldi",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 1536
+  },
+  {
+   "key": "w624472783",
+   "name": "Amazing Grace Fellowship Church",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 431
+  },
+  {
+   "key": "w1422740608",
+   "name": "Carondelet Park Bandstand",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 103
+  },
+  {
+   "key": "w627287855",
+   "name": "LightHouse Christian Ministry",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 286
+  },
+  {
+   "key": "w559181967",
+   "name": "Burger King",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 266
+  },
+  {
+   "key": "w1422740619",
+   "name": "Quarry Pavilion",
+   "result": "surface",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 78
+  },
+  {
+   "key": "w627433280",
+   "name": "Grace United Church of Christ",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 362
+  },
+  {
+   "key": "w1472852008",
+   "name": "Total Access Urgent Care",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": null,
+   "area_m2": 468
+  },
+  {
+   "key": "w533901510",
+   "name": "Chicken 7",
+   "result": "levels",
+   "lidar_m": 3.0,
+   "osm_m": null,
+   "area_m2": 127
+  }
+ ]
+}

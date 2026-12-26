@@ -1,0 +1,79 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 5061145,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  0,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.56,
+  "contrast_after_m": 4.82
+ },
+ "counts": {
+  "levels": 24,
+  "absent": 2,
+  "surface": 126
+ },
+ "cells": [
+  "7712_-14108",
+  "7712_-14109"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w250172967",
+   "name": "Walgreens",
+   "result": "levels",
+   "lidar_m": 10.9,
+   "osm_m": null,
+   "area_m2": 1850
+  },
+  {
+   "key": "w394753687",
+   "name": "First Bank",
+   "result": "surface",
+   "lidar_m": 10.5,
+   "osm_m": null,
+   "area_m2": 332
+  },
+  {
+   "key": "w394754407",
+   "name": "Mirsada's Hair Salon",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 106
+  },
+  {
+   "key": "w250192610",
+   "name": "CVS Pharmacy",
+   "result": "levels",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 1188
+  },
+  {
+   "key": "w394754408",
+   "name": "Never Fade Tattoo Studio",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 173
+  }
+ ]
+}

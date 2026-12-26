@@ -1,0 +1,9 @@
+{
+  "claim": "Building heights and roof shapes are measured: first-return lidar surface minus nearby ground returns, inside OpenStreetMap footprints.",
+  "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/ept.json",
+  "locator": "Point cloud USGS_LPC_MO_StLouis_2017_LAS_2018; per-building results in data/derived/lidar/, method in scripts/lidar.py",
+  "credit": "U.S. Geological Survey, 3D Elevation Program",
+  "date_checked": "2026-12-25",
+  "used_in": "viewer/geometry.js",
+  "status": "checked"
+}

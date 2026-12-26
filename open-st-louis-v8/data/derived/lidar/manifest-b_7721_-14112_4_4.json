@@ -1,0 +1,613 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 26397569,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.18,
+  "contrast_after_m": 4.51
+ },
+ "counts": {
+  "levels": 466,
+  "surface": 1679,
+  "absent": 4
+ },
+ "cells": [
+  "7721_-14109",
+  "7721_-14110",
+  "7721_-14111",
+  "7721_-14112",
+  "7722_-14109",
+  "7722_-14110",
+  "7722_-14111",
+  "7722_-14112",
+  "7723_-14109",
+  "7723_-14110",
+  "7723_-14111",
+  "7723_-14112",
+  "7724_-14109",
+  "7724_-14110",
+  "7724_-14111",
+  "7724_-14112"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w374709007",
+   "name": "Immaculate Conception Catholic Church",
+   "result": "surface",
+   "lidar_m": 29.9,
+   "osm_m": null,
+   "area_m2": 630
+  },
+  {
+   "key": "w627473757",
+   "name": "Epiphany of Our Lord Catholic Church",
+   "result": "surface",
+   "lidar_m": 20.3,
+   "osm_m": null,
+   "area_m2": 876
+  },
+  {
+   "key": "w628103887",
+   "name": "Wilkinson Early Childhood Center at Roe",
+   "result": "surface",
+   "lidar_m": 19.5,
+   "osm_m": null,
+   "area_m2": 1548
+  },
+  {
+   "key": "w855224895",
+   "name": "St. Michael's Temple Church",
+   "result": "levels",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 1378
+  },
+  {
+   "key": "w1361739653",
+   "name": "Wilkinson Lofts",
+   "result": "surface",
+   "lidar_m": 16.5,
+   "osm_m": null,
+   "area_m2": 1369
+  },
+  {
+   "key": "w374709001",
+   "name": "Maplewood United Church of Christ",
+   "result": "surface",
+   "lidar_m": 14.6,
+   "osm_m": null,
+   "area_m2": 753
+  },
+  {
+   "key": "w977067216",
+   "name": "Abbott EMS",
+   "result": "surface",
+   "lidar_m": 14.3,
+   "osm_m": null,
+   "area_m2": 2339
+  },
+  {
+   "key": "w855227199",
+   "name": "Metro Electric Supply",
+   "result": "levels",
+   "lidar_m": 13.4,
+   "osm_m": null,
+   "area_m2": 903
+  },
+  {
+   "key": "w1485424583",
+   "name": "Southwest Baptist Church",
+   "result": "levels",
+   "lidar_m": 13.3,
+   "osm_m": null,
+   "area_m2": 1893
+  },
+  {
+   "key": "w628103900",
+   "name": "Immanuel United Methodist Church",
+   "result": "surface",
+   "lidar_m": 13.3,
+   "osm_m": null,
+   "area_m2": 608
+  },
+  {
+   "key": "w1459874199",
+   "name": "Maplewood Bible Chapel",
+   "result": "surface",
+   "lidar_m": 11.4,
+   "osm_m": null,
+   "area_m2": 294
+  },
+  {
+   "key": "w664691560",
+   "name": "Maplewood Richmond Heights Elementary School",
+   "result": "surface",
+   "lidar_m": 11.2,
+   "osm_m": null,
+   "area_m2": 4141
+  },
+  {
+   "key": "w374709008",
+   "name": "Maplewood Baptist Church",
+   "result": "levels",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 834
+  },
+  {
+   "key": "w381171327",
+   "name": "Restaurant Depot",
+   "result": "levels",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 5146
+  },
+  {
+   "key": "w375028519",
+   "name": "Acero",
+   "result": "levels",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 225
+  },
+  {
+   "key": "w374781056",
+   "name": "Schaflay Bottleworks",
+   "result": "levels",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 3335
+  },
+  {
+   "key": "w374781055",
+   "name": "Foundation Grounds",
+   "result": "levels",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 141
+  },
+  {
+   "key": "w855219583",
+   "name": "Carquest",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 883
+  },
+  {
+   "key": "w627473801",
+   "name": "Killer Vinatage",
+   "result": "levels",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 174
+  },
+  {
+   "key": "w628103884",
+   "name": "Prince of Peace Pentecostal Church",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 795
+  },
+  {
+   "key": "w382598365",
+   "name": "The Cakery",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 213
+  },
+  {
+   "key": "w855226920",
+   "name": "N-K Scratch Pads Inc",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 1004
+  },
+  {
+   "key": "w1361739654",
+   "name": "Missouri Jobs With Justice",
+   "result": "levels",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 549
+  },
+  {
+   "key": "w1272064451",
+   "name": "AGC of Missouri",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 550
+  },
+  {
+   "key": "w375028525",
+   "name": "EBG Auto Body",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 1571
+  },
+  {
+   "key": "w1459874206",
+   "name": "Landscape St. Louis",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 171
+  },
+  {
+   "key": "w374781113",
+   "name": "Southwest Diner",
+   "result": "levels",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 200
+  },
+  {
+   "key": "w374709002",
+   "name": "Flying Tiger Motorcycles",
+   "result": "surface",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 982
+  },
+  {
+   "key": "w1382668773",
+   "name": "Robin Restaurant",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 126
+  },
+  {
+   "key": "w374709003",
+   "name": "Maplewood Post Office",
+   "result": "levels",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 428
+  },
+  {
+   "key": "w375028527",
+   "name": "O'Reilly Auto Parts",
+   "result": "levels",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 1917
+  },
+  {
+   "key": "w381171329",
+   "name": "St. Louis Public Library- Marketplace Branch",
+   "result": "levels",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 507
+  },
+  {
+   "key": "w627473791",
+   "name": "City Sewing Room",
+   "result": "surface",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 249
+  },
+  {
+   "key": "w628103830",
+   "name": "Root 66 Dispensary",
+   "result": "surface",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 211
+  },
+  {
+   "key": "w374781054",
+   "name": "Kakao",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 215
+  },
+  {
+   "key": "w1459874200",
+   "name": "Public Storage",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 3794
+  },
+  {
+   "key": "w605725409",
+   "name": "Pint Size Bakery & Coffee",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 167
+  },
+  {
+   "key": "w855221499",
+   "name": "Billy Goat Chip Co",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 368
+  },
+  {
+   "key": "w855223524",
+   "name": "Pete Rizos Auto Repair",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 239
+  },
+  {
+   "key": "w1459874207",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 151
+  },
+  {
+   "key": "w375028518",
+   "name": "Zee Bee Market",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 166
+  },
+  {
+   "key": "w375029923",
+   "name": "Amoco",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 310
+  },
+  {
+   "key": "r20263189.1",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 131
+  },
+  {
+   "key": "w375029922",
+   "name": "Mike Piazza Automotive",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 145
+  },
+  {
+   "key": "w605725429",
+   "name": "Sherwin-Williams",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 837
+  },
+  {
+   "key": "r20263189.0",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 115
+  },
+  {
+   "key": "w381171328",
+   "name": "Tech Electronics",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 865
+  },
+  {
+   "key": "w627473798",
+   "name": "Franklin Specialist-Nissan",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 209
+  },
+  {
+   "key": "w855228021",
+   "name": "Hoppy's Self Service",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 1079
+  },
+  {
+   "key": "w627473827",
+   "name": "Pizza-A-Go-Go",
+   "result": "surface",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 135
+  },
+  {
+   "key": "w375029924",
+   "name": "7-Eleven",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 271
+  },
+  {
+   "key": "w627473810",
+   "name": "Reno's Barber Shop",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 197
+  },
+  {
+   "key": "w627473805",
+   "name": "Babe's",
+   "result": "surface",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 172
+  },
+  {
+   "key": "w375028524",
+   "name": "Michael's Bar and Grill",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 328
+  },
+  {
+   "key": "w375028526",
+   "name": "Phillips 66 - Express Stop",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 378
+  },
+  {
+   "key": "w381171334",
+   "name": "Garden Oasis",
+   "result": "surface",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 165
+  },
+  {
+   "key": "w855226454",
+   "name": "Midwest Autoplex",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 195
+  },
+  {
+   "key": "w605725418",
+   "name": "LoRusso's Cucina",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 559
+  },
+  {
+   "key": "w855227665",
+   "name": "Henschel Sales",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 1573
+  },
+  {
+   "key": "w627473804",
+   "name": "Wittich Upholstery, Inc.",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 248
+  },
+  {
+   "key": "w605725404",
+   "name": "Brazie's Ristorante",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 351
+  },
+  {
+   "key": "w375028520",
+   "name": "Mystic Valley",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 193
+  },
+  {
+   "key": "w374781091",
+   "name": "Splish Splash Car Wash",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 334
+  },
+  {
+   "key": "w381171326",
+   "name": "Colombo's Tavern",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 301
+  },
+  {
+   "key": "w855221312",
+   "name": "Need A Uniform",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 829
+  },
+  {
+   "key": "w375028522",
+   "name": "Domino's",
+   "result": "levels",
+   "lidar_m": 3.6,
+   "osm_m": null,
+   "area_m2": 135
+  },
+  {
+   "key": "w375028528",
+   "name": "Mac HQ",
+   "result": "levels",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 538
+  },
+  {
+   "key": "w627473818",
+   "name": "Vinnie's Italian Beef & Gyros",
+   "result": "levels",
+   "lidar_m": 3.3,
+   "osm_m": null,
+   "area_m2": 84
+  },
+  {
+   "key": "w375028523",
+   "name": "Subway",
+   "result": "levels",
+   "lidar_m": 3.0,
+   "osm_m": null,
+   "area_m2": 301
+  },
+  {
+   "key": "w375028521",
+   "name": "Metro by T-Mobile",
+   "result": "levels",
+   "lidar_m": 2.9,
+   "osm_m": null,
+   "area_m2": 122
+  }
+ ]
+}

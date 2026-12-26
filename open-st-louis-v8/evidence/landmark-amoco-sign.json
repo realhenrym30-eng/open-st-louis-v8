@@ -1,0 +1,10 @@
+{
+  "claim": "The big sign is about 40 ft tall and 60 ft wide, on tall legs over the station. Position and outline: OpenStreetMap. Height: 2017 USGS lidar where it could see the roof.",
+  "url": "https://www.ksdk.com",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "ksdk.com",
+  "drawn_by_hand": "The sign board is an original design, not the company sign. Legs, pumps, canopy edges, price board and lights.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/parks.js",
+  "status": "needs checking"
+}

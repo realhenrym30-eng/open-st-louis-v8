@@ -1,0 +1,741 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 23078013,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.35,
+  "contrast_after_m": 4.86
+ },
+ "counts": {
+  "surface": 2981,
+  "levels": 3312,
+  "absent": 55
+ },
+ "cells": [
+  "7716_-14100",
+  "7716_-14101",
+  "7716_-14102",
+  "7716_-14103",
+  "7717_-14100",
+  "7717_-14101",
+  "7717_-14102",
+  "7717_-14103",
+  "7718_-14100",
+  "7718_-14101",
+  "7718_-14102",
+  "7718_-14103",
+  "7719_-14100",
+  "7719_-14101",
+  "7719_-14102",
+  "7719_-14103"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w534330731",
+   "name": "Saint Anthony of Padua Catholic Church",
+   "result": "surface",
+   "lidar_m": 37.7,
+   "osm_m": null,
+   "area_m2": 2081
+  },
+  {
+   "key": "w584699475",
+   "name": "Saint Pius V Catholic Church",
+   "result": "surface",
+   "lidar_m": 32.4,
+   "osm_m": null,
+   "area_m2": 925
+  },
+  {
+   "key": "r13396371.1",
+   "name": "Resurrection of Our Lord Catholic Church",
+   "result": "surface",
+   "lidar_m": 29.8,
+   "osm_m": null,
+   "area_m2": 1960
+  },
+  {
+   "key": "w619909159",
+   "name": "Saint Paul United Church of Christ",
+   "result": "surface",
+   "lidar_m": 21.5,
+   "osm_m": null,
+   "area_m2": 966
+  },
+  {
+   "key": "w618967382",
+   "name": "Froebel Literacy Academy",
+   "result": "surface",
+   "lidar_m": 21.0,
+   "osm_m": null,
+   "area_m2": 2668
+  },
+  {
+   "key": "w619909170",
+   "name": "Fanning School",
+   "result": "surface",
+   "lidar_m": 19.4,
+   "osm_m": null,
+   "area_m2": 2833
+  },
+  {
+   "key": "w619101025",
+   "name": "Metropolitan Christian Worship Center",
+   "result": "surface",
+   "lidar_m": 17.9,
+   "osm_m": null,
+   "area_m2": 945
+  },
+  {
+   "key": "w776734249",
+   "name": "Resurrection School",
+   "result": "surface",
+   "lidar_m": 16.5,
+   "osm_m": null,
+   "area_m2": 1101
+  },
+  {
+   "key": "w619909171",
+   "name": "The Sanctuary",
+   "result": "surface",
+   "lidar_m": 15.9,
+   "osm_m": null,
+   "area_m2": 604
+  },
+  {
+   "key": "w621635718",
+   "name": "Chapel for the Exceptional",
+   "result": "surface",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 726
+  },
+  {
+   "key": "w187115662",
+   "name": "Friendly's Bar & Grill",
+   "result": "levels",
+   "lidar_m": 15.0,
+   "osm_m": null,
+   "area_m2": 572
+  },
+  {
+   "key": "w619909173",
+   "name": "New City Fellowship South City",
+   "result": "levels",
+   "lidar_m": 13.9,
+   "osm_m": null,
+   "area_m2": 645
+  },
+  {
+   "key": "w618110308",
+   "name": "Last Days Apostolic Church",
+   "result": "surface",
+   "lidar_m": 13.3,
+   "osm_m": null,
+   "area_m2": 504
+  },
+  {
+   "key": "w619101005",
+   "name": "The Sevilla Court",
+   "result": "surface",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 1434
+  },
+  {
+   "key": "w618401738",
+   "name": "St. Louis Fire Department Engine House No. 32",
+   "result": "surface",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 357
+  },
+  {
+   "key": "w618967405",
+   "name": "Marquette Park Recreation Center",
+   "result": "surface",
+   "lidar_m": 10.6,
+   "osm_m": null,
+   "area_m2": 1883
+  },
+  {
+   "key": "w139761155",
+   "name": "Aldi",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 6183
+  },
+  {
+   "key": "w619100998",
+   "name": "Grand South Senior Apartments",
+   "result": "levels",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 2363
+  },
+  {
+   "key": "w584699476",
+   "name": "St. Louis Public Library-Carpenter Branch",
+   "result": "surface",
+   "lidar_m": 9.1,
+   "osm_m": null,
+   "area_m2": 1478
+  },
+  {
+   "key": "w582061781",
+   "name": "node.0",
+   "result": "levels",
+   "lidar_m": 8.9,
+   "osm_m": null,
+   "area_m2": 175
+  },
+  {
+   "key": "w626796471",
+   "name": "Pho Grand Vietnamese Restaurant",
+   "result": "levels",
+   "lidar_m": 8.5,
+   "osm_m": null,
+   "area_m2": 120
+  },
+  {
+   "key": "w1057742093",
+   "name": "Extra Space Storage",
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 11775
+  },
+  {
+   "key": "w619116870",
+   "name": "Flora Building",
+   "result": "levels",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 441
+  },
+  {
+   "key": "w1029055943",
+   "name": "Preferred Family Healthcare",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 2421
+  },
+  {
+   "key": "w1030439437",
+   "name": "Christian Friends of New Americans Peace Center",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 263
+  },
+  {
+   "key": "w626565825",
+   "name": "South Side Chiropractic & Acupuncture",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 145
+  },
+  {
+   "key": "w187114348",
+   "name": "Schnucks",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 6653
+  },
+  {
+   "key": "w619101009",
+   "name": "Paint Supply",
+   "result": "levels",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 396
+  },
+  {
+   "key": "w1192528899",
+   "name": "Rodd Christian Church",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 308
+  },
+  {
+   "key": "w978801973",
+   "name": "Good Dog Enrichment & Training",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 196
+  },
+  {
+   "key": "w761810014",
+   "name": "PNC Bank",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 1121
+  },
+  {
+   "key": "w1030451715",
+   "name": "Gurung Bazaar",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 385
+  },
+  {
+   "key": "w1028122724",
+   "name": "Meramec Tavern",
+   "result": "levels",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 161
+  },
+  {
+   "key": "w532649488",
+   "name": "Full Life Apostolic Temple",
+   "result": "surface",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 258
+  },
+  {
+   "key": "w1028104725",
+   "name": "Dragon's Place",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 246
+  },
+  {
+   "key": "w534328037",
+   "name": "Habitat for Humanity ReStore",
+   "result": "levels",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 4574
+  },
+  {
+   "key": "w40940211",
+   "name": "Gravois Park Pavilion",
+   "result": "surface",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 125
+  },
+  {
+   "key": "w626565818",
+   "name": "Southside Fish and Chicken Grill",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 176
+  },
+  {
+   "key": "w187115663",
+   "name": "Lunas Beauty & Hair",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 1294
+  },
+  {
+   "key": "w619116864",
+   "name": "Midwest BankCentre",
+   "result": "surface",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 474
+  },
+  {
+   "key": "w621643753",
+   "name": "AutoZone",
+   "result": "levels",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 810
+  },
+  {
+   "key": "r13396371.0",
+   "name": "Resurrection of Our Lord Catholic Church",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 13
+  },
+  {
+   "key": "w622177777",
+   "name": "The Rock Success Center",
+   "result": "levels",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 397
+  },
+  {
+   "key": "w532961310",
+   "name": "Taco Bell",
+   "result": "surface",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 150
+  },
+  {
+   "key": "w538882395",
+   "name": "Chippewa Animal Hospital",
+   "result": "surface",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 215
+  },
+  {
+   "key": "w532961311",
+   "name": "White Castle",
+   "result": "surface",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 172
+  },
+  {
+   "key": "w1086560790",
+   "name": "Speedie Gas",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 124
+  },
+  {
+   "key": "w998317544",
+   "name": "Dedicated Senior Medical Facility",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 1479
+  },
+  {
+   "key": "w998317545",
+   "name": "Paradise Beauty",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 558
+  },
+  {
+   "key": "w571099838",
+   "name": "Gas Mart",
+   "result": "surface",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 105
+  },
+  {
+   "key": "w571099839",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 217
+  },
+  {
+   "key": "w386467450",
+   "name": "Sherwin-Williams",
+   "result": "surface",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 545
+  },
+  {
+   "key": "w1057739650",
+   "name": "QuikTrip",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 593
+  },
+  {
+   "key": "w435240012",
+   "name": "Niebling Auto Body",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 857
+  },
+  {
+   "key": "w1116461153",
+   "name": "SAAZ Gas",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 239
+  },
+  {
+   "key": "w619101010",
+   "name": "Sam\u2019s Southern Eatery",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 310
+  },
+  {
+   "key": "w621635704",
+   "name": "Rent-A-Center",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 477
+  },
+  {
+   "key": "w1031824529",
+   "name": "Root 66",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 306
+  },
+  {
+   "key": "w1029053850",
+   "name": "Grbic",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 2241
+  },
+  {
+   "key": "w626817294",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 272
+  },
+  {
+   "key": "w619101008",
+   "name": "KFC",
+   "result": "surface",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 216
+  },
+  {
+   "key": "w621635699",
+   "name": "Missouri State Tires",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 284
+  },
+  {
+   "key": "w1034819428",
+   "name": "Grand Grill",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 278
+  },
+  {
+   "key": "w139761158",
+   "name": "Wendy's",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 324
+  },
+  {
+   "key": "w584693290",
+   "name": "Grand BP Gasmart",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 135
+  },
+  {
+   "key": "w242781982",
+   "name": "Don's Muffler Shop #1",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 84
+  },
+  {
+   "key": "w435240037",
+   "name": "QuikTrip",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 452
+  },
+  {
+   "key": "w697453911",
+   "name": "Elicia's Pizza",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 149
+  },
+  {
+   "key": "w619116909",
+   "name": "The Village Too!",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 312
+  },
+  {
+   "key": "w619100997",
+   "name": "Sit Sleep Furniture & Mattress",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 1440
+  },
+  {
+   "key": "w619100993",
+   "name": "Busey Bank",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 327
+  },
+  {
+   "key": "w1161522016",
+   "name": "Courtesy Coin Laundry",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 285
+  },
+  {
+   "key": "w139761157",
+   "name": "U.S. Bank",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 452
+  },
+  {
+   "key": "w1030451717",
+   "name": "East Africa Grocery",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 134
+  },
+  {
+   "key": "w1560208750",
+   "name": "Arizona Auto Sales",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 211
+  },
+  {
+   "key": "w1029684384",
+   "name": "Hunters Appliances",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 125
+  },
+  {
+   "key": "w435240039",
+   "name": "Niebling Auto Body",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 591
+  },
+  {
+   "key": "w1030414808",
+   "name": "Tami Nails & Eyelashes",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 322
+  },
+  {
+   "key": "w1029684422",
+   "name": "R & M Laundry",
+   "result": "levels",
+   "lidar_m": 3.6,
+   "osm_m": null,
+   "area_m2": 339
+  },
+  {
+   "key": "w626817292",
+   "name": "The Buttery",
+   "result": "levels",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 112
+  },
+  {
+   "key": "w519731887",
+   "name": "Ted Drewes",
+   "result": "levels",
+   "lidar_m": 3.4,
+   "osm_m": null,
+   "area_m2": 117
+  },
+  {
+   "key": "w622177806",
+   "name": "H & M Fish and Chicken",
+   "result": "levels",
+   "lidar_m": 3.0,
+   "osm_m": null,
+   "area_m2": 81
+  },
+  {
+   "key": "w1571172708",
+   "name": "Speedy Gas",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 146
+  },
+  {
+   "key": "w1029684423",
+   "name": "Burger King",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 306
+  },
+  {
+   "key": "w1030451710",
+   "name": "Family Dollar",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 864
+  },
+  {
+   "key": "w1582870498",
+   "name": "FamilyCare Health Centers",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2050
+  }
+ ]
+}

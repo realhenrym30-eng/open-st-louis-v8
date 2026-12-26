@@ -1,0 +1,471 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 56571207,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 5.15,
+  "contrast_after_m": 5.35
+ },
+ "counts": {
+  "surface": 1730,
+  "levels": 711,
+  "absent": 19
+ },
+ "cells": [
+  "7738_-14096",
+  "7738_-14097",
+  "7738_-14098",
+  "7738_-14099",
+  "7738_-14100",
+  "7738_-14101",
+  "7738_-14102",
+  "7739_-14096",
+  "7739_-14097",
+  "7739_-14098",
+  "7739_-14099",
+  "7739_-14100",
+  "7739_-14101",
+  "7739_-14102",
+  "7740_-14096",
+  "7740_-14097",
+  "7740_-14098",
+  "7740_-14099",
+  "7740_-14100",
+  "7740_-14101",
+  "7740_-14102",
+  "7741_-14096",
+  "7741_-14097",
+  "7741_-14098",
+  "7741_-14099",
+  "7741_-14100",
+  "7741_-14101",
+  "7741_-14102",
+  "7742_-14096",
+  "7742_-14097",
+  "7742_-14098",
+  "7742_-14099",
+  "7742_-14100",
+  "7742_-14101",
+  "7742_-14102",
+  "7743_-14096",
+  "7743_-14097",
+  "7743_-14098",
+  "7743_-14099",
+  "7743_-14100",
+  "7743_-14101",
+  "7743_-14102"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w618488247",
+   "name": "Mark Twain School",
+   "result": "surface",
+   "lidar_m": 22.3,
+   "osm_m": null,
+   "area_m2": 2286
+  },
+  {
+   "key": "w631792756",
+   "name": "Jubilee World Headquarters",
+   "result": "surface",
+   "lidar_m": 21.6,
+   "osm_m": null,
+   "area_m2": 3744
+  },
+  {
+   "key": "w1018405655",
+   "name": "Circle of Light Church",
+   "result": "surface",
+   "lidar_m": 20.8,
+   "osm_m": null,
+   "area_m2": 1445
+  },
+  {
+   "key": "w632298542",
+   "name": "Baden School",
+   "result": "surface",
+   "lidar_m": 19.6,
+   "osm_m": null,
+   "area_m2": 2322
+  },
+  {
+   "key": "w618488235",
+   "name": "Walbridge Elementary School",
+   "result": "surface",
+   "lidar_m": 19.2,
+   "osm_m": null,
+   "area_m2": 1930
+  },
+  {
+   "key": "w1471085294",
+   "name": "Life Center International Church",
+   "result": "surface",
+   "lidar_m": 18.9,
+   "osm_m": null,
+   "area_m2": 1129
+  },
+  {
+   "key": "w618488265",
+   "name": "Saint Matthew Lutheran Church Missouri Synod",
+   "result": "surface",
+   "lidar_m": 17.9,
+   "osm_m": null,
+   "area_m2": 584
+  },
+  {
+   "key": "w1532794357",
+   "name": "Historic Bell Tower",
+   "result": "surface",
+   "lidar_m": 17.9,
+   "osm_m": null,
+   "area_m2": 18
+  },
+  {
+   "key": "w632272506",
+   "name": "Herzog Elementary School",
+   "result": "surface",
+   "lidar_m": 17.8,
+   "osm_m": null,
+   "area_m2": 1977
+  },
+  {
+   "key": "w1532766899",
+   "name": "Hillside Rehab and Healthcare Center",
+   "result": "levels",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 2278
+  },
+  {
+   "key": "w569825823",
+   "name": "Rebel Motors",
+   "result": "surface",
+   "lidar_m": 16.8,
+   "osm_m": null,
+   "area_m2": 215
+  },
+  {
+   "key": "w636467906",
+   "name": "New North Side Baptist Church",
+   "result": "surface",
+   "lidar_m": 16.1,
+   "osm_m": null,
+   "area_m2": 812
+  },
+  {
+   "key": "w1532766907",
+   "name": "Riverview Apartments",
+   "result": "levels",
+   "lidar_m": 14.2,
+   "osm_m": null,
+   "area_m2": 613
+  },
+  {
+   "key": "w1018405661",
+   "name": "Shrine Community Mausoleum",
+   "result": "levels",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 1972
+  },
+  {
+   "key": "w1532766902",
+   "name": "New Jerusalem Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 12.9,
+   "osm_m": null,
+   "area_m2": 798
+  },
+  {
+   "key": "w1532794341",
+   "name": "All Saints Community Mausoleum",
+   "result": "surface",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 433
+  },
+  {
+   "key": "w700780810",
+   "name": "St. Louis Fire Department Engine House No. 27",
+   "result": "surface",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 364
+  },
+  {
+   "key": "w1532794358",
+   "name": "Kern Mausoleum",
+   "result": "surface",
+   "lidar_m": 11.3,
+   "osm_m": null,
+   "area_m2": 74
+  },
+  {
+   "key": "w618488239",
+   "name": "The Messiah's Tabernacle",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 581
+  },
+  {
+   "key": "w570019469",
+   "name": "St. Louis Fire Department Engine House No. 12",
+   "result": "levels",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 252
+  },
+  {
+   "key": "w569825860",
+   "name": "St. Louis Fire Department Engine House No. 33",
+   "result": "levels",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 258
+  },
+  {
+   "key": "w1532794330",
+   "name": "Administration Building",
+   "result": "surface",
+   "lidar_m": 9.2,
+   "osm_m": null,
+   "area_m2": 258
+  },
+  {
+   "key": "w569825876",
+   "name": "Smart Start Learning Acadamy",
+   "result": "surface",
+   "lidar_m": 9.2,
+   "osm_m": null,
+   "area_m2": 234
+  },
+  {
+   "key": "w1559230296",
+   "name": "Hotchkiss Chapel Columbarium",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 281
+  },
+  {
+   "key": "w1559230295",
+   "name": "Adolphus Bush-Brewer Gothic Chapel",
+   "result": "surface",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 43
+  },
+  {
+   "key": "w569825880",
+   "name": "Yours Market",
+   "result": "surface",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 585
+  },
+  {
+   "key": "w631792749",
+   "name": "El-Bethel Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 379
+  },
+  {
+   "key": "w618488242",
+   "name": "El Bethel Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 402
+  },
+  {
+   "key": "w386461047",
+   "name": "Muhammad Mosque",
+   "result": "surface",
+   "lidar_m": 7.5,
+   "osm_m": null,
+   "area_m2": 824
+  },
+  {
+   "key": "w1528852862",
+   "name": "Lily of the Valley Missonary Baptist Church",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 285
+  },
+  {
+   "key": "w1532794268",
+   "name": "Maintenance Buildings",
+   "result": "surface",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 1503
+  },
+  {
+   "key": "w1532794372",
+   "name": "Biddle Mausoleum",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 45
+  },
+  {
+   "key": "w569825852",
+   "name": "Church of God at Baden",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 517
+  },
+  {
+   "key": "w569825821",
+   "name": "Veasley's Tender Loving Care Development Center",
+   "result": "levels",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 159
+  },
+  {
+   "key": "w569825845",
+   "name": "Dumas Bi-Lingual Child Development Center",
+   "result": "surface",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 221
+  },
+  {
+   "key": "w636467919",
+   "name": "Holy Center Church of God in Christ",
+   "result": "surface",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 231
+  },
+  {
+   "key": "w1559230294",
+   "name": "hn Mitchell-Steamboat/Railroad Magnate",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 19
+  },
+  {
+   "key": "w618488267",
+   "name": "Ephesus Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 214
+  },
+  {
+   "key": "w628247728",
+   "name": "Family Dollar",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 943
+  },
+  {
+   "key": "w1409119973",
+   "name": "Walnut Park Library",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 997
+  },
+  {
+   "key": "w1409119637",
+   "name": "Baden Library",
+   "result": "levels",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 549
+  },
+  {
+   "key": "w569825878",
+   "name": "Greater St. Luke Baptist Church",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 697
+  },
+  {
+   "key": "w1532766931",
+   "name": "Family of God Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 196
+  },
+  {
+   "key": "w1559230297",
+   "name": "Bennet-Gothic Marble Canopy",
+   "result": "surface",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 21
+  },
+  {
+   "key": "w569825892",
+   "name": "Miss Patt's Daycare",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 454
+  },
+  {
+   "key": "w569805870",
+   "name": "All 100% Auto Sales",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 102
+  },
+  {
+   "key": "w569805888",
+   "name": "Lonnie's Auto Body",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 262
+  },
+  {
+   "key": "w569825846",
+   "name": "Victory Temple Church of God",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 322
+  },
+  {
+   "key": "w1532794301",
+   "name": "Lucas-Hunt Mausoleum",
+   "result": "surface",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 36
+  }
+ ]
+}

@@ -1,0 +1,601 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 42181394,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 5.07,
+  "contrast_after_m": 5.27
+ },
+ "counts": {
+  "levels": 2260,
+  "surface": 2992,
+  "absent": 32
+ },
+ "cells": [
+  "7734_-14100",
+  "7734_-14101",
+  "7734_-14102",
+  "7734_-14103",
+  "7734_-14104",
+  "7734_-14105",
+  "7734_-14106",
+  "7735_-14100",
+  "7735_-14101",
+  "7735_-14102",
+  "7735_-14103",
+  "7735_-14104",
+  "7735_-14105",
+  "7735_-14106",
+  "7736_-14100",
+  "7736_-14101",
+  "7736_-14102",
+  "7736_-14103",
+  "7736_-14104",
+  "7736_-14105",
+  "7736_-14106",
+  "7737_-14100",
+  "7737_-14101",
+  "7737_-14102",
+  "7737_-14103",
+  "7737_-14104",
+  "7737_-14105",
+  "7737_-14106",
+  "7738_-14100",
+  "7738_-14101",
+  "7738_-14102",
+  "7738_-14103",
+  "7738_-14104",
+  "7738_-14105",
+  "7738_-14106"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w1470898188",
+   "name": null,
+   "result": "levels",
+   "lidar_m": 15.2,
+   "osm_m": 6.0,
+   "area_m2": 5571
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "w619707671",
+   "name": "Saint Elizabeth, Mother of John the Baptist Catholic Church",
+   "result": "surface",
+   "lidar_m": 31.9,
+   "osm_m": null,
+   "area_m2": 935
+  },
+  {
+   "key": "w618488256",
+   "name": "North City Church of Christ",
+   "result": "surface",
+   "lidar_m": 26.9,
+   "osm_m": null,
+   "area_m2": 1148
+  },
+  {
+   "key": "w618488247",
+   "name": "Mark Twain School",
+   "result": "surface",
+   "lidar_m": 22.3,
+   "osm_m": null,
+   "area_m2": 2286
+  },
+  {
+   "key": "w519166762",
+   "name": "Arlington Grove Apartments",
+   "result": "surface",
+   "lidar_m": 20.7,
+   "osm_m": null,
+   "area_m2": 1118
+  },
+  {
+   "key": "w619362306",
+   "name": "All Saints' Episcopal Church",
+   "result": "surface",
+   "lidar_m": 20.5,
+   "osm_m": null,
+   "area_m2": 1133
+  },
+  {
+   "key": "w619920682",
+   "name": "Pierre Laclede Elementary School",
+   "result": "surface",
+   "lidar_m": 19.8,
+   "osm_m": null,
+   "area_m2": 2536
+  },
+  {
+   "key": "w619402335",
+   "name": "Gundlach School",
+   "result": "surface",
+   "lidar_m": 19.8,
+   "osm_m": null,
+   "area_m2": 2380
+  },
+  {
+   "key": "w618488235",
+   "name": "Walbridge Elementary School",
+   "result": "surface",
+   "lidar_m": 19.2,
+   "osm_m": null,
+   "area_m2": 1930
+  },
+  {
+   "key": "w619707648",
+   "name": "New Perfect Peace Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 19.1,
+   "osm_m": null,
+   "area_m2": 481
+  },
+  {
+   "key": "w627049705",
+   "name": "Saint Louis Dream Center",
+   "result": "surface",
+   "lidar_m": 18.9,
+   "osm_m": null,
+   "area_m2": 892
+  },
+  {
+   "key": "w619917163",
+   "name": "Scullin School",
+   "result": "surface",
+   "lidar_m": 17.9,
+   "osm_m": null,
+   "area_m2": 1401
+  },
+  {
+   "key": "w615435975",
+   "name": "Ashland Elementary School",
+   "result": "surface",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 4298
+  },
+  {
+   "key": "w1526458374",
+   "name": "Moriah City of Miracles",
+   "result": "surface",
+   "lidar_m": 17.4,
+   "osm_m": null,
+   "area_m2": 772
+  },
+  {
+   "key": "w619707675",
+   "name": "Saint Louis Catholic Academy",
+   "result": "surface",
+   "lidar_m": 14.8,
+   "osm_m": null,
+   "area_m2": 1475
+  },
+  {
+   "key": "w619362336",
+   "name": "Lexington Elementary School",
+   "result": "surface",
+   "lidar_m": 14.7,
+   "osm_m": null,
+   "area_m2": 3398
+  },
+  {
+   "key": "w619931175",
+   "name": "Clayton Baptist Church",
+   "result": "surface",
+   "lidar_m": 13.8,
+   "osm_m": null,
+   "area_m2": 342
+  },
+  {
+   "key": "w619707665",
+   "name": "Saint Peter African Methodist Episcopal Church",
+   "result": "levels",
+   "lidar_m": 13.6,
+   "osm_m": null,
+   "area_m2": 974
+  },
+  {
+   "key": "w619402349",
+   "name": "Langston School",
+   "result": "levels",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 3802
+  },
+  {
+   "key": "w619402339",
+   "name": "Mount Pleasant Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 12.6,
+   "osm_m": null,
+   "area_m2": 488
+  },
+  {
+   "key": "w619362321",
+   "name": "United House of Prayer for All People",
+   "result": "surface",
+   "lidar_m": 12.6,
+   "osm_m": null,
+   "area_m2": 858
+  },
+  {
+   "key": "w619305056",
+   "name": "Kossuth Church of God in Christ",
+   "result": "surface",
+   "lidar_m": 12.6,
+   "osm_m": null,
+   "area_m2": 1583
+  },
+  {
+   "key": "w1361558163",
+   "name": "Stowe School",
+   "result": "levels",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 4071
+  },
+  {
+   "key": "w619917166",
+   "name": "City Academy",
+   "result": "surface",
+   "lidar_m": 12.1,
+   "osm_m": null,
+   "area_m2": 2571
+  },
+  {
+   "key": "w1361558166",
+   "name": "Ashland Branch",
+   "result": "surface",
+   "lidar_m": 12.0,
+   "osm_m": null,
+   "area_m2": 563
+  },
+  {
+   "key": "w619305063",
+   "name": "Latter Glory Manor",
+   "result": "surface",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 1054
+  },
+  {
+   "key": "w618488245",
+   "name": "Faith United Assembly Church",
+   "result": "surface",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 313
+  },
+  {
+   "key": "w619362308",
+   "name": "Memorial Boulevard Christian Church",
+   "result": "surface",
+   "lidar_m": 11.2,
+   "osm_m": null,
+   "area_m2": 649
+  },
+  {
+   "key": "w619931166",
+   "name": "Rock of Ages Baptist Church",
+   "result": "surface",
+   "lidar_m": 10.7,
+   "osm_m": null,
+   "area_m2": 647
+  },
+  {
+   "key": "w1363470265",
+   "name": "Northern Missionary Baptist",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 996
+  },
+  {
+   "key": "w618488239",
+   "name": "The Messiah's Tabernacle",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 581
+  },
+  {
+   "key": "w619917158",
+   "name": "St. Louis Fire Department Engine House No. 24",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 215
+  },
+  {
+   "key": "w698800379",
+   "name": "St. Louis Fire Departmen Engine House No. 26",
+   "result": "levels",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 276
+  },
+  {
+   "key": "w570019469",
+   "name": "St. Louis Fire Department Engine House No. 12",
+   "result": "levels",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 252
+  },
+  {
+   "key": "w1532794330",
+   "name": "Administration Building",
+   "result": "surface",
+   "lidar_m": 9.2,
+   "osm_m": null,
+   "area_m2": 258
+  },
+  {
+   "key": "w619362326",
+   "name": "Saint Louis Post Office",
+   "result": "levels",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 4480
+  },
+  {
+   "key": "w619362327",
+   "name": "Christ Communty Temple",
+   "result": "surface",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 1043
+  },
+  {
+   "key": "w621900011",
+   "name": "Eddie Randle & Sons Funeral Home",
+   "result": "levels",
+   "lidar_m": 8.0,
+   "osm_m": null,
+   "area_m2": 841
+  },
+  {
+   "key": "w619362310",
+   "name": "North Side Community School",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 1253
+  },
+  {
+   "key": "w1526458375",
+   "name": "St. Louis County Health Department",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 3339
+  },
+  {
+   "key": "w619402343",
+   "name": "East Union Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 551
+  },
+  {
+   "key": "w619917128",
+   "name": "Schnucks",
+   "result": "levels",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 5571
+  },
+  {
+   "key": "w618488242",
+   "name": "El Bethel Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.6,
+   "osm_m": null,
+   "area_m2": 402
+  },
+  {
+   "key": "w619402338",
+   "name": "Life of Jericho Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 767
+  },
+  {
+   "key": "w619931203",
+   "name": "Lee's Family Laundry",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 789
+  },
+  {
+   "key": "w619917131",
+   "name": "Wendy's",
+   "result": "surface",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 272
+  },
+  {
+   "key": "w386460017",
+   "name": "Baitul Hafeez Mosque",
+   "result": "levels",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 548
+  },
+  {
+   "key": "w619305069",
+   "name": "Saint Louis Public Library Julia Davis Branch",
+   "result": "levels",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 1496
+  },
+  {
+   "key": "w619402346",
+   "name": "Mount Pleasant Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 743
+  },
+  {
+   "key": "w940390404",
+   "name": "Carousel Motel",
+   "result": "surface",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 2146
+  },
+  {
+   "key": "w997532042",
+   "name": "Budget Inn",
+   "result": "surface",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 2790
+  },
+  {
+   "key": "w696269541",
+   "name": "Family Dollar",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 861
+  },
+  {
+   "key": "w628247728",
+   "name": "Family Dollar",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 943
+  },
+  {
+   "key": "w1526469771",
+   "name": "Mt Ivory Missionary Baptist",
+   "result": "surface",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 230
+  },
+  {
+   "key": "w621899947",
+   "name": "Save-A-Lot",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 1818
+  },
+  {
+   "key": "w621900031",
+   "name": "Subway",
+   "result": "surface",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 271
+  },
+  {
+   "key": "w619362331",
+   "name": "Taco Bell",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 206
+  },
+  {
+   "key": "w619920671",
+   "name": "Barrett Brothers Pavilion",
+   "result": "surface",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 130
+  },
+  {
+   "key": "w619362333",
+   "name": "McDonald's",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 557
+  },
+  {
+   "key": "w628247729",
+   "name": "Union Market",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 361
+  },
+  {
+   "key": "w619931160",
+   "name": "Niko's Grocery Grill",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 439
+  },
+  {
+   "key": "w696247278",
+   "name": "Salama Supermarket",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 438
+  },
+  {
+   "key": "w619362329",
+   "name": "Burger King",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 336
+  },
+  {
+   "key": "w1460563914",
+   "name": "The Wesley House Association",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 489
+  },
+  {
+   "key": "w621900032",
+   "name": "Rally's",
+   "result": "levels",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 89
+  },
+  {
+   "key": "w628247727",
+   "name": "Emmanuel Temple Church of God of Apostolic Faith",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 124
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim": "Tower 1: Romanesque, 1894, oval, green conical roof. Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar.",
+  "url": "https://www.stlouis-mo.gov/government/departments/planning/cultural-resources/city-landmarks/Intake-Water-Tower-1.cfm",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "stlouis-mo.gov",
+  "drawn_by_hand": "Windows, stair turret and chimney.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

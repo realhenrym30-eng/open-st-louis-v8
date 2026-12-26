@@ -1,0 +1,1 @@
+{"dataset":"USGS_LPC_MO_StLouis_2017_LAS_2018","made":"2026-12-25","made_by":"scripts/lidar.py","buildings":{"w9295600202":{"t":"levels","h":4.6,"layers":[{"top":4.6}],"fit":1.0,"g":127.55},"w9295600241":{"t":"absent","why":"no ground returns nearby"}}}

@@ -1,0 +1,77 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 9190619,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 1.99,
+  "contrast_after_m": 2.41
+ },
+ "counts": {
+  "surface": 16,
+  "levels": 5,
+  "absent": 3
+ },
+ "cells": [
+  "7753_-14089",
+  "7753_-14090",
+  "7753_-14091",
+  "7753_-14092",
+  "7754_-14089",
+  "7754_-14090",
+  "7754_-14091",
+  "7754_-14092"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w313133903",
+   "name": "Moto Mart",
+   "result": "surface",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 681
+  },
+  {
+   "key": "w313133904",
+   "name": "Moto Mart",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 563
+  },
+  {
+   "key": "w1162863686",
+   "name": "Gas Mart",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 814
+  },
+  {
+   "key": "w1341437455",
+   "name": "Mobil",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 673
+  }
+ ]
+}

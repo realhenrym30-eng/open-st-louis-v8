@@ -1,0 +1,150 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 8181569,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.7,
+  "contrast_after_m": 4.97
+ },
+ "counts": {
+  "levels": 218,
+  "surface": 306,
+  "absent": 5
+ },
+ "cells": [
+  "7710_-14100",
+  "7710_-14101",
+  "7710_-14102",
+  "7711_-14100",
+  "7711_-14101",
+  "7711_-14102",
+  "7712_-14100",
+  "7712_-14101",
+  "7712_-14102"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "r8648372.0",
+   "name": "Motherhouse of the Sisters of Saint Joseph of Carondelet",
+   "result": "surface",
+   "lidar_m": 16.6,
+   "osm_m": null,
+   "area_m2": 2657
+  },
+  {
+   "key": "w622942404",
+   "name": "Carondelet Historical Society",
+   "result": "surface",
+   "lidar_m": 14.9,
+   "osm_m": null,
+   "area_m2": 684
+  },
+  {
+   "key": "w622942366",
+   "name": "Saints Mary and Joseph Catholic Chapel",
+   "result": "surface",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 983
+  },
+  {
+   "key": "w622942403",
+   "name": "Family Healthcare Centers Carondelet",
+   "result": "levels",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 2339
+  },
+  {
+   "key": "w623644345",
+   "name": "Quinn Chapel African Methodist Episcopal Church",
+   "result": "surface",
+   "lidar_m": 11.9,
+   "osm_m": null,
+   "area_m2": 224
+  },
+  {
+   "key": "w627294643",
+   "name": "Kingsway Baptist Church",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 522
+  },
+  {
+   "key": "w622942391",
+   "name": "St. Louis Fire Department Engine House No. 23",
+   "result": "levels",
+   "lidar_m": 9.1,
+   "osm_m": null,
+   "area_m2": 247
+  },
+  {
+   "key": "w522277587",
+   "name": "Bellerive Pavilion",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 175
+  },
+  {
+   "key": "w627297344",
+   "name": "BP Shop",
+   "result": "surface",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 215
+  },
+  {
+   "key": "w627297345",
+   "name": "BP",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 144
+  },
+  {
+   "key": "w627297365",
+   "name": "Global Market & Grill 2",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 245
+  },
+  {
+   "key": "w623688465",
+   "name": "7-Eleven",
+   "result": "levels",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 238
+  },
+  {
+   "key": "w622937564",
+   "name": "Holy Family Chapel",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 936
+  }
+ ]
+}

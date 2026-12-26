@@ -1,0 +1,348 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 16472872,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.63,
+  "contrast_after_m": 4.86
+ },
+ "counts": {
+  "levels": 596,
+  "surface": 400,
+  "absent": 59
+ },
+ "cells": [
+  "7730_-14095",
+  "7730_-14096",
+  "7730_-14097",
+  "7730_-14098",
+  "7730_-14099",
+  "7730_-14100",
+  "7730_-14101"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w619542293",
+   "name": "Eastern Star Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 28.8,
+   "osm_m": null,
+   "area_m2": 1228
+  },
+  {
+   "key": "w398191438",
+   "name": "Saints Teresa and Bridget Catholic Church",
+   "result": "surface",
+   "lidar_m": 27.8,
+   "osm_m": null,
+   "area_m2": 1219
+  },
+  {
+   "key": "w696790412",
+   "name": "Archway Commons",
+   "result": "surface",
+   "lidar_m": 20.8,
+   "osm_m": null,
+   "area_m2": 1005
+  },
+  {
+   "key": "w554646163",
+   "name": "Columbia Elementary School",
+   "result": "surface",
+   "lidar_m": 20.2,
+   "osm_m": null,
+   "area_m2": 2666
+  },
+  {
+   "key": "w625949194",
+   "name": "Transformation Christian Church",
+   "result": "surface",
+   "lidar_m": 19.7,
+   "osm_m": null,
+   "area_m2": 1213
+  },
+  {
+   "key": "w542334004",
+   "name": "Lindell Bank",
+   "result": "levels",
+   "lidar_m": 17.3,
+   "osm_m": null,
+   "area_m2": 1119
+  },
+  {
+   "key": "w619601899",
+   "name": "Christ Temple Cathedral Church",
+   "result": "surface",
+   "lidar_m": 16.9,
+   "osm_m": null,
+   "area_m2": 542
+  },
+  {
+   "key": "w538607597",
+   "name": "The Griot Museum of Black History",
+   "result": "surface",
+   "lidar_m": 16.9,
+   "osm_m": null,
+   "area_m2": 714
+  },
+  {
+   "key": "w696790430",
+   "name": "Unity Community Center",
+   "result": "surface",
+   "lidar_m": 15.0,
+   "osm_m": null,
+   "area_m2": 623
+  },
+  {
+   "key": "w696790414",
+   "name": "Saint Louis Park Baptist Church",
+   "result": "surface",
+   "lidar_m": 13.8,
+   "osm_m": null,
+   "area_m2": 449
+  },
+  {
+   "key": "w538606526",
+   "name": "George B. Vashon Museum",
+   "result": "levels",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 239
+  },
+  {
+   "key": "w1460125482",
+   "name": "Polish Falcons of America",
+   "result": "levels",
+   "lidar_m": 12.2,
+   "osm_m": null,
+   "area_m2": 405
+  },
+  {
+   "key": "w696790411",
+   "name": "Abyssinian Baptist Church",
+   "result": "surface",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 311
+  },
+  {
+   "key": "w990067867",
+   "name": "Green Art Studio",
+   "result": "surface",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 190
+  },
+  {
+   "key": "w696790429",
+   "name": "Greater Bible Way Community Church",
+   "result": "surface",
+   "lidar_m": 11.2,
+   "osm_m": null,
+   "area_m2": 438
+  },
+  {
+   "key": "w997592669",
+   "name": "Vandeventer Place",
+   "result": "levels",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 1960
+  },
+  {
+   "key": "w625949202",
+   "name": "City of Refuge Christian Church",
+   "result": "surface",
+   "lidar_m": 8.0,
+   "osm_m": null,
+   "area_m2": 312
+  },
+  {
+   "key": "w619542283",
+   "name": "Mount Olive Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 583
+  },
+  {
+   "key": "w623591795",
+   "name": "Greater Rising Star Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 764
+  },
+  {
+   "key": "w619346356",
+   "name": "Wilson's Pest Control",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 279
+  },
+  {
+   "key": "w266958907",
+   "name": "Hopmann Cornice Co",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 518
+  },
+  {
+   "key": "w990526893",
+   "name": "Price Motors",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 531
+  },
+  {
+   "key": "w623591850",
+   "name": "Gospel Feast Pentecostal Church",
+   "result": "surface",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 298
+  },
+  {
+   "key": "w619601902",
+   "name": "All Saints Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 404
+  },
+  {
+   "key": "r19699270.0",
+   "name": "West Employee Gate",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 151
+  },
+  {
+   "key": "w619346386",
+   "name": "Midtown Congregation Jehovah's Witnesses",
+   "result": "surface",
+   "lidar_m": 6.3,
+   "osm_m": null,
+   "area_m2": 416
+  },
+  {
+   "key": "w623591835",
+   "name": "Newstead Congregation of Jehovah's Witnesses",
+   "result": "surface",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 564
+  },
+  {
+   "key": "w619542277",
+   "name": "West Bethel Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 238
+  },
+  {
+   "key": "r8700408.1",
+   "name": "Guest Host Motel",
+   "result": "levels",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 383
+  },
+  {
+   "key": "r8700408.0",
+   "name": "Guest Host Motel",
+   "result": "levels",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 352
+  },
+  {
+   "key": "w619542268",
+   "name": "Azariah Missionary Baptist Church",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 515
+  },
+  {
+   "key": "w623591865",
+   "name": "New Age Missionary Baptist Church",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 384
+  },
+  {
+   "key": "w567616934",
+   "name": "Crown",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 247
+  },
+  {
+   "key": "w577599029",
+   "name": "Cut Up Styles",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 344
+  },
+  {
+   "key": "r8700407.0",
+   "name": "Grand Motel",
+   "result": "levels",
+   "lidar_m": 3.1,
+   "osm_m": null,
+   "area_m2": 938
+  },
+  {
+   "key": "r8700407.1",
+   "name": "Grand Motel",
+   "result": "levels",
+   "lidar_m": 3.0,
+   "osm_m": null,
+   "area_m2": 273
+  },
+  {
+   "key": "w1427546215",
+   "name": "Inspection Facility",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 840
+  },
+  {
+   "key": "r19699270.1",
+   "name": "West Employee Gate",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 122
+  }
+ ]
+}

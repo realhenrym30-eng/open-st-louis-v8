@@ -1,0 +1,10 @@
+{
+  "claim": "Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar. The curve of the shell follows the lidar.",
+  "url": "https://www.openstreetmap.org/way/40701313",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "openstreetmap.org",
+  "drawn_by_hand": "Glass ring, ribs and entrance.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

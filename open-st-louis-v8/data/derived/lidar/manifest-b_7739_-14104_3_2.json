@@ -1,0 +1,74 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 10240125,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  0,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 5.73,
+  "contrast_after_m": 6.02
+ },
+ "counts": {
+  "levels": 82,
+  "surface": 616
+ },
+ "cells": [
+  "7739_-14103",
+  "7739_-14104",
+  "7740_-14103",
+  "7740_-14104",
+  "7741_-14103",
+  "7741_-14104"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w618488269",
+   "name": "Walnut Park School",
+   "result": "surface",
+   "lidar_m": 17.6,
+   "osm_m": null,
+   "area_m2": 2164
+  },
+  {
+   "key": "w618488270",
+   "name": "Northwest School",
+   "result": "levels",
+   "lidar_m": 14.2,
+   "osm_m": null,
+   "area_m2": 7142
+  },
+  {
+   "key": "w618488260",
+   "name": "Oak Grove Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 679
+  },
+  {
+   "key": "w618488284",
+   "name": "Greater Calvary Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 435
+  }
+ ]
+}

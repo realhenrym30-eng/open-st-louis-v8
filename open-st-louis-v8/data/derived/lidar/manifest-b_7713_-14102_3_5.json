@@ -1,0 +1,260 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 17917283,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 3.98,
+  "contrast_after_m": 4.58
+ },
+ "counts": {
+  "surface": 1292,
+  "levels": 1838,
+  "absent": 54
+ },
+ "cells": [
+  "7713_-14098",
+  "7713_-14099",
+  "7713_-14100",
+  "7713_-14101",
+  "7713_-14102",
+  "7714_-14098",
+  "7714_-14099",
+  "7714_-14100",
+  "7714_-14101",
+  "7714_-14102",
+  "7715_-14098",
+  "7715_-14099",
+  "7715_-14100",
+  "7715_-14101",
+  "7715_-14102"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w619101041",
+   "name": "Chapel View Apartments",
+   "result": "levels",
+   "lidar_m": 30.0,
+   "osm_m": null,
+   "area_m2": 650
+  },
+  {
+   "key": "w627287810",
+   "name": "Saint Cecilia Catholic Church",
+   "result": "surface",
+   "lidar_m": 28.9,
+   "osm_m": null,
+   "area_m2": 1215
+  },
+  {
+   "key": "w149541480",
+   "name": "Cleveland School",
+   "result": "surface",
+   "lidar_m": 25.0,
+   "osm_m": null,
+   "area_m2": 7932
+  },
+  {
+   "key": "w521933349",
+   "name": "Scruggs School",
+   "result": "surface",
+   "lidar_m": 23.9,
+   "osm_m": null,
+   "area_m2": 2420
+  },
+  {
+   "key": "w619101042",
+   "name": "South City Academy",
+   "result": "levels",
+   "lidar_m": 18.2,
+   "osm_m": null,
+   "area_m2": 2582
+  },
+  {
+   "key": "w618967396",
+   "name": "Meremec Elementary School",
+   "result": "surface",
+   "lidar_m": 18.0,
+   "osm_m": null,
+   "area_m2": 1790
+  },
+  {
+   "key": "w1245773690",
+   "name": "Mt Pleasant School Apartments",
+   "result": "levels",
+   "lidar_m": 17.7,
+   "osm_m": null,
+   "area_m2": 1006
+  },
+  {
+   "key": "w627294631",
+   "name": "New Covenant Methodist Church",
+   "result": "surface",
+   "lidar_m": 15.6,
+   "osm_m": null,
+   "area_m2": 462
+  },
+  {
+   "key": "r8649103.0",
+   "name": "Saint Mary's High School",
+   "result": "surface",
+   "lidar_m": 12.9,
+   "osm_m": null,
+   "area_m2": 5818
+  },
+  {
+   "key": "w627287812",
+   "name": "Saint Cecilia's School",
+   "result": "levels",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 1401
+  },
+  {
+   "key": "w1202517024",
+   "name": "Virginia Theater Building",
+   "result": "levels",
+   "lidar_m": 12.4,
+   "osm_m": null,
+   "area_m2": 640
+  },
+  {
+   "key": "w627297466",
+   "name": "Supermarket Merchandising Inc",
+   "result": "surface",
+   "lidar_m": 11.1,
+   "osm_m": null,
+   "area_m2": 5698
+  },
+  {
+   "key": "w998023731",
+   "name": "Saint Luke's Evangelical Lutheran Church",
+   "result": "levels",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 1057
+  },
+  {
+   "key": "w619101033",
+   "name": "Confluence Academy South City Campus",
+   "result": "levels",
+   "lidar_m": 9.7,
+   "osm_m": null,
+   "area_m2": 1068
+  },
+  {
+   "key": "w917203496",
+   "name": "Riverton Homes Condominiums",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 1444
+  },
+  {
+   "key": "w700780123",
+   "name": "St. Louis Fire Department Engine House No. 4",
+   "result": "levels",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 283
+  },
+  {
+   "key": "w1271586113",
+   "name": "The Haunt",
+   "result": "levels",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 180
+  },
+  {
+   "key": "w618967402",
+   "name": "Minniewood Park Pavilion",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 206
+  },
+  {
+   "key": "w1207052539",
+   "name": "Missouri Department of Transportation Maintenance Building",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 745
+  },
+  {
+   "key": "w1217642325",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 177
+  },
+  {
+   "key": "w619116916",
+   "name": "Maryville Gardens Post Office",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 1511
+  },
+  {
+   "key": "w624581219",
+   "name": "O'Reilly Auto Parts",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 676
+  },
+  {
+   "key": "w1092717574",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 155
+  },
+  {
+   "key": "w998023738",
+   "name": "New Journey Baptist Church",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 319
+  },
+  {
+   "key": "w1207052536",
+   "name": "Stella Environmental Services",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 478
+  },
+  {
+   "key": "w1092717577",
+   "name": "Good Trip",
+   "result": "levels",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 78
+  }
+ ]
+}

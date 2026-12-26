@@ -1,0 +1,1 @@
+{"dataset":"USGS_LPC_MO_StLouis_2017_LAS_2018","made_by":"scripts/lidar.py find_buildings()","elements":[{"type":"way","id":9607100231,"tags":{"building":"yes","found":"lidar"},"geometry":[[38.5696603,-90.2319414],[38.5697754,-90.2321887],[38.5697977,-90.2322114],[38.5698279,-90.2321863],[38.5697105,-90.2319134],[38.5696603,-90.2319414]]}]}

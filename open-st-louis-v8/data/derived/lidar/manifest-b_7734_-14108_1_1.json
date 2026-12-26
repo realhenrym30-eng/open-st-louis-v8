@@ -1,0 +1,62 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 2770405,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.14,
+  "contrast_after_m": 4.63
+ },
+ "counts": {
+  "surface": 54,
+  "levels": 44,
+  "absent": 2
+ },
+ "cells": [
+  "7734_-14108"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w621374501",
+   "name": "Saint Augustine Catholic Church",
+   "result": "surface",
+   "lidar_m": 33.5,
+   "osm_m": null,
+   "area_m2": 1107
+  },
+  {
+   "key": "w621374493",
+   "name": "Bostick Temple Church of God in Christ",
+   "result": "surface",
+   "lidar_m": 16.7,
+   "osm_m": null,
+   "area_m2": 889
+  },
+  {
+   "key": "w638062254",
+   "name": "Wellston City Hall",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 1350
+  }
+ ]
+}

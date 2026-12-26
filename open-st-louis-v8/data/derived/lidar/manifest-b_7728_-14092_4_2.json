@@ -1,0 +1,157 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 4439809,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 5.67,
+  "contrast_after_m": 5.79
+ },
+ "counts": {
+  "levels": 112,
+  "surface": 53,
+  "absent": 20
+ },
+ "cells": [
+  "7728_-14091",
+  "7728_-14092",
+  "7729_-14091",
+  "7729_-14092",
+  "7730_-14091",
+  "7730_-14092",
+  "7731_-14091",
+  "7731_-14092"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w271638272",
+   "name": "Personal Touches by Jeanetta",
+   "result": "levels",
+   "lidar_m": 16.7,
+   "osm_m": null,
+   "area_m2": 1602
+  },
+  {
+   "key": "w271638348",
+   "name": "J P Bushnell Packing Supply",
+   "result": "levels",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 717
+  },
+  {
+   "key": "w271461992",
+   "name": "Nucor Rebar Fabrication",
+   "result": "levels",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 4157
+  },
+  {
+   "key": "w271465425",
+   "name": "St. Louis Fire Department Engine House No. 9",
+   "result": "levels",
+   "lidar_m": 8.9,
+   "osm_m": null,
+   "area_m2": 407
+  },
+  {
+   "key": "w622613586",
+   "name": "S & B Candy & Toy",
+   "result": "levels",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 763
+  },
+  {
+   "key": "w271637946",
+   "name": "Derrick Soap Products",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 537
+  },
+  {
+   "key": "w622613596",
+   "name": "Med Vac Inc",
+   "result": "levels",
+   "lidar_m": 7.3,
+   "osm_m": null,
+   "area_m2": 794
+  },
+  {
+   "key": "w1339695993",
+   "name": "John Benson Electric Co",
+   "result": "levels",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 622
+  },
+  {
+   "key": "w990132284",
+   "name": "Branch Pump Station",
+   "result": "levels",
+   "lidar_m": 6.2,
+   "osm_m": null,
+   "area_m2": 85
+  },
+  {
+   "key": "w622613615",
+   "name": "A-1 Food Supply",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 831
+  },
+  {
+   "key": "w622613625",
+   "name": "C & C Seamless Guttering",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 467
+  },
+  {
+   "key": "w1421030545",
+   "name": "Chambers Pumping Station",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 81
+  },
+  {
+   "key": "w1421030552",
+   "name": "Benton Pumping Station",
+   "result": "surface",
+   "lidar_m": 3.8,
+   "osm_m": null,
+   "area_m2": 58
+  },
+  {
+   "key": "w919380759",
+   "name": "Brooklyn Pumping Station",
+   "result": "surface",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 66
+  }
+ ]
+}

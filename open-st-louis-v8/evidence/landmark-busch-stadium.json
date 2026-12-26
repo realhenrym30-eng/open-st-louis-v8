@@ -1,0 +1,10 @@
+{
+  "claim": "Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar.",
+  "url": "https://www.openstreetmap.org/relation/2511955",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "openstreetmap.org",
+  "drawn_by_hand": "Seat rows, brick arches, scoreboard, light towers and field markings.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

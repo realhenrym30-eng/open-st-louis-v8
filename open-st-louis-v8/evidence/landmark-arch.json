@@ -1,0 +1,10 @@
+{
+  "claim": "Weighted catenary, 630 ft tall and wide; triangular legs 54 ft a side at the base, 17 ft at the top. Direction from OpenStreetMap; height agrees with lidar.",
+  "url": "https://en.wikipedia.org/wiki/Gateway_Arch",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Plate seams, window slots and paving.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

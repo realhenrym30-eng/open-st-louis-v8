@@ -1,0 +1,10 @@
+{
+  "claim": "Murphy and Mackey, 1954: parabola-shaped plan. Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar.",
+  "url": "https://en.wikipedia.org/wiki/Resurrection_of_Our_Lord_Catholic_Church",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Glass wall, entry and cross.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/list-city.js",
+  "status": "needs checking"
+}

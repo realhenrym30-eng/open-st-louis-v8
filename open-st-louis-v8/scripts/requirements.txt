@@ -1,0 +1,6 @@
+# Only for scripts/lidar.py and scripts/imagery.py. The viewer and the other scripts need nothing.
+numpy
+scipy
+shapely
+Pillow
+laspy[lazrs]

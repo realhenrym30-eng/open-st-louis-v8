@@ -1,0 +1,901 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 24921245,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.82,
+  "contrast_after_m": 4.97
+ },
+ "counts": {
+  "levels": 551,
+  "surface": 990,
+  "absent": 32
+ },
+ "cells": [
+  "7727_-14093",
+  "7727_-14094",
+  "7727_-14095",
+  "7727_-14096",
+  "7727_-14097",
+  "7728_-14093",
+  "7728_-14094",
+  "7728_-14095",
+  "7728_-14096",
+  "7728_-14097",
+  "7729_-14093",
+  "7729_-14094",
+  "7729_-14095",
+  "7729_-14096",
+  "7729_-14097"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w271566946",
+   "name": null,
+   "result": "levels",
+   "lidar_m": 7.2,
+   "osm_m": 2.0,
+   "area_m2": 939
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "w541363872",
+   "name": "Shrine of St. Joseph",
+   "result": "surface",
+   "lidar_m": 38.3,
+   "osm_m": null,
+   "area_m2": 1749
+  },
+  {
+   "key": "w616024857",
+   "name": "Oakland Building",
+   "result": "surface",
+   "lidar_m": 26.6,
+   "osm_m": null,
+   "area_m2": 1027
+  },
+  {
+   "key": "r19465423.1",
+   "name": "Majestic Stove Lofts",
+   "result": "surface",
+   "lidar_m": 23.7,
+   "osm_m": null,
+   "area_m2": 1842
+  },
+  {
+   "key": "w153868687",
+   "name": "Patrick Henry Downtown Academy",
+   "result": "surface",
+   "lidar_m": 23.1,
+   "osm_m": null,
+   "area_m2": 2517
+  },
+  {
+   "key": "w151533692",
+   "name": "Webster School Senior Living",
+   "result": "levels",
+   "lidar_m": 21.7,
+   "osm_m": null,
+   "area_m2": 1836
+  },
+  {
+   "key": "w520135659",
+   "name": "Jackson School",
+   "result": "levels",
+   "lidar_m": 21.2,
+   "osm_m": null,
+   "area_m2": 1595
+  },
+  {
+   "key": "r19465423.0",
+   "name": "Majestic Stove Lofts",
+   "result": "levels",
+   "lidar_m": 20.9,
+   "osm_m": null,
+   "area_m2": 1423
+  },
+  {
+   "key": "w616029746",
+   "name": "Banneker School",
+   "result": "levels",
+   "lidar_m": 18.9,
+   "osm_m": null,
+   "area_m2": 1039
+  },
+  {
+   "key": "r18873992.0",
+   "name": "Franklin School Apartments",
+   "result": "levels",
+   "lidar_m": 18.8,
+   "osm_m": null,
+   "area_m2": 3068
+  },
+  {
+   "key": "w271298523",
+   "name": "Polish National Catholic Church of Saints Cyril and Methodius",
+   "result": "surface",
+   "lidar_m": 17.9,
+   "osm_m": null,
+   "area_m2": 560
+  },
+  {
+   "key": "w1267274150",
+   "name": "West Parking Garage",
+   "result": "surface",
+   "lidar_m": 17.2,
+   "osm_m": null,
+   "area_m2": 11506
+  },
+  {
+   "key": "w271251292",
+   "name": "Jackson Park Senior Living",
+   "result": "levels",
+   "lidar_m": 15.4,
+   "osm_m": null,
+   "area_m2": 2450
+  },
+  {
+   "key": "w1041179380",
+   "name": "Gateway 180 Homeless Services",
+   "result": "levels",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 818
+  },
+  {
+   "key": "w153879953",
+   "name": "Carr School",
+   "result": "surface",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 1175
+  },
+  {
+   "key": "w271571311",
+   "name": "Senior Living At Cambridge Heights",
+   "result": "surface",
+   "lidar_m": 15.3,
+   "osm_m": null,
+   "area_m2": 2970
+  },
+  {
+   "key": "w276252028",
+   "name": "KIPP St. Louis High School",
+   "result": "levels",
+   "lidar_m": 14.7,
+   "osm_m": null,
+   "area_m2": 3505
+  },
+  {
+   "key": "w395697081",
+   "name": "Cahill House",
+   "result": "surface",
+   "lidar_m": 14.6,
+   "osm_m": null,
+   "area_m2": 2860
+  },
+  {
+   "key": "w997620004",
+   "name": "East Parking Garage",
+   "result": "levels",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 11439
+  },
+  {
+   "key": "w619591569",
+   "name": "Hogan Street Regional Youth Center, State of MO",
+   "result": "surface",
+   "lidar_m": 13.8,
+   "osm_m": null,
+   "area_m2": 1362
+  },
+  {
+   "key": "w240567875",
+   "name": "KIPP Inspire Academy",
+   "result": "levels",
+   "lidar_m": 12.9,
+   "osm_m": null,
+   "area_m2": 3964
+  },
+  {
+   "key": "w271269128",
+   "name": "Greater Leonard Missionary Education Building",
+   "result": "surface",
+   "lidar_m": 12.9,
+   "osm_m": null,
+   "area_m2": 641
+  },
+  {
+   "key": "w276252027",
+   "name": "Store Space",
+   "result": "levels",
+   "lidar_m": 12.7,
+   "osm_m": null,
+   "area_m2": 3633
+  },
+  {
+   "key": "r8515651.0",
+   "name": "Vashon High School",
+   "result": "surface",
+   "lidar_m": 12.6,
+   "osm_m": null,
+   "area_m2": 13227
+  },
+  {
+   "key": "w616024871",
+   "name": "IPECO",
+   "result": "levels",
+   "lidar_m": 12.1,
+   "osm_m": null,
+   "area_m2": 1067
+  },
+  {
+   "key": "w240552327",
+   "name": "Carr Lane VPA Middle School",
+   "result": "surface",
+   "lidar_m": 11.9,
+   "osm_m": null,
+   "area_m2": 6247
+  },
+  {
+   "key": "w919365407",
+   "name": "Greater Paradise Baptist Church",
+   "result": "surface",
+   "lidar_m": 11.9,
+   "osm_m": null,
+   "area_m2": 317
+  },
+  {
+   "key": "w240570118",
+   "name": "Blewett Middle School",
+   "result": "levels",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 4076
+  },
+  {
+   "key": "w575015234",
+   "name": "Jeff Vander Lou Elderly Housing",
+   "result": "surface",
+   "lidar_m": 11.5,
+   "osm_m": null,
+   "area_m2": 2049
+  },
+  {
+   "key": "w622304946",
+   "name": "True Light Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 11.4,
+   "osm_m": null,
+   "area_m2": 1231
+  },
+  {
+   "key": "w662707080",
+   "name": "The Salvation Army Midtown",
+   "result": "levels",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 774
+  },
+  {
+   "key": "w616033311",
+   "name": "The Rosebud",
+   "result": "surface",
+   "lidar_m": 10.6,
+   "osm_m": null,
+   "area_m2": 224
+  },
+  {
+   "key": "w616033312",
+   "name": "Scott Joplin House",
+   "result": "surface",
+   "lidar_m": 10.6,
+   "osm_m": null,
+   "area_m2": 275
+  },
+  {
+   "key": "w519671109",
+   "name": "NBEW-IBEW Museum",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 217
+  },
+  {
+   "key": "w271268130",
+   "name": "Greater Leonard Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 680
+  },
+  {
+   "key": "w582925028",
+   "name": "Saint John Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 758
+  },
+  {
+   "key": "w271863121",
+   "name": "EM Harris Storage",
+   "result": "levels",
+   "lidar_m": 10.3,
+   "osm_m": null,
+   "area_m2": 1178
+  },
+  {
+   "key": "w1583351465",
+   "name": "Southern Union Baptist Church",
+   "result": "levels",
+   "lidar_m": 10.1,
+   "osm_m": null,
+   "area_m2": 368
+  },
+  {
+   "key": "w240568928",
+   "name": "Medco Tool",
+   "result": "levels",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 4439
+  },
+  {
+   "key": "w239254071",
+   "name": "Gateway Tire & Car Care Center",
+   "result": "levels",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 661
+  },
+  {
+   "key": "w239254015",
+   "name": "City of St. Louis Forestry Division",
+   "result": "surface",
+   "lidar_m": 9.5,
+   "osm_m": null,
+   "area_m2": 4285
+  },
+  {
+   "key": "w271629347",
+   "name": "Biddle Housing Opportunity Center",
+   "result": "surface",
+   "lidar_m": 9.1,
+   "osm_m": null,
+   "area_m2": 1310
+  },
+  {
+   "key": "w616024869",
+   "name": "Coltrane Systems",
+   "result": "surface",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 599
+  },
+  {
+   "key": "w271637809",
+   "name": "The Youth and Family Center",
+   "result": "levels",
+   "lidar_m": 8.9,
+   "osm_m": null,
+   "area_m2": 1776
+  },
+  {
+   "key": "w616024847",
+   "name": "Guarantee Interiors",
+   "result": "levels",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 691
+  },
+  {
+   "key": "w268728019",
+   "name": "Absorene Manufacturing Company, Inc.",
+   "result": "surface",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 3199
+  },
+  {
+   "key": "w511791478",
+   "name": "Transfiguration Lutheran Church",
+   "result": "levels",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 701
+  },
+  {
+   "key": "w271862981",
+   "name": "St. Louis Fire Department Engine House No. 5",
+   "result": "levels",
+   "lidar_m": 8.6,
+   "osm_m": null,
+   "area_m2": 561
+  },
+  {
+   "key": "w271636758",
+   "name": "Parks Auto Sales",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 2139
+  },
+  {
+   "key": "w519672024",
+   "name": "Calvary Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 2166
+  },
+  {
+   "key": "w346673144",
+   "name": "Missouri Analytical Lab",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 599
+  },
+  {
+   "key": "w239253973",
+   "name": "Domino's",
+   "result": "levels",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 174
+  },
+  {
+   "key": "w616029744",
+   "name": "Claiborne Educational Center",
+   "result": "levels",
+   "lidar_m": 8.0,
+   "osm_m": null,
+   "area_m2": 894
+  },
+  {
+   "key": "w842441395",
+   "name": "People\u2019s Health Centers Behavioral Health Adult Program",
+   "result": "surface",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 1466
+  },
+  {
+   "key": "w239253830",
+   "name": "Salama Supermart",
+   "result": "levels",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 1205
+  },
+  {
+   "key": "w621811751",
+   "name": "Parrish Temple Christian Methodist Church",
+   "result": "surface",
+   "lidar_m": 7.8,
+   "osm_m": null,
+   "area_m2": 334
+  },
+  {
+   "key": "w202555481",
+   "name": "Central Baptist Church",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 1078
+  },
+  {
+   "key": "w558607631",
+   "name": "Zion Temple Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 463
+  },
+  {
+   "key": "w330183146",
+   "name": "St. Louis Fire Department Headquarters",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 1433
+  },
+  {
+   "key": "w575030207",
+   "name": "Jefferson Elementary School",
+   "result": "levels",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 4877
+  },
+  {
+   "key": "w240547732",
+   "name": "St. Louis Metropolitan Police Department",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 1522
+  },
+  {
+   "key": "w240554341",
+   "name": "St. Louis Catholic Academy",
+   "result": "levels",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 2034
+  },
+  {
+   "key": "w271633715",
+   "name": "Koken Manufacturing",
+   "result": "levels",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 10663
+  },
+  {
+   "key": "w538539283",
+   "name": "@monroe bar",
+   "result": "surface",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 766
+  },
+  {
+   "key": "w271637912",
+   "name": "Cardinal Machine & Nipple Works",
+   "result": "levels",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 1025
+  },
+  {
+   "key": "w511790162",
+   "name": "Affinia Healthcare",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 2627
+  },
+  {
+   "key": "w622304952",
+   "name": "Union Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 257
+  },
+  {
+   "key": "w1389926769",
+   "name": "Mid America Specialty Services",
+   "result": "levels",
+   "lidar_m": 6.1,
+   "osm_m": null,
+   "area_m2": 537
+  },
+  {
+   "key": "w271639989",
+   "name": "Fritz Brothers Cutlery",
+   "result": "levels",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 1392
+  },
+  {
+   "key": "w616033317",
+   "name": "E M Harris Construction",
+   "result": "levels",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 762
+  },
+  {
+   "key": "w616033318",
+   "name": "The Club St. Louis",
+   "result": "surface",
+   "lidar_m": 5.8,
+   "osm_m": null,
+   "area_m2": 1095
+  },
+  {
+   "key": "w519671104",
+   "name": "Belle Midwest Furniture store",
+   "result": "levels",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 677
+  },
+  {
+   "key": "r8659404.0",
+   "name": "Garrison Care Center",
+   "result": "surface",
+   "lidar_m": 5.7,
+   "osm_m": null,
+   "area_m2": 2579
+  },
+  {
+   "key": "w616029738",
+   "name": "Owen Pipe Company",
+   "result": "levels",
+   "lidar_m": 5.6,
+   "osm_m": null,
+   "area_m2": 857
+  },
+  {
+   "key": "w1085474154",
+   "name": "Logic Systems Sound and Lighting",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 2856
+  },
+  {
+   "key": "w519671121",
+   "name": "Crown Food Mart",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 601
+  },
+  {
+   "key": "w239254156",
+   "name": "STL AUTO PROS",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 881
+  },
+  {
+   "key": "w616024848",
+   "name": "LUXE Department Store",
+   "result": "levels",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 638
+  },
+  {
+   "key": "w239253727",
+   "name": "Mobil",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 441
+  },
+  {
+   "key": "w271634932",
+   "name": "Brink's",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 2802
+  },
+  {
+   "key": "w1583351440",
+   "name": "Angel\u2019s Touch Adult Day Center",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 551
+  },
+  {
+   "key": "w538542414",
+   "name": "Bank of America",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 273
+  },
+  {
+   "key": "w395697093",
+   "name": "Church of the Living God",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 599
+  },
+  {
+   "key": "w519671119",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 522
+  },
+  {
+   "key": "w511791479",
+   "name": "Flance Early Education Center",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 2442
+  },
+  {
+   "key": "w1053994059",
+   "name": "Hogan Truck Leasing & Rental",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 2141
+  },
+  {
+   "key": "w239254210",
+   "name": "McDonald's",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 422
+  },
+  {
+   "key": "w239253963",
+   "name": "EchoStrand Towing",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 280
+  },
+  {
+   "key": "w1004085704",
+   "name": "Message and a Meal",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 126
+  },
+  {
+   "key": "w616029737",
+   "name": "Washington Avenue VA Clinic",
+   "result": "levels",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 1198
+  },
+  {
+   "key": "w271629236",
+   "name": "Stranger's Home Missionary Baptist Church",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 292
+  },
+  {
+   "key": "w271628297",
+   "name": "Salama Motors",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 577
+  },
+  {
+   "key": "w619844464",
+   "name": "Preservation Square Leasing Office",
+   "result": "levels",
+   "lidar_m": 4.1,
+   "osm_m": null,
+   "area_m2": 1197
+  },
+  {
+   "key": "w271626207",
+   "name": "Lift For Life Gym",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 512
+  },
+  {
+   "key": "w202564541",
+   "name": "Pearl Compound",
+   "result": "levels",
+   "lidar_m": 3.5,
+   "osm_m": null,
+   "area_m2": 184
+  },
+  {
+   "key": "w1324687774",
+   "name": "Elliot Place Apartments",
+   "result": "levels",
+   "lidar_m": 2.6,
+   "osm_m": null,
+   "area_m2": 1016
+  },
+  {
+   "key": "w239253949",
+   "name": "Cass Commercial Bank",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 297
+  },
+  {
+   "key": "w1005937746",
+   "name": "BP",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 436
+  },
+  {
+   "key": "w1054048865",
+   "name": "Zoom Convenience Store",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 579
+  },
+  {
+   "key": "w842861316",
+   "name": "Gamble Community Center",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 800
+  },
+  {
+   "key": "w1054048402",
+   "name": "Archview ER & Hospital",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1649
+  },
+  {
+   "key": "w1193907665",
+   "name": "DOORWAYS Client Service Center",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 2942
+  },
+  {
+   "key": "r19699271.0",
+   "name": "East Employee Gate",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 151
+  },
+  {
+   "key": "r19699271.1",
+   "name": "East Employee Gate",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 123
+  },
+  {
+   "key": "r17401880.0",
+   "name": "Main Operations Building",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 20151
+  },
+  {
+   "key": "w538536236",
+   "name": "Zion Lutheran Church",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1016
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"dataset":"USGS_LPC_MO_StLouis_2017_LAS_2018","made_by":"scripts/lidar.py raised_roads()","roads":[{"id":1035461034,"kind":"service","bridge":true,"width":4.5,"tags":{"name":"Evergreen"},"pts":[[-3469.3,6820.3,4.69,144.57],[-3461.5,6825.9,5.39,144.66]]}]}

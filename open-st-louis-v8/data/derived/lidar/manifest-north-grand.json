@@ -1,0 +1,503 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 39234165,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.63,
+  "contrast_after_m": 4.8
+ },
+ "counts": {
+  "surface": 1563,
+  "levels": 1873,
+  "absent": 55
+ },
+ "cells": [
+  "7731_-14093",
+  "7731_-14094",
+  "7731_-14095",
+  "7731_-14096",
+  "7731_-14097",
+  "7732_-14093",
+  "7732_-14094",
+  "7732_-14095",
+  "7732_-14096",
+  "7732_-14097",
+  "7733_-14093",
+  "7733_-14094",
+  "7733_-14095",
+  "7733_-14096",
+  "7733_-14097",
+  "7734_-14093",
+  "7734_-14094",
+  "7734_-14095",
+  "7734_-14096",
+  "7734_-14097",
+  "7735_-14093",
+  "7735_-14094",
+  "7735_-14095",
+  "7735_-14096",
+  "7735_-14097"
+ ],
+ "disagrees_with_osm_height": [
+  {
+   "key": "w238580357",
+   "name": "Bissell Water Tower",
+   "result": "surface",
+   "lidar_m": 50.3,
+   "osm_m": 62.7,
+   "area_m2": 35
+  }
+ ],
+ "named_buildings": [
+  {
+   "key": "w238580357",
+   "name": "Bissell Water Tower",
+   "result": "surface",
+   "lidar_m": 50.3,
+   "osm_m": 62.7,
+   "area_m2": 35
+  },
+  {
+   "key": "w238580241",
+   "name": "Grand Water Tower",
+   "result": "surface",
+   "lidar_m": 47.2,
+   "osm_m": 47.0,
+   "area_m2": 38
+  },
+  {
+   "key": "w534667337",
+   "name": "Sisters' Mission",
+   "result": "levels",
+   "lidar_m": 32.0,
+   "osm_m": null,
+   "area_m2": 3763
+  },
+  {
+   "key": "w1550255666",
+   "name": "P&G St. Louis",
+   "result": "levels",
+   "lidar_m": 29.4,
+   "osm_m": null,
+   "area_m2": 38588
+  },
+  {
+   "key": "w518861894",
+   "name": "Fairgrounds Park Place",
+   "result": "surface",
+   "lidar_m": 27.9,
+   "osm_m": null,
+   "area_m2": 1775
+  },
+  {
+   "key": "w615433936",
+   "name": "Central High School",
+   "result": "surface",
+   "lidar_m": 26.0,
+   "osm_m": null,
+   "area_m2": 5703
+  },
+  {
+   "key": "w619305095",
+   "name": "Saint Paul's Lutheran Church",
+   "result": "surface",
+   "lidar_m": 21.7,
+   "osm_m": null,
+   "area_m2": 387
+  },
+  {
+   "key": "w619296292",
+   "name": "Saint Jacob's Church",
+   "result": "surface",
+   "lidar_m": 21.6,
+   "osm_m": null,
+   "area_m2": 364
+  },
+  {
+   "key": "w446427951",
+   "name": "KIPP Triumph Academy",
+   "result": "surface",
+   "lidar_m": 21.3,
+   "osm_m": null,
+   "area_m2": 2194
+  },
+  {
+   "key": "w696535681",
+   "name": "Irving School Apartments",
+   "result": "surface",
+   "lidar_m": 20.5,
+   "osm_m": null,
+   "area_m2": 1566
+  },
+  {
+   "key": "w554709433",
+   "name": "Eliot School",
+   "result": "surface",
+   "lidar_m": 20.1,
+   "osm_m": null,
+   "area_m2": 1701
+  },
+  {
+   "key": "w623612181",
+   "name": "Greater Fairfax Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 19.2,
+   "osm_m": null,
+   "area_m2": 655
+  },
+  {
+   "key": "w619305098",
+   "name": "Bryan Hill Elementary School",
+   "result": "surface",
+   "lidar_m": 18.7,
+   "osm_m": null,
+   "area_m2": 2628
+  },
+  {
+   "key": "w238603694",
+   "name": "Saint John's United Church of Christ",
+   "result": "surface",
+   "lidar_m": 18.5,
+   "osm_m": null,
+   "area_m2": 832
+  },
+  {
+   "key": "w518854595",
+   "name": "Fifth Baptist Missionary Church",
+   "result": "surface",
+   "lidar_m": 18.4,
+   "osm_m": null,
+   "area_m2": 1218
+  },
+  {
+   "key": "w238509407",
+   "name": "Holy Trinity Catholic School",
+   "result": "surface",
+   "lidar_m": 17.2,
+   "osm_m": null,
+   "area_m2": 717
+  },
+  {
+   "key": "w627095769",
+   "name": "House of God Church of the Living",
+   "result": "surface",
+   "lidar_m": 14.8,
+   "osm_m": null,
+   "area_m2": 472
+  },
+  {
+   "key": "w619296296",
+   "name": "Mount Grace Convent",
+   "result": "surface",
+   "lidar_m": 14.1,
+   "osm_m": null,
+   "area_m2": 1707
+  },
+  {
+   "key": "w619304463",
+   "name": "Perpetual Help Hall",
+   "result": "surface",
+   "lidar_m": 14.0,
+   "osm_m": null,
+   "area_m2": 785
+  },
+  {
+   "key": "w992517994",
+   "name": "Perpetual Help School",
+   "result": "surface",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 759
+  },
+  {
+   "key": "w238508228",
+   "name": "Freddie G's Chicken and Waffle",
+   "result": "levels",
+   "lidar_m": 13.0,
+   "osm_m": null,
+   "area_m2": 379
+  },
+  {
+   "key": "w238509292",
+   "name": "Cornerstone Cafe",
+   "result": "surface",
+   "lidar_m": 11.3,
+   "osm_m": null,
+   "area_m2": 283
+  },
+  {
+   "key": "w623612193",
+   "name": "Star Bethel Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 11.2,
+   "osm_m": null,
+   "area_m2": 426
+  },
+  {
+   "key": "w945322226",
+   "name": "Former Police Station",
+   "result": "surface",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 139
+  },
+  {
+   "key": "w627095725",
+   "name": "Apiary @ The Park",
+   "result": "levels",
+   "lidar_m": 10.9,
+   "osm_m": null,
+   "area_m2": 219
+  },
+  {
+   "key": "w330185219",
+   "name": "Grand Saint Louis Building",
+   "result": "levels",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 1791
+  },
+  {
+   "key": "w238507964",
+   "name": "St. Louis Fire Department Engine House No. 8",
+   "result": "surface",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 205
+  },
+  {
+   "key": "w1371941872",
+   "name": "Uhuru House",
+   "result": "surface",
+   "lidar_m": 10.8,
+   "osm_m": null,
+   "area_m2": 182
+  },
+  {
+   "key": "w238509204",
+   "name": "Butch's Lock & Key",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 249
+  },
+  {
+   "key": "w945322220",
+   "name": "Joshura House Ministries",
+   "result": "surface",
+   "lidar_m": 10.1,
+   "osm_m": null,
+   "area_m2": 213
+  },
+  {
+   "key": "w446415818",
+   "name": "Boys & Girls Club",
+   "result": "surface",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 5483
+  },
+  {
+   "key": "w75947612",
+   "name": "O'Fallon Boathouse",
+   "result": "surface",
+   "lidar_m": 9.4,
+   "osm_m": null,
+   "area_m2": 417
+  },
+  {
+   "key": "w996690284",
+   "name": "Saveway Food Market",
+   "result": "levels",
+   "lidar_m": 9.0,
+   "osm_m": null,
+   "area_m2": 482
+  },
+  {
+   "key": "w627245703",
+   "name": "Christian Love Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 459
+  },
+  {
+   "key": "w990133569",
+   "name": "Sit and Sip",
+   "result": "levels",
+   "lidar_m": 8.2,
+   "osm_m": null,
+   "area_m2": 315
+  },
+  {
+   "key": "w619350173",
+   "name": "Tri-Union African Methodist Episcopal Church",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 720
+  },
+  {
+   "key": "w1085475441",
+   "name": "Bremen Theatre",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 498
+  },
+  {
+   "key": "w238588532",
+   "name": "Economy Inn Motel",
+   "result": "surface",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 466
+  },
+  {
+   "key": "w619346401",
+   "name": "Reformation Church of God in Christ",
+   "result": "surface",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 349
+  },
+  {
+   "key": "w619350177",
+   "name": "Mount Herald Missionary Baptists Church",
+   "result": "surface",
+   "lidar_m": 7.0,
+   "osm_m": null,
+   "area_m2": 539
+  },
+  {
+   "key": "w518854598",
+   "name": "ALDI",
+   "result": "levels",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 1468
+  },
+  {
+   "key": "w1577277145",
+   "name": "Hyde Park Pavilion",
+   "result": "surface",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 42
+  },
+  {
+   "key": "w1482734111",
+   "name": "Phillips 66",
+   "result": "levels",
+   "lidar_m": 5.5,
+   "osm_m": null,
+   "area_m2": 266
+  },
+  {
+   "key": "w625711570",
+   "name": "Dollar General",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 825
+  },
+  {
+   "key": "w238569362",
+   "name": "Family Dollar",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 1221
+  },
+  {
+   "key": "w555506312",
+   "name": "Fairgrounds Market",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 657
+  },
+  {
+   "key": "w246620705",
+   "name": "Jubilee Community Church",
+   "result": "levels",
+   "lidar_m": 4.9,
+   "osm_m": null,
+   "area_m2": 1219
+  },
+  {
+   "key": "w919367085",
+   "name": "US Wiping Materials Co",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 1646
+  },
+  {
+   "key": "w238588110",
+   "name": "St. Louis Public Library Divoll Branch",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 733
+  },
+  {
+   "key": "w620261593",
+   "name": "Church's Chicken",
+   "result": "surface",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 142
+  },
+  {
+   "key": "w990482185",
+   "name": "CW Lounge",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 314
+  },
+  {
+   "key": "w271294311",
+   "name": "White Castle",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 228
+  },
+  {
+   "key": "w238640630",
+   "name": "Fairground Park Bear Pits",
+   "result": "levels",
+   "lidar_m": 3.0,
+   "osm_m": null,
+   "area_m2": 287
+  },
+  {
+   "key": "w238673651",
+   "name": "Most Holy Trinity Catholic Church",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 1235
+  }
+ ]
+}

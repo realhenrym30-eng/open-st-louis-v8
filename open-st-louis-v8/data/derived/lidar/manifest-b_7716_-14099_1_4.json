@@ -1,0 +1,65 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 7598281,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.24,
+  "contrast_after_m": 4.53
+ },
+ "counts": {
+  "surface": 296,
+  "levels": 392,
+  "absent": 12
+ },
+ "cells": [
+  "7716_-14096",
+  "7716_-14097",
+  "7716_-14098",
+  "7716_-14099"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w151647120",
+   "name": "Mel Carnahan High School of the Future",
+   "result": "surface",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 6840
+  },
+  {
+   "key": "w1043555665",
+   "name": "Lanning Auto Body",
+   "result": "surface",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 826
+  },
+  {
+   "key": "w1564456235",
+   "name": "Gasconade Pumping Station",
+   "result": "surface",
+   "lidar_m": 4.4,
+   "osm_m": null,
+   "area_m2": 48
+  }
+ ]
+}

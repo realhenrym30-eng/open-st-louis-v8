@@ -1,0 +1,438 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 16439948,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.88,
+  "contrast_after_m": 5.14
+ },
+ "counts": {
+  "surface": 1238,
+  "levels": 581,
+  "absent": 29
+ },
+ "cells": [
+  "7721_-14099",
+  "7721_-14100",
+  "7721_-14101",
+  "7722_-14099",
+  "7722_-14100",
+  "7722_-14101",
+  "7723_-14099",
+  "7723_-14100",
+  "7723_-14101"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w201356010",
+   "name": "Compton Hill Water Tower",
+   "result": "surface",
+   "lidar_m": 49.1,
+   "osm_m": 55.0,
+   "area_m2": 97
+  },
+  {
+   "key": "w285707113",
+   "name": "Heritage Arms Apartments",
+   "result": "levels",
+   "lidar_m": 39.0,
+   "osm_m": null,
+   "area_m2": 397
+  },
+  {
+   "key": "w285707114",
+   "name": "The Saum",
+   "result": "surface",
+   "lidar_m": 36.0,
+   "osm_m": null,
+   "area_m2": 1064
+  },
+  {
+   "key": "w583388173",
+   "name": "Saint Louis University Hospital - South Campus",
+   "result": "levels",
+   "lidar_m": 35.1,
+   "osm_m": null,
+   "area_m2": 3558
+  },
+  {
+   "key": "w618371597",
+   "name": "Tower Grove Manor",
+   "result": "levels",
+   "lidar_m": 34.8,
+   "osm_m": null,
+   "area_m2": 824
+  },
+  {
+   "key": "w618376519",
+   "name": "Saint Margaret of Scotland Catholic Church",
+   "result": "surface",
+   "lidar_m": 30.0,
+   "osm_m": null,
+   "area_m2": 996
+  },
+  {
+   "key": "w997330413",
+   "name": "Gallery 3450",
+   "result": "levels",
+   "lidar_m": 25.6,
+   "osm_m": null,
+   "area_m2": 1516
+  },
+  {
+   "key": "r13381699.0",
+   "name": "Beauvais Manor on the Park",
+   "result": "surface",
+   "lidar_m": 24.0,
+   "osm_m": null,
+   "area_m2": 4069
+  },
+  {
+   "key": "w700987002",
+   "name": "AT&T",
+   "result": "surface",
+   "lidar_m": 19.5,
+   "osm_m": null,
+   "area_m2": 1733
+  },
+  {
+   "key": "w620719605",
+   "name": "Wild Carrot",
+   "result": "surface",
+   "lidar_m": 19.2,
+   "osm_m": null,
+   "area_m2": 697
+  },
+  {
+   "key": "w617927840",
+   "name": "August Gate Church",
+   "result": "surface",
+   "lidar_m": 18.2,
+   "osm_m": null,
+   "area_m2": 794
+  },
+  {
+   "key": "w618371640",
+   "name": "Grand Loft Condominiums",
+   "result": "levels",
+   "lidar_m": 18.0,
+   "osm_m": null,
+   "area_m2": 578
+  },
+  {
+   "key": "w258456644",
+   "name": "Nahed Chapman New American Academy",
+   "result": "surface",
+   "lidar_m": 17.5,
+   "osm_m": null,
+   "area_m2": 2209
+  },
+  {
+   "key": "w997330416",
+   "name": "Karpeles Manuscript Library Museum",
+   "result": "surface",
+   "lidar_m": 16.8,
+   "osm_m": null,
+   "area_m2": 702
+  },
+  {
+   "key": "w617927800",
+   "name": "Tower Grove Abbey",
+   "result": "surface",
+   "lidar_m": 16.6,
+   "osm_m": null,
+   "area_m2": 563
+  },
+  {
+   "key": "w617927795",
+   "name": "Shenandoah Elementary School",
+   "result": "surface",
+   "lidar_m": 15.9,
+   "osm_m": null,
+   "area_m2": 1662
+  },
+  {
+   "key": "w583404364",
+   "name": "Dominican Friars of St. Dominic Priory",
+   "result": "surface",
+   "lidar_m": 15.6,
+   "osm_m": null,
+   "area_m2": 1653
+  },
+  {
+   "key": "w583404340",
+   "name": "Gallaudet School",
+   "result": "levels",
+   "lidar_m": 14.2,
+   "osm_m": null,
+   "area_m2": 1728
+  },
+  {
+   "key": "w1594713223",
+   "name": "Missouri School for the Blind",
+   "result": "surface",
+   "lidar_m": 14.1,
+   "osm_m": null,
+   "area_m2": 7137
+  },
+  {
+   "key": "w997330419",
+   "name": "Magic Chef Mansion",
+   "result": "surface",
+   "lidar_m": 13.5,
+   "osm_m": null,
+   "area_m2": 420
+  },
+  {
+   "key": "w285707115",
+   "name": "Mental Health America of Eastern Missouri",
+   "result": "surface",
+   "lidar_m": 13.4,
+   "osm_m": null,
+   "area_m2": 289
+  },
+  {
+   "key": "w618376537",
+   "name": "South City Church",
+   "result": "surface",
+   "lidar_m": 13.2,
+   "osm_m": null,
+   "area_m2": 940
+  },
+  {
+   "key": "w618376545",
+   "name": "Compton Heights Baptist Church",
+   "result": "surface",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 722
+  },
+  {
+   "key": "w583404415",
+   "name": "Zion Corner Apartments",
+   "result": "surface",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 1967
+  },
+  {
+   "key": "w618133886",
+   "name": "Lafayette Terrace Apartments",
+   "result": "levels",
+   "lidar_m": 12.1,
+   "osm_m": null,
+   "area_m2": 1379
+  },
+  {
+   "key": "w620719615",
+   "name": "Water Tower Place Condominium",
+   "result": "levels",
+   "lidar_m": 11.8,
+   "osm_m": null,
+   "area_m2": 789
+  },
+  {
+   "key": "w619013286",
+   "name": "Beloved Community United Methodist Church",
+   "result": "surface",
+   "lidar_m": 11.2,
+   "osm_m": null,
+   "area_m2": 861
+  },
+  {
+   "key": "w640742684",
+   "name": "Greater House of Prayer",
+   "result": "surface",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 365
+  },
+  {
+   "key": "w997330395",
+   "name": "Berea Temple International Church",
+   "result": "surface",
+   "lidar_m": 10.4,
+   "osm_m": null,
+   "area_m2": 1263
+  },
+  {
+   "key": "w1417628575",
+   "name": "Schnur Funeral Home",
+   "result": "levels",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 658
+  },
+  {
+   "key": "w700987003",
+   "name": "Leidos",
+   "result": "surface",
+   "lidar_m": 9.3,
+   "osm_m": null,
+   "area_m2": 1333
+  },
+  {
+   "key": "w618371615",
+   "name": "Compton Heights Christian Church",
+   "result": "surface",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 740
+  },
+  {
+   "key": "w583404366",
+   "name": "Lafayette Apartments",
+   "result": "surface",
+   "lidar_m": 8.8,
+   "osm_m": null,
+   "area_m2": 941
+  },
+  {
+   "key": "w700784481",
+   "name": "St. Louis Fire Department Engine House No. 14",
+   "result": "levels",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 266
+  },
+  {
+   "key": "w583404439",
+   "name": "HavenHouse St. Louis - Hospital Guest House",
+   "result": "surface",
+   "lidar_m": 8.7,
+   "osm_m": null,
+   "area_m2": 1015
+  },
+  {
+   "key": "w640733012",
+   "name": "Garrett Paper",
+   "result": "levels",
+   "lidar_m": 8.6,
+   "osm_m": null,
+   "area_m2": 2459
+  },
+  {
+   "key": "w619013290",
+   "name": "Kingdom Hall of Jehovah's Witnesses",
+   "result": "surface",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 980
+  },
+  {
+   "key": "w429332962",
+   "name": "Old Playground Pavilion",
+   "result": "surface",
+   "lidar_m": 7.2,
+   "osm_m": null,
+   "area_m2": 89
+  },
+  {
+   "key": "w618371617",
+   "name": "Jack in the Box",
+   "result": "surface",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 295
+  },
+  {
+   "key": "w1594713222",
+   "name": "Missouri School for the Blind",
+   "result": "levels",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 247
+  },
+  {
+   "key": "w997335969",
+   "name": "Starbucks",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 170
+  },
+  {
+   "key": "w1155872880",
+   "name": "Flying Fur Grooming Salon",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 103
+  },
+  {
+   "key": "w583404329",
+   "name": "ESOL Office",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 717
+  },
+  {
+   "key": "w583408652",
+   "name": "St. Louis Veterinary Center",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 653
+  },
+  {
+   "key": "w617957749",
+   "name": "Washateria",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 302
+  },
+  {
+   "key": "w640733022",
+   "name": "Southside Wellness Center",
+   "result": "levels",
+   "lidar_m": 4.2,
+   "osm_m": null,
+   "area_m2": 399
+  },
+  {
+   "key": "w640733011",
+   "name": "Diner's Delight",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 202
+  },
+  {
+   "key": "w429332712",
+   "name": "Old Comfort Station",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 111
+  },
+  {
+   "key": "w1594713221",
+   "name": "Missouri School for the Blind",
+   "result": "absent",
+   "lidar_m": null,
+   "osm_m": null,
+   "area_m2": 238
+  }
+ ]
+}

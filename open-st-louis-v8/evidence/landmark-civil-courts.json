@@ -1,0 +1,10 @@
+{
+  "claim": "Position, footprint and main heights: OpenStreetMap and 2017 USGS lidar. 386 ft tall; 32 Ionic columns 42 ft high and 5.5 ft across; cast aluminium pyramid with two 12 ft sphinx-like figures.",
+  "url": "https://en.wikipedia.org/wiki/Civil_Courts_Building",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "en.wikipedia.org",
+  "drawn_by_hand": "Window grid, number of steps and the figures.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

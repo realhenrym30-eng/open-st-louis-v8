@@ -1,0 +1,556 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 22501134,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.66,
+  "contrast_after_m": 4.88
+ },
+ "counts": {
+  "surface": 1831,
+  "levels": 2362,
+  "absent": 53
+ },
+ "cells": [
+  "7731_-14099",
+  "7731_-14100",
+  "7731_-14101",
+  "7731_-14102",
+  "7731_-14103",
+  "7732_-14099",
+  "7732_-14100",
+  "7732_-14101",
+  "7732_-14102",
+  "7732_-14103",
+  "7733_-14099",
+  "7733_-14100",
+  "7733_-14101",
+  "7733_-14102",
+  "7733_-14103"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w697648700",
+   "name": "James House",
+   "result": "surface",
+   "lidar_m": 33.1,
+   "osm_m": null,
+   "area_m2": 1109
+  },
+  {
+   "key": "w523545162",
+   "name": "Marshall School",
+   "result": "surface",
+   "lidar_m": 26.3,
+   "osm_m": null,
+   "area_m2": 1625
+  },
+  {
+   "key": "w627313393",
+   "name": "Saint Matthew the Apostle Catholic Church",
+   "result": "surface",
+   "lidar_m": 26.3,
+   "osm_m": null,
+   "area_m2": 988
+  },
+  {
+   "key": "w620736684",
+   "name": "Lively Stone Church of God",
+   "result": "surface",
+   "lidar_m": 25.9,
+   "osm_m": null,
+   "area_m2": 1123
+  },
+  {
+   "key": "w523539410",
+   "name": "Apostles Church",
+   "result": "surface",
+   "lidar_m": 24.7,
+   "osm_m": null,
+   "area_m2": 1192
+  },
+  {
+   "key": "w696247250",
+   "name": "Cupples School",
+   "result": "surface",
+   "lidar_m": 21.1,
+   "osm_m": null,
+   "area_m2": 1892
+  },
+  {
+   "key": "w675053348",
+   "name": "Simmons School",
+   "result": "surface",
+   "lidar_m": 18.9,
+   "osm_m": null,
+   "area_m2": 2306
+  },
+  {
+   "key": "w619601888",
+   "name": "Pleasant Green Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 18.2,
+   "osm_m": null,
+   "area_m2": 1526
+  },
+  {
+   "key": "w615435980",
+   "name": "Cote Brilliante School",
+   "result": "surface",
+   "lidar_m": 17.3,
+   "osm_m": null,
+   "area_m2": 2192
+  },
+  {
+   "key": "w1361558164",
+   "name": "Turner School",
+   "result": "surface",
+   "lidar_m": 16.9,
+   "osm_m": null,
+   "area_m2": 2759
+  },
+  {
+   "key": "w619305072",
+   "name": "Memorial Baptist Church",
+   "result": "surface",
+   "lidar_m": 16.8,
+   "osm_m": null,
+   "area_m2": 717
+  },
+  {
+   "key": "w654529348",
+   "name": "Turner Branch",
+   "result": "surface",
+   "lidar_m": 16.1,
+   "osm_m": null,
+   "area_m2": 1376
+  },
+  {
+   "key": "w619362291",
+   "name": "Most Blessed Sacrament Church",
+   "result": "surface",
+   "lidar_m": 14.8,
+   "osm_m": null,
+   "area_m2": 922
+  },
+  {
+   "key": "w620742479",
+   "name": "Tabernacle of Life Christian Church",
+   "result": "surface",
+   "lidar_m": 14.7,
+   "osm_m": null,
+   "area_m2": 596
+  },
+  {
+   "key": "w619707644",
+   "name": "Cote Brilliante Presbyterian Church",
+   "result": "surface",
+   "lidar_m": 14.1,
+   "osm_m": null,
+   "area_m2": 1218
+  },
+  {
+   "key": "w620736692",
+   "name": "Asbury United Methodist Church",
+   "result": "surface",
+   "lidar_m": 13.2,
+   "osm_m": null,
+   "area_m2": 435
+  },
+  {
+   "key": "w574991900",
+   "name": "Tandy Community Center",
+   "result": "surface",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 1239
+  },
+  {
+   "key": "w802117701",
+   "name": "Antioch Baptist Church",
+   "result": "surface",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 1813
+  },
+  {
+   "key": "w615426214",
+   "name": "Saint James Chapel A.M.E. Church",
+   "result": "surface",
+   "lidar_m": 12.5,
+   "osm_m": null,
+   "area_m2": 910
+  },
+  {
+   "key": "w615426219",
+   "name": "Kennerly Temple Church of God",
+   "result": "surface",
+   "lidar_m": 11.4,
+   "osm_m": null,
+   "area_m2": 1975
+  },
+  {
+   "key": "r8515685.0",
+   "name": "Hickey Elementary School",
+   "result": "surface",
+   "lidar_m": 11.1,
+   "osm_m": null,
+   "area_m2": 3542
+  },
+  {
+   "key": "w555260014",
+   "name": "Saint Philip's Evangelical Lutheran Church",
+   "result": "levels",
+   "lidar_m": 11.0,
+   "osm_m": null,
+   "area_m2": 470
+  },
+  {
+   "key": "w619601892",
+   "name": "West Side Missionary Baptist Church",
+   "result": "levels",
+   "lidar_m": 10.0,
+   "osm_m": null,
+   "area_m2": 837
+  },
+  {
+   "key": "w212109435",
+   "name": "Mary Ann Lee Technology Center",
+   "result": "surface",
+   "lidar_m": 9.9,
+   "osm_m": null,
+   "area_m2": 5009
+  },
+  {
+   "key": "w619707636",
+   "name": "Mount Airy Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 9.8,
+   "osm_m": null,
+   "area_m2": 571
+  },
+  {
+   "key": "w627313422",
+   "name": "St. Louis Fire Department Engine House No. 10",
+   "result": "levels",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 290
+  },
+  {
+   "key": "w696247266",
+   "name": "New Life Family Church",
+   "result": "surface",
+   "lidar_m": 9.6,
+   "osm_m": null,
+   "area_m2": 458
+  },
+  {
+   "key": "w619601873",
+   "name": "Roberts Funeral Chapel",
+   "result": "levels",
+   "lidar_m": 9.2,
+   "osm_m": null,
+   "area_m2": 317
+  },
+  {
+   "key": "w696247252",
+   "name": "The Salvation Army Corps Community Center",
+   "result": "surface",
+   "lidar_m": 8.9,
+   "osm_m": null,
+   "area_m2": 1596
+  },
+  {
+   "key": "w627042810",
+   "name": "The Afrikan Village & Cultural Center",
+   "result": "surface",
+   "lidar_m": 8.5,
+   "osm_m": null,
+   "area_m2": 467
+  },
+  {
+   "key": "w698379688",
+   "name": "Burning Bush Baptist Church",
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 324
+  },
+  {
+   "key": "w696806204",
+   "name": "Bell Grove Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 8.4,
+   "osm_m": null,
+   "area_m2": 291
+  },
+  {
+   "key": "w697648710",
+   "name": "Samuel Brown Temple African Methodist Episcopal Zion",
+   "result": "surface",
+   "lidar_m": 8.3,
+   "osm_m": null,
+   "area_m2": 276
+  },
+  {
+   "key": "w662835826",
+   "name": "New Bethlehem Baptist Church",
+   "result": "surface",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 737
+  },
+  {
+   "key": "w842501515",
+   "name": "Greater Mount Carmel Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 8.1,
+   "osm_m": null,
+   "area_m2": 839
+  },
+  {
+   "key": "w843312712",
+   "name": "Fountain Temple Church of God in Christ",
+   "result": "surface",
+   "lidar_m": 7.9,
+   "osm_m": null,
+   "area_m2": 552
+  },
+  {
+   "key": "w997592679",
+   "name": "Faith Freewill Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.7,
+   "osm_m": null,
+   "area_m2": 266
+  },
+  {
+   "key": "w654529462",
+   "name": "Great Day Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 187
+  },
+  {
+   "key": "w620736813",
+   "name": "Williams School",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 4062
+  },
+  {
+   "key": "w696255520",
+   "name": "Nash Prayer Band Church of the Living God",
+   "result": "surface",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 480
+  },
+  {
+   "key": "w619707639",
+   "name": "Saint Paul Miracle Temple Church of God and Christ",
+   "result": "levels",
+   "lidar_m": 7.4,
+   "osm_m": null,
+   "area_m2": 432
+  },
+  {
+   "key": "w696247269",
+   "name": "Solomon Temple Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 7.3,
+   "osm_m": null,
+   "area_m2": 309
+  },
+  {
+   "key": "w761776878",
+   "name": "Shelley House",
+   "result": "levels",
+   "lidar_m": 7.1,
+   "osm_m": null,
+   "area_m2": 84
+  },
+  {
+   "key": "w698379692",
+   "name": "Israel of God Church",
+   "result": "surface",
+   "lidar_m": 6.8,
+   "osm_m": null,
+   "area_m2": 283
+  },
+  {
+   "key": "w619707633",
+   "name": "Lovejoy Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 398
+  },
+  {
+   "key": "w619707654",
+   "name": "Mount Esther Baptist Church",
+   "result": "surface",
+   "lidar_m": 6.7,
+   "osm_m": null,
+   "area_m2": 240
+  },
+  {
+   "key": "w696255512",
+   "name": "Original Friendship Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 6.4,
+   "osm_m": null,
+   "area_m2": 386
+  },
+  {
+   "key": "w619601875",
+   "name": "Saint Samuel Temple Church of God in Christ",
+   "result": "levels",
+   "lidar_m": 5.9,
+   "osm_m": null,
+   "area_m2": 191
+  },
+  {
+   "key": "w843381158",
+   "name": "Zion Wheel Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 5.4,
+   "osm_m": null,
+   "area_m2": 280
+  },
+  {
+   "key": "w619685841",
+   "name": "Family Dollar",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 838
+  },
+  {
+   "key": "w696255523",
+   "name": "Greater Providence Missionary Baptist Church",
+   "result": "levels",
+   "lidar_m": 5.3,
+   "osm_m": null,
+   "area_m2": 237
+  },
+  {
+   "key": "w523535867",
+   "name": "Crown Food Mart",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 535
+  },
+  {
+   "key": "w654530092",
+   "name": "New Dora Missionary Baptist Church",
+   "result": "surface",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 412
+  },
+  {
+   "key": "w654530171",
+   "name": "Harvest Time Temple Church of God in Christ",
+   "result": "levels",
+   "lidar_m": 5.1,
+   "osm_m": null,
+   "area_m2": 149
+  },
+  {
+   "key": "w523542368",
+   "name": "Great Commission Lutheran Church",
+   "result": "surface",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 314
+  },
+  {
+   "key": "w621899966",
+   "name": "O'Reilly Auto Parts",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 654
+  },
+  {
+   "key": "w696274855",
+   "name": "Cherubim Missionary Baptist Church",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 191
+  },
+  {
+   "key": "w627042811",
+   "name": "Commerce Bank",
+   "result": "levels",
+   "lidar_m": 4.8,
+   "osm_m": null,
+   "area_m2": 364
+  },
+  {
+   "key": "w621899961",
+   "name": "Skylink Wireless",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 302
+  },
+  {
+   "key": "w621899985",
+   "name": "AutoZone",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 613
+  },
+  {
+   "key": "w621899986",
+   "name": "Greater Faith Missionary Baptist Church",
+   "result": "levels",
+   "lidar_m": 4.5,
+   "osm_m": null,
+   "area_m2": 793
+  },
+  {
+   "key": "w524276069",
+   "name": "Light of Jesus Spirit of God Community",
+   "result": "levels",
+   "lidar_m": 4.3,
+   "osm_m": null,
+   "area_m2": 431
+  },
+  {
+   "key": "w523533996",
+   "name": "Arkansas Fried Chicken",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 348
+  }
+ ]
+}

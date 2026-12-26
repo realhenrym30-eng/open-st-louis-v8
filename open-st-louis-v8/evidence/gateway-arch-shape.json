@@ -1,0 +1,9 @@
+{
+  "claim": "The Gateway Arch follows a weighted catenary with fc = 625.0925 ft, Qb = 1262.6651 sq ft, Qt = 125.1406 sq ft, L = 299.2239 ft; its legs are equilateral triangles 54 ft a side at the base and 17 ft at the top; it is 630 ft tall and 630 ft wide.",
+  "url": "https://en.wikipedia.org/wiki/Gateway_Arch",
+  "locator": "Section on the arch's mathematical form; confirm the constants against the National Park Service source it cites, then add that URL here.",
+  "credit": "Wikipedia contributors; National Park Service",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/downtown.js",
+  "status": "needs checking"
+}

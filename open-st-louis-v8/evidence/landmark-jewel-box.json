@@ -1,0 +1,10 @@
+{
+  "claim": "Greenhouse 144 by 55 ft and 50 ft high, 1936, with five stepped roofs and vertical glass walls.",
+  "url": "https://mostateparks.com/sites/mostateparks/files/Jewel%20Box.pdf",
+  "locator": "needs checking: find the exact passage for each size and date in the claim",
+  "credit": "mostateparks.com",
+  "drawn_by_hand": "Height of each step, planting and pools.",
+  "date_checked": null,
+  "used_in": "viewer/landmarks/index.js",
+  "status": "needs checking"
+}

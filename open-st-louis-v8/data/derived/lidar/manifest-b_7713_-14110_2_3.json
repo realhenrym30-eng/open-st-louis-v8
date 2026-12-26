@@ -1,0 +1,155 @@
+{
+ "dataset": "USGS_LPC_MO_StLouis_2017_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/",
+ "flown": [
+  "2017-02-17",
+  "2017-02-27"
+ ],
+ "points_read": 11672847,
+ "license": "Public domain (US government)",
+ "made": "2026-12-25",
+ "made_by": "scripts/lidar.py",
+ "z_metres_per_unit": 1.0,
+ "arch_check": {
+  "arch_top_measured_m": 192.2,
+  "arch_top_published_m": 192.02,
+  "agrees": true,
+  "note": "checked Downtown, same dataset"
+ },
+ "shift_east_north_m": [
+  -1,
+  1
+ ],
+ "shift_quality": {
+  "contrast_before_m": 4.3,
+  "contrast_after_m": 4.67
+ },
+ "counts": {
+  "surface": 436,
+  "absent": 2,
+  "levels": 90
+ },
+ "cells": [
+  "7713_-14108",
+  "7713_-14109",
+  "7713_-14110",
+  "7714_-14108",
+  "7714_-14109",
+  "7714_-14110"
+ ],
+ "disagrees_with_osm_height": [],
+ "named_buildings": [
+  {
+   "key": "w620687646",
+   "name": "Saint Andrew Presbyterian Church",
+   "result": "levels",
+   "lidar_m": 12.8,
+   "osm_m": null,
+   "area_m2": 606
+  },
+  {
+   "key": "w250171305",
+   "name": "Gyro Company",
+   "result": "levels",
+   "lidar_m": 6.9,
+   "osm_m": null,
+   "area_m2": 240
+  },
+  {
+   "key": "w250172504",
+   "name": "Schnucks",
+   "result": "levels",
+   "lidar_m": 6.6,
+   "osm_m": null,
+   "area_m2": 4615
+  },
+  {
+   "key": "w624361033",
+   "name": "QuikTrip",
+   "result": "surface",
+   "lidar_m": 6.0,
+   "osm_m": null,
+   "area_m2": 437
+  },
+  {
+   "key": "w517803231",
+   "name": "QuikTrip",
+   "result": "levels",
+   "lidar_m": 5.2,
+   "osm_m": null,
+   "area_m2": 724
+  },
+  {
+   "key": "w1182191789",
+   "name": "Conoco",
+   "result": "levels",
+   "lidar_m": 5.0,
+   "osm_m": null,
+   "area_m2": 275
+  },
+  {
+   "key": "w250172268",
+   "name": "Best Wash Laundromat",
+   "result": "levels",
+   "lidar_m": 4.7,
+   "osm_m": null,
+   "area_m2": 359
+  },
+  {
+   "key": "w394755099",
+   "name": "St. Louis Community Credit Union",
+   "result": "levels",
+   "lidar_m": 4.6,
+   "osm_m": null,
+   "area_m2": 403
+  },
+  {
+   "key": "w1089973409",
+   "name": "Gas-Mart",
+   "result": "surface",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 45
+  },
+  {
+   "key": "w624361017",
+   "name": "Area 51",
+   "result": "levels",
+   "lidar_m": 4.0,
+   "osm_m": null,
+   "area_m2": 513
+  },
+  {
+   "key": "w1190231637",
+   "name": "Conoco",
+   "result": "surface",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 123
+  },
+  {
+   "key": "w620711646",
+   "name": "Southside True Value Hardware",
+   "result": "levels",
+   "lidar_m": 3.9,
+   "osm_m": null,
+   "area_m2": 848
+  },
+  {
+   "key": "w394755098",
+   "name": "Dragon Karate",
+   "result": "levels",
+   "lidar_m": 3.7,
+   "osm_m": null,
+   "area_m2": 150
+  },
+  {
+   "key": "w620711644",
+   "name": "Cafe Ganadara",
+   "result": "levels",
+   "lidar_m": 3.4,
+   "osm_m": null,
+   "area_m2": 99
+  }
+ ]
+}
